@@ -1,0 +1,53 @@
+{
+  "slug": "trump-xi-putin-convene-in-china-on-nuclear-non-proliferation",
+  "headline": "Trump, Xi, Putin Convene in China on Nuclear Non-Proliferation",
+  "deck": "Leaders from the United States, China, and Russia are set to hold a historic summit focused on the critical global challenge of nuclear arms control.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Donald Trump, Xi Jinping, and Vladimir Putin are scheduled to convene in China for what is being described as a historic trilateral sit-down. This unprecedented gathering brings together the leaders of the United States, China, and Russia, three of the world's most influential powers. At the forefront of their agenda for this high-stakes summit is the critical global issue of nuclear non-proliferation. The White House formally announced the meeting, drawing immediate international attention.",
+    "The very convergence of these three figures underscores the profound weight of the discussions ahead. Such a direct engagement among the heads of state from Washington, Beijing, and Moscow is a rare occurrence, marking a significant moment in contemporary diplomacy. Their collective presence highlights the shared understanding that nuclear non-proliferation remains paramount for international security.",
+    "The announcement of the summit has been met with a varied international reception. Anthony Albanese, the Australian Prime Minister, was among those who publicly welcomed the Trump-Xi-Putin summit, signaling a hope for constructive dialogue. His endorsement points to a widespread desire for stability and de-escalation in a complex global landscape.",
+    "Meanwhile, European leaders have expressed reservations regarding the summit's potential implications and outcomes. These concerns likely reflect the intricate web of alliances and ongoing geopolitical tensions that characterize relations with both Russia and China. Their cautious stance suggests a close monitoring of the proceedings and their broader diplomatic ripple effects.",
+    "The focus on nuclear non-proliferation is particularly salient, given its foundational role in global arms control efforts. The decisions made during this summit could profoundly influence the trajectory of international security and stability for years to come. This gathering is seen as a crucial step in addressing the continued threat posed by the spread of nuclear weapons.",
+    "The outcome of this trilateral engagement holds the potential to reshape diplomatic relations among these major powers. Success in finding common ground on non-proliferation could foster greater cooperation on other critical global issues, while a lack of progress might exacerbate existing tensions. The world watches closely for signals of renewed multilateral commitment to arms control.",
+    "As the leaders prepare to meet, the unresolved questions surrounding arms control and strategic stability loom large. The summit's ability to forge a unified path forward on nuclear non-proliferation will define its legacy and set the tone for future international engagement. The global community awaits tangible commitments that can bolster peace and reduce the risks inherent in a nuclear-armed world."
+  ],
+  "publishedAt": "2026-11-15T08:45:38.133Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — World",
+    "Euronews",
+    "CNN",
+    "The Guardian",
+    "The New York Times"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHprMDZOSFVJbjlUVk9oYVl0czEzcHk0eHFpR3NBUGhRMWpDU1BvdTlQLVFTdE9EOXdYRVpWT1hfVzg4dkljS2NLYmVOUm9vcWs0QVRiRTVQdkttOFZXT0xPUFZwazJmQzhVWEpzZzdrX2kydUF4T2owbDIyU0trMnlmV1EzbXJJY21HSWdKS3Vhdw?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:40:08.114Z",
+      "detail": "Aggregated reports from Euronews, CNN, The New York Times, and The Guardian detailing the scheduled summit."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:44:11.357Z",
+      "detail": "Compiled key facts regarding the meeting's participants, agenda, and initial international reactions from 4 distinct news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:45:38.133Z",
+      "detail": "Wove together diplomatic announcements and international perspectives to frame the significance of a trilateral summit on nuclear non-proliferation."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All specific factual claims regarding the summit's participants, agenda, and international reception were directly verified against the provided fact sheet.",
+      "timestamp": "2026-11-15T08:49:58.388Z"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "climate-coalition-advances-without-colombia",
+  "headline": "Climate Coalition Advances Without Colombia",
+  "deck": "A global initiative focused on transitioning from fossil fuels presses forward, notably without the nation that once championed its very formation.",
+  "category": "CLIMATE",
+  "body": [
+    "A significant international coalition dedicated to accelerating the global transition away from fossil fuels continues its work, even as a notable shift in its foundational support emerges. This collective effort, which aims to reshape global energy paradigms, presses ahead with its objectives, underscoring a persistent commitment to climate action.",
+    "For a considerable period, Colombia stood as the original champion of this ambitious initiative. Its early and vocal advocacy provided a crucial impetus, helping to define the coalition's initial trajectory and galvanize international interest in its core mission of decarbonization.",
+    "However, the landscape of this climate alliance has recently evolved. The coalition is now proceeding with its critical work and stated goals independently, without the direct involvement of its former primary proponent.",
+    "This development highlights the dynamic nature of international climate diplomacy and the complex interplay of national priorities within multilateral frameworks. The ongoing momentum of the coalition suggests a broader, sustained commitment among its members to its foundational principles, irrespective of changes in individual national leadership.",
+    "The global push to reduce reliance on fossil fuels remains a central pillar of international efforts to mitigate climate change. Such coalitions are instrumental in fostering shared strategies and mobilizing resources toward a future powered by cleaner energy sources.",
+    "As the coalition continues its work, observers will keenly watch how its objectives are pursued and refined in the coming months. The enduring commitment of its remaining members will be pivotal in shaping its efficacy and influence on the global stage, particularly as the urgency of climate action intensifies."
+  ],
+  "publishedAt": "2026-11-15T08:45:57.360Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Environment",
+    "News4JAX"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNalA3Z3k0amJueHRLWnYxbEREZHBuOUI1ZWVGSGtpMmNwR0ZobE5QWnJHemFtOG1LSEZFeDFjdmthRWp1NS0wSjc4S2JkMEhuSmFqU2N5WWZKZkR2Y1dMZVFuc3A5MEVuTlF3TjlNVHplQ0Y3S2dDRzBmNkxDbjZFWFRhT2JkcGhKeVhVTVlkY2JEc256YV9LZkcyaF9oR0ZrdVhzcVMwcE1RdlpCODY0VWV1czlUZUlXTHBqV3NvNl81QmlzU3dOOUc2YzJOOE4wZW1DQi1VVTY?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:40:08.114Z",
+      "detail": "Aggregated news headlines and environmental reports from News4JAX."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:44:11.357Z",
+      "detail": "Compiled details regarding the existence of a fossil fuel transition coalition, its continued activity, Colombia's former champion status, and its current operation without Colombia's involvement from a single news source."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:45:57.360Z",
+      "detail": "Wove the shift in leadership of a climate initiative into a narrative exploring the dynamics of international environmental cooperation."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All core factual claims regarding the coalition's activity, objectives, and Colombia's past and present involvement were directly verified against the provided fact sheet.",
+      "timestamp": "2026-11-15T08:50:15.448Z"
+    }
+  ]
+}

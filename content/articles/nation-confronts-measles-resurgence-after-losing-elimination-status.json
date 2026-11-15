@@ -1,0 +1,54 @@
+{
+  "slug": "nation-confronts-measles-resurgence-after-losing-elimination-status",
+  "headline": "Nation Confronts Measles Resurgence After Losing Elimination Status",
+  "deck": "After more than two decades, the United States has lost its critical measles elimination status, signaling a concerning public health reversal as cases and deaths surge nationwide.",
+  "category": "HEALTH",
+  "body": [
+    "The United States has formally lost its measles elimination status, a designation it had proudly held for 26 years. Global health authorities confirm this significant public health setback, casting a harsh spotlight on the resurgence of a highly contagious disease. This reversal comes as measles cases nationwide have surged past 5,400, accompanied by a tragic rise to 10 deaths. The situation paints a grim picture for a nation that once celebrated the eradication of endemic measles.",
+    "The sheer volume of new infections, exceeding 5,400 across the country, represents a dramatic escalation from previous years. Each reported case not only signifies individual suffering but also the potential for wider community spread. This alarming tally of infections, coupled with ten fatalities, underscores the very real human cost of this public health crisis.",
+    "This sudden influx of measles cases is pushing already strained healthcare systems into unfamiliar territory. Doctors nationwide are now confronted with treating a disease that many younger practitioners have never encountered firsthand. The need to diagnose and manage measles, with its potential for severe complications, demands resources and expertise that were once largely reserved for distant outbreaks.",
+    "For over a quarter-century, the US maintained its elimination status, meaning measles was no longer considered endemic within its borders. This achievement was a testament to robust vaccination programs and vigilant public health surveillance. The loss of this hard-won designation represents more than a bureaucratic change; it signals a fundamental erosion of community immunity and a failure to protect the most vulnerable.",
+    "Analysts are pointing to various factors contributing to this alarming decline in public health standing. The re-emergence of measles in such numbers is often linked to declining vaccination rates in certain communities. The erosion of trust in established medical science has created fertile ground for vaccine-preventable diseases to return.",
+    "Among the prominent figures cited for contributing to this national health reversal is Robert F. Kennedy Jr. The Atlantic, for instance, has specifically cited his actions and statements as having failed America on measles. Such influences have arguably played a role in fostering the environment where vaccine confidence has waned, making populations susceptible once more.",
+    "The path forward demands a renewed commitment to public health education and vaccination efforts. Reclaiming measles elimination status will require overcoming significant challenges, including widespread misinformation and vaccine hesitancy. The current crisis serves as a potent reminder of how quickly hard-won public health victories can unravel without sustained vigilance and collective action."
+  ],
+  "publishedAt": "2026-11-15T08:47:37.870Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Health",
+    "NPR",
+    "CNN",
+    "The Washington Post",
+    "ABC News",
+    "The Atlantic"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMm5kN1UwLUQ1cF9CdGJNMHctVFlUQVlTSWtPRnBOb0pBR1RSaW5xcjdpTGpMU3hMQ0otbm9WSXd2WV8yMUVMX1lYVHdQQXd3V2ZWUFhyYzhuSVFSVU5XX3JIR1lscmFRQTNHZl8tNTJGaFhjdnIybFU2Nk5DelN6ZVBMUHIxTTRzem8zek9KRUp1bmdaVDhn?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:40:08.114Z",
+      "detail": "Aggregated reports from major news outlets regarding the US measles situation."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:44:11.357Z",
+      "detail": "Compiled statistics on measles cases and deaths, along with the duration of elimination status and expert analyses from 6 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-15T08:47:37.870Z",
+      "detail": "Wove factual data with expert insights to detail the loss of measles elimination status and its implications."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Passed — Bias: 5/10, Accuracy: 9/10, Readability: FK 14.4",
+      "timestamp": "2026-11-15T08:51:11.545Z"
+    }
+  ]
+}
