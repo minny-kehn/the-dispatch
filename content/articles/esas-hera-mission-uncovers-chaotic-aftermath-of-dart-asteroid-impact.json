@@ -1,0 +1,49 @@
+{
+  "slug": "esas-hera-mission-uncovers-chaotic-aftermath-of-dart-asteroid-impact",
+  "headline": "ESA's Hera Mission Uncovers Chaotic Aftermath of DART Asteroid Impact",
+  "deck": "A European spacecraft has revealed the dramatic and complex physical changes wrought by NASA's groundbreaking planetary defense experiment on asteroid Dimorphos.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "Four years ago, NASA embarked on an ambitious endeavor, dispatching a small spacecraft on a suicide mission designed to test humanity's capacity to deflect an asteroid threatening Earth. This pioneering DART experiment culminated in September 2022, successfully altering the trajectory of the asteroid Dimorphos through a direct collision.",
+    "The impact, a precise act of cosmic engineering, dramatically shortened Dimorphos's 12-hour orbit around its larger companion, Didymos. Data indicates this orbital period was reduced by approximately 33 minutes, a significant alteration that exceeded even the most optimistic projections.",
+    "Indeed, the achieved orbital change was an astonishing 25 times greater than the most conservative expectations, casting a harsh spotlight on the immense power of such a kinetic impactor. This outcome paints a vivid picture of the potential effectiveness of similar future planetary defense strategies.",
+    "However, new observations from the European Space Agency's Hera mission now suggest the scene left behind by the DART impact is far from neat. Planetary scientist Sabina Raducan characterized the outcome, noting that the DART mission created a 'really, really large mess' upon impact.",
+    "These findings underscore the complex physical consequences when a spacecraft collides with an asteroid at immense velocity. While the DART experiment unequivocally demonstrated the feasibility of orbital deflection, Hera's insights are crucial for understanding the granular dynamics of such an event.",
+    "The detailed imagery and data from Hera will provide invaluable context to the initial success of DART, helping scientists to better model and predict the exact nature of an asteroid's response to an impactor. This deeper understanding is vital for refining future planetary defense missions.",
+    "The ongoing analysis by the Hera mission promises to illuminate the intricate geological and structural changes that occurred on Dimorphos. Such knowledge is paramount for developing robust, predictable strategies should Earth ever face a genuine asteroid threat, moving beyond the initial proof-of-concept to a comprehensive operational framework."
+  ],
+  "publishedAt": "2026-11-26T10:19:19.070Z",
+  "readTime": 1,
+  "sources": [
+    "Ars Technica"
+  ],
+  "sourceUrls": [
+    "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-26T10:14:33.800Z",
+      "detail": "Aggregated reports from Ars Technica detailing the European Space Agency's Hera mission findings regarding the DART asteroid deflection experiment."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-26T10:18:36.314Z",
+      "detail": "Compiled facts on NASA's DART mission, its impact on Dimorphos, orbital changes, and initial observations from the Hera mission, including a partial quote from a planetary scientist, from Ars Technica."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-26T10:19:19.070Z",
+      "detail": "Wove details of the DART experiment's success with the Hera mission's subsequent discoveries to illustrate the immediate and complex aftermath of asteroid deflection for planetary defense."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All specific dates, statistics, and direct quotes were precisely verified against the provided fact sheet, confirming high accuracy.",
+      "timestamp": "2026-11-26T10:23:50.875Z"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "funding-cuts-threaten-decades-of-hiv-progress-un-warns",
+  "headline": "Funding Cuts Threaten Decades of HIV Progress, UN Warns",
+  "deck": "Decades of hard-won progress against HIV/AIDS are now imperiled as crucial global funding dries up, threatening a resurgence of the virus from historic lows.",
+  "category": "HEALTH",
+  "body": [
+    "The global fight against HIV/AIDS faces a precarious turning point, as United Nations health agencies warn that infections could begin to rise again as early as next year. This potential reversal threatens to unravel decades of hard-won progress, pushing an already vulnerable population closer to the brink. Crucial funding for prevention and treatment programs, much of it from Western aid, is drying up, casting a harsh spotlight on the fragility of global health gains.",
+    "These alarming projections come as reports indicate a significant decline in financial support for HIV initiatives worldwide. The United Nations and UNAIDS are particularly vocal, cautioning that the systemic gains against AIDS, painstakingly built over generations, could now begin to unravel. Such a downturn would mark a tragic setback for global health, with dire consequences for communities that have relied on this support.",
+    "The direct impact of these aid reductions is already being felt on the ground, painting a grim picture of diminished capacity. According to UN figures, aid cuts have directly resulted in 446,000 fewer people receiving vital HIV prevention drugs. This staggering number represents individuals who are now at increased risk, highlighting the immediate human cost of financial retrenchment.",
+    "Beyond the immediate loss of prevention drugs, the broader threat lies in pervasive barriers to access for both prevention and treatment. When funding streams become constrained, the infrastructure that delivers care — from testing to antiretroviral therapy — struggles to maintain its reach. This creates a dangerous void, making it harder for communities to sustain the fight against the virus and keep infection rates low.",
+    "For decades, global collective action has driven HIV infections to historic lows, transforming what was once a death sentence into a manageable chronic condition for millions. This monumental achievement was fueled by sustained investment and unwavering commitment from governments and international partners. To see these foundational successes threatened now, due to a withdrawal of support, is a profound concern for public health advocates globally.",
+    "Despite the sobering outlook, health officials stress that a resurgence of HIV is not an inevitable outcome. Governments and communities still possess the agency and knowledge to prevent this reversal by prioritizing renewed investment and addressing access barriers head-on. A coordinated global effort, reminiscent of the dedication that led to past victories, is urgently needed to safeguard these gains.",
+    "The coming months will prove critical in determining whether the world maintains its vigilance against HIV/AIDS or allows the hard-won battle to slip into reverse. The choice before international donors and national governments is stark: recommit to the sustained funding and equitable access that have proven effective, or risk witnessing a tragic undoing of one of humanity's most significant public health triumphs. The trajectory of global HIV prevalence now hinges on decisive action."
+  ],
+  "publishedAt": "2026-11-26T10:22:27.267Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Health",
+    "Reuters",
+    "UNAIDS",
+    "UN News",
+    "Semafor",
+    "Euronews.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc1phV2NkV1NfbGtaWTM5Rko4T3VqdEd5REdnQ0IteU5nMFlFTjhWV1ZUdThndjl5dFY1N0lIX1h2V1JicVN5RHlNb3VRLWY1bmxQcGhJengtZUxVbmwzYkFnWUEzbEM1dF9sd29hclkySXU5cUtRODlndU05REs0eEhFMGdMM091eXljeFFwVURCVWtUd2tTempZLUxQejA3c2hFUDY1NjhWd1ppc0YtRTRfa2doWmFGQV9TMTVwbDd0MU8xVlhFZXdqRU9OX2J0TTJMOA?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-26T10:14:33.800Z",
+      "detail": "Aggregated warnings and reports from international health organizations and news outlets."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-26T10:18:36.314Z",
+      "detail": "Compiled claims regarding potential HIV resurgence, threats to progress, and specific aid cut impacts from 6 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-26T10:22:27.267Z",
+      "detail": "Wove UN warnings with aid cut statistics to highlight the global health crisis facing HIV/AIDS efforts."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All specific factual claims, including the statistic on prevention drug recipients and the warning about rising infections, were directly verified against the provided fact sheet.",
+      "timestamp": "2026-11-26T10:26:09.108Z"
+    }
+  ]
+}
