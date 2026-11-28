@@ -1,0 +1,53 @@
+{
+  "slug": "princess-kates-heal-documentary-offers-candid-look-at-cancer-recovery",
+  "headline": "Princess Kate's 'Heal' Documentary Offers Candid Look at Cancer Recovery",
+  "deck": "The Princess of Wales steps away from traditional royal reserve to share an 'emotional' account of her cancer recovery in a new film titled 'Heal'.",
+  "category": "CULTURE",
+  "body": [
+    "The Princess of Wales, Catherine, is preparing to share an intimate account of her journey through cancer treatment and recovery in a new documentary titled 'Heal'. This forthcoming film promises a deeply personal look into a period of profound challenge for the prominent royal. Described as an emotional exploration, the documentary marks a significant departure from the traditional reserve often associated with the British monarchy.",
+    "The project is expected to offer an unprecedented glimpse into her personal ordeal, reportedly 'stripping away the stiff upper lip' that has long characterized royal public appearances. Viewers can anticipate a raw and honest portrayal of her experience, moving beyond the curated images typically presented to the world. It aims to reveal the human behind the title, navigating profound vulnerability.",
+    "Throughout the film, the Princess is seen taking to the mountains, a physical and metaphorical journey reflecting her path to healing. This imagery underscores a central theme of the documentary: confronting mortality with resilience and grace. It suggests a narrative arc where physical challenge mirrors internal struggle and triumph.",
+    "Early reports from publications like The New York Times and People.com indicate the documentary is rich with detail and insight. The New York Times identifies '3 Takeaways' from the film, suggesting key themes and revelations for audiences. Meanwhile, People.com highlights '9 Biggest Revelations' within the new documentary, signaling its potential to reshape public understanding of her experience.",
+    "This decision to share such a deeply personal struggle through a documentary format holds considerable weight. It offers a rare insight into the health journey of a prominent public figure, potentially influencing how royalty is perceived in an increasingly transparent world. The Princess's openness could also encourage broader conversations about health challenges, fostering empathy and understanding among the public.",
+    "As the release of 'Heal' approaches, observers will be watching closely for its impact on public discourse surrounding health and the Royal Family's evolving relationship with transparency. Her decision to share this vulnerable chapter may redefine expectations for public figures, setting a new precedent for candidness in the face of adversity."
+  ],
+  "publishedAt": "2026-11-28T09:48:22.364Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "The New York Times",
+    "BBC",
+    "The Boston Globe",
+    "CNN",
+    "People.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjVPS2ZpMFhtUThCTEpOYnFXeFRnVHNSWDFORkNQcHNiS3BIM0VZVVFDd1ROMDhqVTJqbUt6OHl4ZGpPX2gtcFhkVzdFd0dDcy1hTjJiM0JlNlhxUmFwUG5EUTRCelIxUC1oZnlxMjV6dlEtN01CUElhWUh0T1ZjeUpOQUt6a0VTU3lrZXQ3N3NJZms3aEFucXQyTDJZeWFmMHc?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:39:25.248Z",
+      "detail": "Aggregated news reports and entertainment coverage from major international and national media outlets."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:43:35.701Z",
+      "detail": "Compiled facts regarding Princess Kate's cancer documentary 'Heal', its content, and initial media reactions from 5 distinct sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:48:22.364Z",
+      "detail": "Wove details of the documentary's content and its emotional impact with broader implications for public perception and health discourse."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Passed — Bias: 3/10, Accuracy: 10/10, Readability: FK 14.2",
+      "timestamp": "2026-11-28T09:50:35.393Z"
+    }
+  ]
+}

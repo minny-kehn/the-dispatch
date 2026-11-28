@@ -1,0 +1,52 @@
+{
+  "slug": "wwe-star-bronson-reed-passes-unexpectedly-at-38",
+  "headline": "WWE Star Bronson Reed Passes Unexpectedly at 38",
+  "deck": "The wrestling community mourns the sudden loss of a prominent figure whose career resonated with fans globally.",
+  "category": "CULTURE",
+  "body": [
+    "The professional wrestling community is grappling with profound grief following the sudden passing of WWE star Bronson Reed. At just 38 years old, Reed, known by his real name Jermaine Haley, leaves behind a legacy of powerful performances that resonated with fans across the globe. His unexpected death has sent a wave of sorrow through the industry.",
+    "News of his passing, confirmed by sources including Variety and WWE, attributed the cause to 'medical complications.' This somber announcement arrived following the recent Crown Jewel event, moments after the spectacle of professional wrestling had captivated audiences worldwide. The suddenness of the loss has left many searching for answers and reflecting on his career.",
+    "Throughout his tenure, Bronson Reed had cultivated a distinct persona that blended brute strength with a surprising agility for his size. His matches were often characterized by their intensity and the sheer force he brought to every encounter. This unique style quickly made him a fan favorite and a respected figure among his peers.",
+    "The death of an athlete at such a young age inevitably casts a harsh spotlight on the physical demands of professional sports. Reed's commanding presence in the ring and his journey through the WWE system had established him as a formidable competitor. His absence will be keenly felt by those who followed his career trajectory and admired his dedication.",
+    "As the wrestling world begins to process this difficult news, tributes are expected to pour in from fellow performers, industry figures, and his devoted fanbase. The memory of Bronson Reed, a formidable competitor and a beloved personality, will undoubtedly endure, prompting many to revisit his most memorable matches and moments in the ring as a testament to his impact."
+  ],
+  "publishedAt": "2026-11-28T09:48:02.498Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "Variety",
+    "WWE",
+    "CNN",
+    "ABC7 Los Angeles",
+    "Bleacher Report"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTU85SGhFUmpQUVpMaGxXcUpJZVV6MENYRllkUDloMGRHX1VZRXAxUnZ1OHUzRkdOSzFkNXJvbkl4ZXZyN2FuZjNPbzBxOUo2Mm9NRTJfQXRqTWJtaDFGUWpVT19HZ0stR3lZb053VzJ2UlhZVE96a2dUYVdQTm1mTE9rd0ljaFMtVnNWMldVQ3U0UGt5?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:39:25.248Z",
+      "detail": "Aggregated reports from major news outlets and sports media, including Variety, WWE, CNN, ABC7 Los Angeles, and Bleacher Report."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:43:35.701Z",
+      "detail": "Compiled details on Bronson Reed's passing, his age, real name, and reported cause of death from 5 distinct sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:48:02.498Z",
+      "detail": "Wove immediate facts into a narrative focusing on the impact of a prominent athlete's sudden death within the professional wrestling community."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All specific factual claims regarding the individual's identity, age, cause of death, and affiliation were precisely verified against the provided fact sheet.",
+      "timestamp": "2026-11-28T09:50:15.567Z"
+    }
+  ]
+}

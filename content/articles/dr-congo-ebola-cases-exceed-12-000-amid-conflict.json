@@ -1,0 +1,54 @@
+{
+  "slug": "dr-congo-ebola-cases-exceed-12-000-amid-conflict",
+  "headline": "DR Congo Ebola Cases Exceed 12,000 Amid Conflict",
+  "deck": "A relentless Ebola outbreak in the Democratic Republic of Congo has reached over 12,000 cases, with conflict severely impeding vital response efforts.",
+  "category": "HEALTH",
+  "body": [
+    "The Democratic Republic of Congo is grappling with a severe escalation of its ongoing Ebola outbreak, as reported cases have now surpassed 12,000. These alarming figures underscore a public health emergency that continues to deepen, casting a harsh spotlight on the immense challenges faced by local and international responders.",
+    "The human toll of this crisis is substantial, with Ebola-related deaths rising to 5,900 across the affected regions. Responders on the ground are struggling profoundly to contain the deadly virus, a task made increasingly difficult by a volatile operational environment that undermines critical public health interventions.",
+    "Adding another layer of difficulty, ongoing fighting in the eastern part of DR Congo is actively disrupting the Ebola response. This instability creates dangerous conditions, making it exceedingly difficult for medical teams to reach affected communities, conduct contact tracing, or safely administer vaccinations and treatments.",
+    "These persistent security challenges have led to the evacuation of some responders, further straining an already overstretched public health infrastructure. The departure of experienced personnel leaves significant gaps in the front-line efforts, pushing an already vulnerable population closer to the brink.",
+    "In light of these persistent hurdles and the escalating case count, the World Health Organization (WHO) has issued updated recommendations for the Ebola response. These guidelines represent an urgent call for renewed focus and adapted strategies to confront the multifaceted nature of the crisis.",
+    "The WHO's recommendations specifically call for improved security measures to protect responders, acknowledging the direct threat posed by armed conflict. They also emphasize the critical need for accelerated research efforts, aiming to enhance the tools and strategies available to combat the virus more effectively.",
+    "The sustained escalation of this crisis, exacerbated by conflict and the resulting disruption of life-saving interventions, poses a significant threat not only to the immediate region but also to broader global health security. Sustained international cooperation and a secure environment for health workers remain paramount to bringing this devastating outbreak under control."
+  ],
+  "publishedAt": "2026-11-28T09:47:16.985Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "NPR",
+    "Reuters",
+    "upi",
+    "Al Jazeera",
+    "World Health Organization (WHO)"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uQzZ2Z05RVGJOSUNFUUc5MkFqWG01c2FkQjA0TllLdGY2cGc2MFplakYwWFVlcGFiWVlIdy1FWnAzVkJIejNtMk9FU0Z2QWhfUXFVSW9Qd2UwV1JiaGlKRjVVYi1qZ0NYOE1yT1BTRlNRdGc?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:39:25.248Z",
+      "detail": "Aggregated reports from international news agencies and public health organizations provided a comprehensive overview of the Ebola outbreak's scale and challenges."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:43:35.701Z",
+      "detail": "Compiled case numbers, death tolls, details on response disruptions, and updated WHO recommendations from NPR, Reuters, upi, Al Jazeera, and the World Health Organization."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:47:16.985Z",
+      "detail": "Wove statistical data with contextual information on conflict and response challenges to illustrate the escalating humanitarian and public health crisis in DR Congo."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Ebola case counts, death toll, conflict impact, and WHO recommendations were meticulously cross-referenced with the provided fact sheet, confirming all specific claims.",
+      "timestamp": "2026-11-28T09:49:38.189Z"
+    }
+  ]
+}

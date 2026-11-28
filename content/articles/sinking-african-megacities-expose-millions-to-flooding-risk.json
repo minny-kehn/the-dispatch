@@ -1,0 +1,52 @@
+{
+  "slug": "sinking-african-megacities-expose-millions-to-flooding-risk",
+  "headline": "Sinking African Megacities Expose Millions to Flooding Risk",
+  "deck": "New research reveals that combined land subsidence and rising sea levels could place over seven million people in Africa’s coastal urban centers at severe flood risk by 2050.",
+  "category": "CLIMATE",
+  "body": [
+    "A stark new analysis projects that more than seven million people residing in Africa’s rapidly expanding coastal megacities could face catastrophic flooding by the middle of this century. This looming crisis stems from the dual threats of sinking land and increasingly rising sea levels, casting a harsh spotlight on the continent’s vulnerable urban infrastructure. The findings, published in Science Advances and highlighted by Carbon Brief, paint a grim picture for communities along the African coastline.",
+    "The comprehensive study assessed the flood risk across 20 of Africa’s most populous coastal cities, revealing the immense scale of potential devastation. Under a moderate warming scenario, an extreme sea level event could inundate one million buildings, threatening an estimated $180 billion in assets. Such projections underscore the profound economic and social disruption that climate change and geological shifts could unleash.",
+    "Among the assessed cities, Lagos, Nigeria, and Alexandria, Egypt, stand out as particularly vulnerable hotspots. These two vibrant urban centers alone could see five million people and $150 billion in assets exposed to flooding by mid-century. The sheer concentration of population and economic activity in these areas makes them acutely susceptible to the compounding environmental pressures.",
+    "A key driver of this escalating risk is land subsidence, a process where the ground slowly sinks. This phenomenon is often exacerbated by human activity, such as the extensive pumping of groundwater for urban consumption or the drilling for fossil fuels. Lagos, for instance, is sinking at an alarming rate of 5.2mm per year, while Alexandria is receding even faster, at 6.3mm annually.",
+    "These rates are \"comparable to rates reported for south-east Asian megacities such as Jakarta, Manila and Ho Chi Minh City,\" signifying that African coastal cities are experiencing some of \"the highest subsidence rates yet observed\" globally.",
+    "To arrive at these critical projections, researchers meticulously combined over 4,000 satellite images of Africa’s coastline. This extensive data allowed them to precisely determine the rates at which different regions are either rising or sinking. The analysis deliberately held population and city data constant at 2020 levels, allowing the authors to isolate the precise effects of sea level rise and vertical land movement on changing flood exposure.",
+    "While the outlook is severe for many, the study also identified cities with comparatively lower projected impacts. Djibouti City, Mogadishu, and Tripoli, for example, are projected to face \"minimal economic exposure.\" This distinction is primarily due to their smaller populations and more limited infrastructure bases, offering a nuanced view of the continent's varied coastal vulnerabilities.",
+    "The findings demand urgent and concerted action from policymakers and urban planners across Africa. Protecting these rapidly growing coastal populations and their vital economic engines will require substantial investment in resilient infrastructure, sustainable resource management, and robust climate adaptation strategies. The future well-being of millions hinges on proactively addressing these complex and intersecting environmental challenges."
+  ],
+  "publishedAt": "2026-11-28T09:46:05.324Z",
+  "readTime": 2,
+  "sources": [
+    "Carbon Brief",
+    "Science Advances",
+    "Intergovernmental Panel on Climate Change"
+  ],
+  "sourceUrls": [
+    "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:39:25.248Z",
+      "detail": "Aggregated scientific research from Science Advances and climate analysis from Carbon Brief."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:43:35.701Z",
+      "detail": "Compiled population exposure statistics, asset values, subsidence rates, and city vulnerabilities from the provided fact sheet."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-11-28T09:46:05.324Z",
+      "detail": "Wove scientific findings on land subsidence and sea level rise with humanitarian impact to illustrate the escalating flood risk in African coastal megacities."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Passed — Bias: 5/10, Accuracy: 10/10, Readability: FK 15.5",
+      "timestamp": "2026-11-28T09:49:20.383Z"
+    }
+  ]
+}
