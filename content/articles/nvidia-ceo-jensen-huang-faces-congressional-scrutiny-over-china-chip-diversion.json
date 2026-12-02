@@ -1,0 +1,54 @@
+{
+  "slug": "nvidia-ceo-jensen-huang-faces-congressional-scrutiny-over-china-chip-diversion",
+  "headline": "Nvidia CEO Jensen Huang Faces Congressional Scrutiny Over China Chip Diversion",
+  "deck": "An 11-hour closed-door grilling on Capitol Hill reveals shifting political alliances and conflicting accounts regarding advanced hardware shipments to restricted nations.",
+  "category": "FINANCE",
+  "body": [
+    "The Silicon Valley executive who currently commands the center of the global artificial intelligence boom found himself navigating a vastly different kind of pressure room on Capitol Hill. Nvidia CEO Jensen Huang recently participated in an exhaustive 11-hour interview with skeptical lawmakers behind closed doors. This grueling session served as a high-stakes crash course for Congress on the complex mechanics of global semiconductor supply chains. The closed-door nature of the meetings did little to mute the intensity of the scrutiny directed at the chipmaker.",
+    "Central to the legislators' inquiry was the contentious question of how advanced hardware reaches restricted markets overseas. Bloomberg.com reported that during the proceedings, Huang stated that Nvidia chips were indeed diverted to China. This admission marked a notable reversal from previous corporate denials regarding the movement of restricted technology. The acknowledgement immediately intensified national security concerns surrounding the illicit flow of sophisticated AI infrastructure.",
+    "Reflecting on the cascading implications of the testimony, The New York Times highlighted a glaring contradiction embedded within Huang's statements to Congress. These discrepancies quickly drew the attention of journalists and policy analysts alike who have monitored the strict export controls governing advanced computing components. The tension between previous corporate stances and the recent admissions has pushed the technology giant deeper into a regulatory quagmire.",
+    "These disclosures arrive as the broader fallout begins to fracture traditional political alignments in the nation's capital. CNN noted that Republicans are actively breaking with Trump on the unfolding Nvidia scandal, creating a rare political occurrence in an otherwise deeply polarized environment. This bipartisan skepticism underscores how advanced technology and national security have merged into a singular, volatile legislative battleground.",
+    "Lawmakers from across the political spectrum continue to examine the broader geopolitical risks tied to the illicit distribution of hardware to restricted nations like China. Analysts suggest that the intense questioning exposes vulnerabilities in how export restrictions are monitored and enforced on a global scale. The political fallout ultimately highlights shifting alliances in Washington as representatives scrutinize the immense power wielded by major technology executives.",
+    "As policymakers weigh the national security implications of the closed-door testimony, the future of international semiconductor oversight remains uncertain. The extraordinary length of the proceedings demonstrates the gravity with which lawmakers now approach the intersection of corporate enterprise and geopolitical strategy. The coming weeks will likely determine whether this rare alignment among legislators translates into stricter regulatory frameworks for the entire technology sector."
+  ],
+  "publishedAt": "2026-12-02T23:39:25.088Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Business",
+    "Google News",
+    "The Verge",
+    "The New York Times",
+    "The Hill",
+    "CNN",
+    "Bloomberg.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdnRpaUk5VHhpRmRTVG84SkZTWlB2SGxSR2c3NS16b2J4WXJPMUlkamQ0Z3FqSjdwcE5Ud09jdy1qT0FMRFpURlFkdW5nMl9hUG85ZXA2dEVYTkxubWhqR1JjM2U4UWF1MndoMWJ2Q1FuZVNnS0RkN3dJRE91enBmd3lkYkk?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:35:38.888Z",
+      "detail": "Aggregated reporting from The Verge, The New York Times, The Hill, CNN, and Bloomberg.com covering the congressional testimony of Nvidia CEO Jensen Huang."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:37:59.352Z",
+      "detail": "Compiled facts regarding the 11-hour congressional interview, the admission of chip diversion to China, and the resulting political friction among lawmakers from 7 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:39:25.088Z",
+      "detail": "Wove investigative reporting and political analysis to examine the national security implications and shifting bipartisan dynamics surrounding the Nvidia controversy."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Closed-door congressional testimony details and political realignment claims verified against the provided source fact sheet.",
+      "timestamp": "2026-12-02T23:41:41.922Z"
+    }
+  ]
+}

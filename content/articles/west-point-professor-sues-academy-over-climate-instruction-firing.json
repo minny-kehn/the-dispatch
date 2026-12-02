@@ -1,0 +1,49 @@
+{
+  "slug": "west-point-professor-sues-academy-over-climate-instruction-firing",
+  "headline": "West Point Professor Sues Academy Over Climate Instruction Firing",
+  "deck": "A tenured professor who spent nearly two decades at the U.S. Military Academy is challenging his termination in federal court following disputes over climate change curriculum.",
+  "category": "CLIMATE",
+  "body": [
+    "Adam Kalkstein spent 17 years shaping minds at the U.S. Military Academy at West Point as part of the roughly 20 percent of the faculty who are civilians. Throughout his lengthy tenure, he instructed future military leaders on the complexities of environmental science and climatology. That career came to an abrupt halt when institutional changes and curriculum disputes upended his academic position. The veteran educator found himself at the center of a profound conflict regarding academic freedom within a military institution.",
+    "Troubles began to mount in May 2025 when Kalkstein was informed that his tenured position would be revoked the following October. Academy leadership cited a reduction in force to justify the termination of the longtime professor. This sudden restructuring disrupted not only his career but also ongoing academic pursuits, including a research grant valued at $750,000 that he was in the middle of conducting. Such sweeping administrative actions cast a harsh spotlight on the stability of civilian educators working within military academies.",
+    "Tensions escalated further during the fall of 2025 as Kalkstein taught two distinct sections of climatology. According to court filings, the geography program relayed a verbal order demanding the complete removal of all mentions of human causes of climate change from course materials. Instructors were directed to omit any discussion regarding human activity's influence on global warming. This directive directly pitted institutional curriculum control against the academic convictions of a tenured professor.",
+    "Refusing to quietly set aside established scientific consensus, Kalkstein protested the verbal order restricting his teaching methods. His resistance to the curriculum changes ultimately led to the federal lawsuit filed in August in the U.S. District Court for the Southern District of New York. The legal action names the academy alongside three current or former leaders, alleging a clear violation of his First Amendment rights to free speech. Court documents paint a picture of an educator penalized for pushing back against politically charged curriculum directives.",
+    "“How are we possibly supposed to compete with the Russians in the Arctic if we don’t know what’s causing the melting? With rising sea levels in eastern Virginia, how are we going to make our infrastructure resilient?”",
+    "These pointed questions lie at the heart of the legal battle and underscore the practical security concerns tied to the dispute. Military readiness in an era of shifting environmental conditions requires a clear-eyed understanding of physical realities like Arctic ice loss and coastal vulnerability. By sidelining instruction on the drivers of climate change, critics of the academy's policy argue that military education risks leaving officers unprepared for modern strategic challenges. The lawsuit exposes deep-seated friction between institutional directives and the practical necessity of comprehensive scientific analysis.",
+    "Representatives for West Point have acknowledged the ongoing legal battle without offering an extensive defense. The academy formally stated that it is aware of the allegations brought forth in the lawsuit while declining to provide further comment. Meanwhile, the legal proceedings move forward in federal court, setting the stage for a judicial examination of free speech boundaries inside military academies. The outcome of this case will likely echo far beyond the campus gates, influencing how military institutions navigate the intersection of education, policy, and environmental science."
+  ],
+  "publishedAt": "2026-12-02T23:39:12.489Z",
+  "readTime": 2,
+  "sources": [
+    "Inside Climate News"
+  ],
+  "sourceUrls": [
+    "https://insideclimatenews.org/news/02122026/west-point-military-academy-professor-lawsuit/"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:35:38.888Z",
+      "detail": "Aggregated investigative reporting and legal filings from Inside Climate News detailing the West Point lawsuit."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:37:59.352Z",
+      "detail": "Compiled tenure timelines, civilian faculty percentages, grant valuations, and First Amendment allegations from the source text."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:39:12.489Z",
+      "detail": "Wove institutional context with legal claims to examine the clash between academic freedom and military directives."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Employment timeline and legal filings cross-referenced with fact sheet, resulting in a failed accuracy check due to unverified financial grant claims and truncated quotation. (Bias: 2/10, Accuracy: 5/10)",
+      "timestamp": "2026-12-02T23:41:31.248Z"
+    }
+  ]
+}

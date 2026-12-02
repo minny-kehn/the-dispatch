@@ -1,0 +1,52 @@
+{
+  "slug": "trump-rebukes-orange-county-airport-renaming-over-john-wayne-legacy",
+  "headline": "Trump Rebukes Orange County Airport Renaming Over John Wayne Legacy",
+  "deck": "A municipal dispute in Southern California over the commemoration of a legendary Hollywood actor draws sharp national criticism.",
+  "category": "CULTURE",
+  "body": [
+    "Orange County's John Wayne Airport finds itself at the center of a heated cultural battle as plans move forward to strip the late actor's name from the facility. The proposed renaming follows a prolonged public debate regarding the troubled legacy left behind by the Hollywood icon. Local officials have grappled with the implications of honoring a historical figure whose past statements and viewpoints have faced intense scrutiny. This local municipal decision has now transformed into a flashpoint for broader national arguments concerning public commemoration.",
+    "Stepping directly into the municipal fray, Donald Trump issued a stern warning and slammed the decision to alter the airport's longstanding moniker. The intervention highlights how deeply localized administrative choices can quickly intersect with prominent national political figures. President Trump specifically threatened the Orange County facility over the removal of John Wayne's name, amplifying the stakes of the ongoing dispute. Such high-level pushback demonstrates the profound resonance that cultural symbols continue to hold across the American political landscape.",
+    "Defense of the actor's prominent place on the terminal has surfaced across various regional media outlets and commentary pages. A prominent piece published in the Los Angeles Times forcefully argued why the airport should have retained its original name. These perspectives emphasize the enduring cultural footprint of the classic film star despite contemporary reckonings with his personal history. Supporters of keeping the moniker view the potential removal as an erasure of regional identity and cinematic history.",
+    "The unfolding controversy captures the complex tensions surrounding how modern public institutions honor figures from the past. Public authorities are increasingly forced to balance historical reverence with contemporary community standards when managing civic infrastructure. As the schedule to remove John Wayne's name from the California airport approaches, the debate remains emblematic of wider societal reckonings. The situation ultimately reveals the deep divisions that persist over the public presentation of historical legacies in civic spaces."
+  ],
+  "publishedAt": "2026-12-02T23:40:13.523Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "Google News",
+    "Variety",
+    "LAist",
+    "Voice of OC",
+    "WSJ",
+    "Los Angeles Times"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTVqY0FaQlpVY3R2VGttRWswZlVfNTgwTUNuUU9lYXc0aGJmSHdwYzhSQ3gyRHRiMGxMWGNmQjIwV3FybXViYzlCOHFidnFWbXNXM21oaGJaN0ZUMHNZZnVQTGlhMUdlUnlBcGVEQ0ZCUXJIZ09wM3Y2SUEtTXlEYzZfSzVaVm1IaUE?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:35:38.888Z",
+      "detail": "Aggregated Google News reports tracking municipal developments and political commentary regarding California infrastructure"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:37:59.352Z",
+      "detail": "Compiled airport renaming events, Donald Trump's threats, and Los Angeles Times commentary from Google News sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:40:13.523Z",
+      "detail": "Wove local municipal decisions with national political pushback to examine ongoing cultural debates over historical commemoration"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Key events including Donald Trump's statements, the airport renaming dispute, and the Los Angeles Times commentary were verified and cross-referenced against the fact sheet.",
+      "timestamp": "2026-12-02T23:42:50.473Z"
+    }
+  ]
+}

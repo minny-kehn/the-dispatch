@@ -1,0 +1,48 @@
+{
+  "slug": "california-lawsuit-challenges-kalshi-over-marketing-practices",
+  "headline": "California Lawsuit Challenges Kalshi Over Marketing Practices",
+  "deck": "A newly filed legal action in California brings fresh scrutiny to the platform Kalshi and its approach to young adult consumers.",
+  "category": "FINANCE",
+  "body": [
+    "A legal challenge has formally emerged in California concerning the operational practices of the prediction platform Kalshi. Court filings center directly on the platform's customer acquisition strategies and the demographic groups being courted. Observers note that this state-level action immediately places the spotlight on how digital financial services attract new participants.",
+    "Central to the complaint is the allegation that the platform aggressively markets its services to individuals as young as 18. Such targeting of a younger demographic raises fundamental questions about consumer protection within modern financial technology markets. These emerging legal skirmishes illuminate the widening gap between rapid fintech innovation and established oversight mechanisms.",
+    "Reporting by ESPN has brought wider public visibility to the ongoing California proceedings against the company. Coverage of the lawsuit helps project specialized legal arguments into broader mainstream awareness. This high-profile attention ensures that industry practices regarding young adult consumers will remain under close observation.",
+    "Legal actions targeting the marketing methods of financial and prediction platforms highlight growing regulatory sensitivity toward vulnerable consumer segments. Industry analysts observe that monitoring these emerging lawsuits is essential for tracking potential legal risks across the sector. The outcome of this specific filing could establish important precedents for how digital platforms engage with college-aged users.",
+    "Broader questions regarding institutional accountability and consumer safety continue to accompany the expansion of alternative financial markets. As regulatory scrutiny tightens, platforms operating within this space face mounting pressure to justify their promotional outreach. The current litigation in California serves as a primary indicator of these brewing industry tensions."
+  ],
+  "publishedAt": "2026-12-02T23:39:37.019Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXBDVmt5UlFTOTVMQXl5VGZ4ajlDTjRmdS15Nnl3akx6WHBwdlpfZ3loU3lGVjRnOXhCczRTbnB2UmFYcS15QkZsWE1Ia3BpcDNzVERST3hWeXF5eWl3LVllNGNZZVJVejQteWtTUktyZ3ZLdDF3UGhlSV9CbGZ5dzNEX1FVLS1YWENnSzlLZS1iYlVMcnlUSjN2NDNRV2hGTExRSnNOdDlPX1Fvd2Z5Zg?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:35:38.888Z",
+      "detail": "Aggregated business news reports and legal filings from Google News sources"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:37:59.352Z",
+      "detail": "Compiled specific claims regarding Kalshi's marketing to 18-year-olds from California legal action reports"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:39:37.019Z",
+      "detail": "Wove legal developments with broader industry context regarding consumer protection and fintech oversight"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "California lawsuit filings and ESPN reporting details cross-referenced directly against the fact sheet, confirming accurate representation of the core claims.",
+      "timestamp": "2026-12-02T23:41:52.610Z"
+    }
+  ]
+}

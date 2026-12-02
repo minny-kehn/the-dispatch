@@ -1,0 +1,52 @@
+{
+  "slug": "ultra-orthodox-rabbis-weigh-decisions-on-israeli-leadership",
+  "headline": "Ultra-Orthodox Rabbis Weigh Decisions on Israeli Leadership",
+  "deck": "Two elderly Israeli rabbis hold the decisive weight in determining whether Prime Minister Benjamin Netanyahu is ousted from power.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Israeli politics faces a critical juncture as political figures navigate a fast-approaching mandate deadline. Negotiations currently involve ultra-Orthodox political factions, notably the UTJ, whose spiritual leaders hold significant sway over coalition decisions. The unfolding power struggle highlights the profound influence of religious authorities on secular political outcomes in the country.",
+    "Gadi Eisenkot is actively seeking to clear a final hurdle in this intense political landscape. He is aiming to swear in a government before his mandate expires on Sunday, even attempting this formidable task without the United Torah Judaism party if necessary. These frantic efforts bring the ongoing political crisis closer to a definitive resolution.",
+    "Meanwhile, the spiritual leadership of UTJ is set to meet specifically over these government talks. The choices made during these high-stakes deliberations could determine whether Benjamin Netanyahu is successfully ousted from power and whether a new government can finally be sworn in.",
+    "Analysts suggest that Eisenkot risks repeating Netanyahu's past mistakes by pursuing an alliance with ultra-Orthodox factions. Observers note that navigating these delicate coalition dynamics requires immense political caution. The ultimate direction of the new administration hinges entirely on the upcoming rulings of these influential religious figures.",
+    "Two elderly Israeli rabbis may ultimately decide if Prime Minister Benjamin Netanyahu is ousted. Their verdict will shape the immediate future of the nation's leadership and test the viability of any newly formed coalition. The coming hours will reveal whether diplomacy and mandate deadlines can overcome deep-seated political and religious divides."
+  ],
+  "publishedAt": "2026-12-02T23:38:48.108Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "The New York Times",
+    "The Times of Israel",
+    "The Jerusalem Post",
+    "Bloomberg.com",
+    "Ynetnews"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSl9GazM0V1BXbWhDQm1TVVBwLTBzam9qRUJZY21mc2hvWHhCVnJhbVpCMVBVU3Jyc2xfTGZUMVQ1R2tyQlcxSjRXNXphNGtvbHU5aDNSMHQ4SVUzQzhqWHJ2QVhrbWJnTkk1aGVTWGFqcUhvQ25kQ3Q5eXl4WXJHUWNKWHpWdDBUbllQZG9KSmtxMFFPaUNFNUNYd1pONEZtZEE3VF93?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:35:38.888Z",
+      "detail": "Aggregated international journalism and regional reporting from The New York Times, The Times of Israel, The Jerusalem Post, Bloomberg.com, and Ynetnews"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:37:59.352Z",
+      "detail": "Compiled specific political maneuverings, mandate deadlines, and coalition negotiation details from 5 media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:38:48.108Z",
+      "detail": "Wove regional reporting with political analysis to examine the influence of religious leadership on the Israeli government formation process"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Political mandates, rabbinical leadership meetings, and Eisenkot's timeline cross-referenced and verified against the core fact sheet.",
+      "timestamp": "2026-12-02T23:41:09.629Z"
+    }
+  ]
+}

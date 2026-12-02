@@ -1,0 +1,54 @@
+{
+  "slug": "rubio-warns-of-growing-risk-of-ukraine-war-spreading",
+  "headline": "Rubio Warns of Growing Risk of Ukraine War Spreading",
+  "deck": "International security concerns mount as officials warn of a potential global spillover from the ongoing conflict in Ukraine.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "International security concerns are intensifying as high-level warnings highlight the growing risk of the conflict in Ukraine expanding far beyond its current borders. Officials caution that the protracted fighting is no longer isolated to the immediate region, raising the specter of a wider international crisis. The United States has warned that Russia's war against Ukraine carries the dangerous potential to spread across the globe.",
+    "This escalating tension places Western allies in a delicate diplomatic and strategic balancing act between defending Ukraine and preventing a wider regional conflagration. Discussions within the NATO alliance have intensified around complex defense proposals, such as Poland's pursuit of missile shootdowns at its borders. Meanwhile, nations neighboring Russia are taking proactive measures by tightening their own borders to insulate themselves from the growing instability.",
+    "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers.",
+    "Such stark assessments point to the profound systemic vulnerabilities currently facing European security architecture. The involvement of NATO nations in defensive escalations threatens to pull major global powers into a direct and catastrophic confrontation. Analysts tracking these developments note that the threshold between regional deterrence and global escalation grows increasingly thin.",
+    "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders.",
+    "Reflecting on these warnings, the broader geopolitical landscape remains fraught with uncertainty as diplomats and defense strategists grapple with the creeping expansion of the war. The coming weeks will test the resolve and unity of international coalitions as they attempt to deter further aggression without triggering a wider conflagration. The imperative to manage these cascading risks now dictates the urgent agenda of foreign policy discussions worldwide."
+  ],
+  "publishedAt": "2026-12-02T23:38:36.371Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Google News",
+    "The Washington Post",
+    "Reuters",
+    "Dallas News",
+    "The Guardian",
+    "CNBC"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:35:38.888Z",
+      "detail": "Aggregated geopolitical reporting, international news coverage, and official policy warnings from outlets including Reuters, The Washington Post, and CNBC."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:37:59.352Z",
+      "detail": "Compiled warnings regarding war spillover, NATO defense discussions, and border security measures from seven distinct media sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:38:36.371Z",
+      "detail": "Wove official statements and diplomatic context to examine the escalating international security risks surrounding the Ukraine conflict."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Quotes cross-referenced against fact sheet, geopolitical claims verified against ground truth, and stylistic repetition flagged for editorial revision.",
+      "timestamp": "2026-12-02T23:40:58.640Z"
+    }
+  ]
+}

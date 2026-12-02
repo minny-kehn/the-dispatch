@@ -1,0 +1,53 @@
+{
+  "slug": "oregon-confirms-second-human-bird-flu-case-amid-growing-outbreak",
+  "headline": "Oregon Confirms Second Human Bird Flu Case Amid Growing Outbreak",
+  "deck": "Public health agencies monitor cross-species transmission risks as new human infections and dairy herd outbreaks emerge.",
+  "category": "HEALTH",
+  "body": [
+    "A second individual has tested positive for bird flu in Oregon, marking a notable development as the regional outbreak continues to expand. Public health officials are closely tracking the trajectory of the virus as additional human cases materialize in the state. This diagnosis reinforces the persistent challenges faced by medical monitors who have watched the pathogen adapt and move across populations.",
+    "Reflecting the wider agricultural footprint of the virus, the Washington State Department of Agriculture has officially confirmed Highly Pathogenic Avian Influenza within a dairy herd located in Grant County. Such livestock infections establish a direct vector for cross-species transmission that consistently concerns epidemiologists. Agricultural regions remain on high alert as containment protocols are tested by the resilience of the virus.",
+    "Complementing traditional clinical testing, broader surveillance mechanisms have captured active traces of the pathogen in community infrastructure. Specifically, the Centers for Disease Control and Prevention reported wastewater detection of H5 across a monitoring window stretching from November 15 to November 21, 2026. These environmental surveillance methods provide an early-warning radar that captures viral presence long before individuals seek clinical care.",
+    "Public health authorities rely heavily on these wastewater signals alongside individual diagnostic reports to map the true scale of exposure. Recent coverage from outlets including The Guardian, CIDRAP, and Google News highlights the multifaceted nature of the current health landscape. Alongside the unfolding events in Oregon, broader public health briefings continue to monitor parallel concerns, including dengue cases in Florida, alternative gonorrhea treatments, and Japanese encephalitis vaccines.",
+    "The convergence of dairy herd infections and multiple human cases underscores the ongoing cross-species transmission risks posed by the virus. Comprehensive monitoring through clinical testing and wastewater surveillance remains essential for tracking how the pathogen travels through communities. Public health agencies must continuously evaluate these data streams to safeguard vulnerable populations and understand the true scope of the outbreak."
+  ],
+  "publishedAt": "2026-12-02T23:40:01.276Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "The Guardian",
+    "CIDRAP",
+    "Morning Ag Clips",
+    "Avian Flu Diary",
+    "Yahoo"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2FIS3h6MUhRaW84VjVEVllHTUlCaFU4eEpxbDZudWJkeDZpLTdKNERORW1Yd0N6RmRibnZJZUh4TFBTSEdLdmVVQWV1alNZWXRxRERUQlBhZFJhMHF2SlBPOGc4VENDbGlDVjlWNF9oQl9Cb0pUMHNyV2U2Rk1wT05BUnJCUQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:35:38.888Z",
+      "detail": "Aggregated health reports, agricultural confirmations, and epidemiological surveillance data from Google News, CIDRAP, and The Guardian"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:37:59.352Z",
+      "detail": "Compiled human case counts in Oregon, WSDA dairy herd confirmations in Grant County, and CDC wastewater surveillance windows"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-02T23:40:01.276Z",
+      "detail": "Wove clinical testing updates with agricultural and environmental surveillance data to examine the evolving bird flu outbreak"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Oregon human bird flu case, WSDA Grant County dairy herd outbreak, and CDC wastewater dates verified directly against the provided fact sheet.",
+      "timestamp": "2026-12-02T23:42:39.734Z"
+    }
+  ]
+}
