@@ -1,0 +1,52 @@
+{
+  "slug": "gamestop-auctions-game-informer-vault-of-collectibles-on-ebay",
+  "headline": "GameStop Auctions Game Informer Vault of Collectibles on eBay",
+  "deck": "A massive collection of vintage gaming memorabilia has hit the online marketplace, drawing astonishing bids and pulling both GameStop and eBay into sharp financial focus.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "Digital storefronts and physical trading floors alike are turning their attention toward an extraordinary corporate liquidation sale unfolding online. GameStop has officially listed a massive collection of vintage gaming items and collectibles directly on the online marketplace eBay. This unusual offering brings a unique trove of industry history into the open market for collectors and speculators to fight over. Financial markets have quickly taken notice of the high-profile transaction, placing both GME and EBAY stocks in focus.",
+    "At the heart of this digital auction is the legendary Game Informer Vault, a treasure trove containing 14,000 gaming collectibles. This vast assortment of items spans decades of gaming culture, representing a physical archive of the medium's evolution. Such a comprehensive accumulation of memorabilia rarely surfaces outside of private museums or corporate archives. Observers watching the proceedings note that the sheer volume of pieces makes the offering an unprecedented event in the retail space.",
+    "Market interest in the archive has manifested in breathtaking fashion through staggering financial commitments on the auction platform. Bidding on eBay for the GameStop vintage items has reached an astonishing $100 million. This monumental figure highlights the massive speculative value currently surrounding rare gaming memorabilia and physical pop culture artifacts. Analysts tracking the sale point out that numbers of this magnitude demonstrate the enduring commercial power of nostalgic gaming assets.",
+    "Unusual asset management maneuvers like this one continue to redefine how traditional retail entities handle their historical inventories. By leveraging a global platform like eBay, the company has bypassed traditional auction houses to place its archival assets directly in front of millions of active users. The resulting public spectacle brings renewed attention to how corporate entities monetize deep physical reserves. Observers across the financial sector are closely monitoring how this high-stakes digital auction concludes and what it signals for future inventory strategies."
+  ],
+  "publishedAt": "2026-12-04T02:47:18.325Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Technology",
+    "Google News",
+    "CBS News",
+    "Game Informer",
+    "Bloomberg",
+    "Yahoo Finance",
+    "The Verge"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1Z0x6c2JJZ21hbGFvVjZHSHctYl9GaDVWMkE4RmNucHRoam5pTVhkM1NTc1FPeFdndGNLZXpVQlMtdGVwcGdrdUVjb3ZzcmRLU1YtQ1o5Z3BEemszT3lDeUY4X0hGNGNIbEZ6S09ZaWJWVDVGMTRRdWp5TQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:43:22.384Z",
+      "detail": "Aggregated reports from CBS News, Bloomberg, Yahoo Finance, The Verge, and Game Informer covering the digital auction event."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:47:03.349Z",
+      "detail": "Compiled specific item counts, bidding figures, platform details, and stock impact analyses from multiple financial and technology news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:47:18.325Z",
+      "detail": "Wove asset management details with market data to examine the financial and cultural implications of the high-value eBay auction."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Collectible count and bidding figures verified against fact sheet; stock focus accurately noted.",
+      "timestamp": "2026-12-04T02:51:15.549Z"
+    }
+  ]
+}

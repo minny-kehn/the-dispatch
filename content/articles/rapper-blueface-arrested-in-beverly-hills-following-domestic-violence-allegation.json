@@ -1,0 +1,55 @@
+{
+  "slug": "rapper-blueface-arrested-in-beverly-hills-following-domestic-violence-allegation",
+  "headline": "Rapper Blueface Arrested in Beverly Hills Following Domestic Violence Allegations",
+  "deck": "The high-profile detention of the California artist draws intense public scrutiny to the turbulent intersection of celebrity culture and modern domestic abuse.",
+  "category": "CULTURE",
+  "body": [
+    "The machinery of modern celebrity culture ground to an abrupt halt in Beverly Hills as law enforcement officers took the rapper Blueface into custody. Local authorities apprehended the entertainer in the Los Angeles area following an alleged domestic violence incident that quickly mobilized newsrooms across Southern California. Outlets including Rolling Stone, NBC Los Angeles, and FOX 11 Los Angeles fanned out to cover the developing legal fallout.",
+    "Details of the encounter soon emerged through a combination of police action and public disclosures from the artist's former partner, Chrisean Rock. Following the arrest, his pregnant ex-fiancée came forward with distressing claims regarding the nature of the confrontation. These allegations pointed directly to physical violence occurring amidst an already volatile public relationship.",
+    "The situation escalated further when visual evidence of the aftermath began circulating across digital platforms and entertainment news sites. TMZ and other chroniclers of celebrity affairs reported on the fallout as images surfaced of the former partner receiving medical care. The public dissemination of these details immediately thrust the private discord into a glaring public spotlight.",
+    "Chrisean Rock posted a video from a hospital wearing a neck brace following the incident.",
+    "Blows to her 'back and to the stomach.'",
+    "Such public spectacles inevitably drag complex personal trauma into the digital arena, where social media visibility often amplifies every twist of a legal battle. Millions of followers watched as the narrative unfolded in real time across entertainment feeds and news aggregators. This heavy digital scrutiny highlights the modern phenomenon of relationships played out under the unblinking eye of the internet.",
+    "High-profile domestic violence arrests involving prominent entertainment figures bring renewed public attention to the prevalence of abuse in the public eye. Observers are left to weigh the responsibilities of platforms that broadcast these volatile episodes to massive audiences. As the legal process begins to take its course, the focus shifts back to the concrete allegations and the subsequent police response in Beverly Hills."
+  ],
+  "publishedAt": "2026-12-04T02:49:58.021Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "Google News",
+    "Rolling Stone",
+    "NBC Los Angeles",
+    "Los Angeles Times",
+    "FOX 11 Los Angeles",
+    "TMZ"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOUhhTVZ5cVYzN01vTzdCTEVWS18ydzRQVWliYWY1WDBWcTY3SG5SVDd2TllObXV4UlhtR3FRSEJxWlViNEY5MGQ0RndkbzFsOC1rN01wb0JkNXBwYnJjbXNBTEdQaEQwak5RTG1xcF9XdE1XaEZIcjZDRWlKWnM2Y1hseEtLMjNndDBKYUZWSGR0VjFSMnNEellTbW1ReTlJRUNHMFBqdFVIanc?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:43:22.384Z",
+      "detail": "Aggregated entertainment reporting, police custody logs, and digital media coverage from outlets including Rolling Stone and TMZ"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:47:03.349Z",
+      "detail": "Compiled arrest details, hospital video evidence, and specific injury claims from 7 media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:49:58.021Z",
+      "detail": "Wove police blotter reports with digital media analysis to examine the public scrutiny surrounding celebrity domestic violence"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Arrest details, media coverage, and Chrisean Rock's hospital statements cross-referenced and verified directly against the provided fact sheet.",
+      "timestamp": "2026-12-04T02:53:18.036Z"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "wisconsin-outbreak-triggers-first-u-s-congenital-measles-fatality",
+  "headline": "Wisconsin Outbreak Triggers First U.S. Congenital Measles Fatality",
+  "deck": "A newborn infant has died of congenital measles contracted in the womb as Wisconsin grapples with the second-largest outbreak in the country this year.",
+  "category": "HEALTH",
+  "body": [
+    "Public health officials in Wisconsin have confirmed a devastating milestone in the nation's ongoing struggle with infectious disease. A newborn infant has died from congenital measles after contracting the virus in the womb. This tragic event marks the first time such a fatality has been recorded in the United States during the current surge of cases.",
+    "State health authorities report that Wisconsin currently harbors the second-largest measles outbreak in the entire country this year. The convergence of rising infection rates and this unprecedented infant death places a harsh spotlight on the vulnerabilities of pregnant women and newborns. Medical professionals are confronting a rapidly worsening clinical landscape as the virus finds footholds in under-immunized communities.",
+    "These escalating public health dangers have prompted an immediate response from the medical community across the region. Doctors are issuing urgent appeals for widespread vaccination to halt the relentless transmission of the virus. Clinical leaders emphasize that immunization remains the primary defense against further tragedy as cases and deaths continue to grow across Wisconsin.",
+    "Reflecting on the broader implications of the outbreak, epidemiologists note that measles poses severe and unpredictable risks to infants who are too young to receive routine immunizations themselves. The loss of a newborn underscores the profound collateral damage that vaccine-preventable diseases can inflict when community immunity falters. Health systems remain on high alert as they monitor the unfolding crisis and urge swift public compliance with vaccination guidelines."
+  ],
+  "publishedAt": "2026-12-04T02:49:30.379Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "The Hill",
+    "NBC News",
+    "WBAY",
+    "The Washington Post",
+    "WPR",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFZ3MXI2MzRYc016YWM3OXA0bnVIZ0Vjd3pQems1bU4yZGtLeG9tcC1Rb3h6QkcwcUdyem5GOW1XcG5KMDUtUFZLaXg3UC15UjBQQmpJaVo5ZU5CbVAtcWVNbHpkZEZHZGJWS05aSWQzalFBWXRkTWtmTWFsdGFvNmVYWdIBiAFBVV95cUxPdFlIU0tBdmxXV0lteG1wa1Z5R2UwblN6LUJNelBHdFg2SHJ0Z3lBdFhPazF2N1A1VFk4a25uS0p2cjhOdkQyUnNWWkNCRVdqNVFTVVc3OHRDbGlxa1JpNDdzSGxHTC1oYVhHbkFXMnkyRUVlbVVfX1F1cUFOWmVHQ3pNNWM0d1lQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:43:22.384Z",
+      "detail": "Aggregated reporting from outlets including The Hill, NBC News, WBAY, The Washington Post, and Wisconsin Public Radio"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:47:03.349Z",
+      "detail": "Compiled facts regarding the first U.S. congenital measles death, Wisconsin outbreak rankings, and public health vaccination appeals from 5 media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:49:30.379Z",
+      "detail": "Wove health data and public safety warnings into a comprehensive narrative examining the human toll of the Wisconsin measles outbreak"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Medical fatality claims, outbreak rankings, and public health statements cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-04T02:52:52.371Z"
+    }
+  ]
+}

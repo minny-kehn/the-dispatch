@@ -1,0 +1,51 @@
+{
+  "slug": "missouri-fatality-reveals-hidden-danger-of-tick-linked-meat-allergy",
+  "headline": "Missouri Fatality Reveals Hidden Danger of Tick-Linked Meat Allergy",
+  "deck": "A recent medical report details a rare fatal case of alpha-gal syndrome following a cheesesteak meal, deepening mysteries surrounding the tick-borne condition.",
+  "category": "HEALTH",
+  "body": [
+    "A quiet tragedy in Missouri has cast a harsh spotlight on an increasingly recognized medical puzzle that links tick bites to severe dietary dangers. Medical literature has long documented alpha-gal syndrome as a peculiar and frightening condition, but fatal outcomes remain exceedingly rare. Recent documentation of this specific fatality has therefore startled clinicians and researchers alike.",
+    "Details emerging from the case point directly to a routine meal, a cheesesteak, which unexpectedly triggered the lethal chain reaction in the victim. The syndrome itself operates as a tick-linked meat allergy, compelling the human immune system to mount a dangerous defense against red meat and mammalian products. Such sudden escalations push an already vulnerable population of undiagnosed sufferers closer to the brink of severe medical crises.",
+    "Medical reports published across specialized outlets have detailed the exact progression of this rare fatal case, prompting immediate re-evaluations within clinical settings. Analysts suggest that the incident deepens the mystery surrounding how the tick-linked allergy advances so rapidly in certain individuals. Furthermore, health professionals are grappling with the unsettling possibility that many similar cases have gone completely unrecognized across the United States.",
+    "The broader implications of the Missouri fatality point directly toward systemic gaps in diagnosing tick-induced ailments before they reach a critical stage. Public health authorities note that as tick populations continue to expand geographically, awareness and patient management must adapt to the rising threat. Understanding these rare, fatal events becomes an urgent necessity for physicians striving to catch missed cases of the allergy in everyday practice."
+  ],
+  "publishedAt": "2026-12-04T02:49:45.414Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Ars Technica",
+    "CIDRAP",
+    "MedPage Today",
+    "ScienceAlert",
+    "People.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFJqQmZESjJya0tGc1lCOE9FeXdlNmg0QjJmdVpYb2M2NXJDQXcwdDlRbUNHWVFmbzByRFBtVXE1VmU0TGFacWVXaVhERjJvZHlrQWNhbVJKVkJZTjBYbGxZR2Vabl81U3hPRXh6RkVFRTE4cktjbkhCWWtzZkdEVGl3M1NHaHRpT2huMjUtRVpCU1FCUlkxSEZBWFppd1pPOHpqc0xPM3hJVmN5?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:43:22.384Z",
+      "detail": "Aggregated health reports, medical journal summaries, and science journalism coverage from outlets including Ars Technica, CIDRAP, and People.com"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:47:03.349Z",
+      "detail": "Compiled event details of the Missouri fatality, medical report documentation, and expert health analyses from 6 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:49:45.414Z",
+      "detail": "Wove clinical findings with broader public health context to examine the underdiagnosed risks of alpha-gal syndrome"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Medical case details, geographic origin, and analytical implications rigorously cross-referenced against the provided fact sheet.",
+      "timestamp": "2026-12-04T02:53:07.234Z"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "trump-discloses-unexpected-phone-call-from-fed-official-warsh-ahead-of-central-b",
+  "headline": "Trump Discloses Unexpected Phone Call From Fed Official Warsh Ahead of Central Bank Meeting",
+  "deck": "A newly revealed communication between political leadership and a Federal Reserve official brings renewed scrutiny to monetary policy discussions and central bank independence.",
+  "category": "FINANCE",
+  "body": [
+    "Recent public statements from Donald Trump have drawn intense focus to the delicate relationship between political figures and monetary policymakers. According to reports from major financial outlets, the discussion involved direct communication between the former president and Federal Reserve official Warsh just prior to a crucial central bank meeting. Such interactions invariably command the attention of global markets, where investors parse every signal for potential shifts in monetary direction.",
+    "During their dialogue, the participants reportedly reviewed key economic indicators, touching directly upon recent jobs data. Financial observers and market participants closely scrutinize these exchanges, as they often shape public perceptions regarding the operational independence of the nation's central banking system. These reports come as central bankers weigh complex pressures regarding employment figures and price stability.",
+    "Trump claimed that the Fed representative initiated the contact specifically to laud the robust condition of the domestic marketplace. Public commentary surrounding these private communications highlights the ongoing friction between political expectations and institutional policymaking.",
+    "There has never been anything like it.",
+    "Amplifying his critique of current monetary governance, Trump pointedly criticized what he termed the Fed's inflation yips. He argued that the underlying strength of the broader economy actively demands lower interest rates to sustain its momentum. These assertions feed directly into ongoing debates about the appropriate timing and magnitude of central bank interventions.",
+    "Interactions and communications between political figures and central bank officials regarding economic data and interest rate policies are closely scrutinized by markets. Public commentary on these discussions can influence perceptions of central bank independence and future monetary policy decisions. Market analysts continue to monitor how these public disclosures might shape institutional credibility in the months ahead."
+  ],
+  "publishedAt": "2026-12-04T02:49:16.953Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "CNBC",
+    "The New York Times",
+    "Fox Business",
+    "WSJ",
+    "Politico"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUDlnaFp5Ri1WUVp2N0N4SnpoU1FRMVpid0w0RjBFenhQYVcyTVBnbkhwQTA0eG1Ma1EwdVh5X3lTcVFFSHJLTUtuT3hHUnVGVmZyREJGbFZZVFUzR2JhY2NzWjFpMXFWS2hNbFZqZmlYRWw5ejZoYWVqRXBWME9JNDk5ZXVnNkdLOHlNdzJuREw0QmttZFlCYTNHUm9tMERDc3JmWtIBqgFBVV95cUxPUXFWeVR4UVVsVnNLWHRQVm8ydWRPRmVlazVoR0E1ZEI0c1pZckp0MUxXYnhNem44WnozMlhfRDZDb2o0SW5WVkZuX2JxbE5oZTBmbWZLdVlDQVMtakJXOWMwTlBsbWd0eUNIVDhLWEhLUGNWRGp0WnJSMU5FZEhyenExT0FuWkRCc1JDZ2dyY0FTQjV4T0M1MjNkMVVXd0pYck1NMzFRVU4zUQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:43:22.384Z",
+      "detail": "Aggregated financial journalism reports and statements from CNBC, The New York Times, Fox Business, WSJ, and Politico"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:47:03.349Z",
+      "detail": "Compiled specific claims regarding communications between Trump and Federal Reserve official Warsh, jobs data discussions, and interest rate commentary from 5 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-04T02:49:16.953Z",
+      "detail": "Wove reported statements with market context to examine the implications of political and central bank communications on monetary policy perception"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Federal Reserve communication disclosures and direct quotes from Donald Trump cross-referenced and verified against the official fact sheet.",
+      "timestamp": "2026-12-04T02:52:39.135Z"
+    }
+  ]
+}
