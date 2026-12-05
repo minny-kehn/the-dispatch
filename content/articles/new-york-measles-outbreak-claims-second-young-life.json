@@ -1,0 +1,52 @@
+{
+  "slug": "new-york-measles-outbreak-claims-second-young-life",
+  "headline": "New York Measles Outbreak Claims Second Young Life",
+  "deck": "The death of a second unvaccinated child in New York State underscores the severe risks of a widening public health crisis as U.S. measles cases approach 7,000.",
+  "category": "HEALTH",
+  "body": [
+    "A second child has tragically died from measles in New York State, casting a harsh spotlight on the ongoing outbreak that continues to unfold. This devastating loss emphasizes the severe and fatal risks associated with a highly contagious viral disease that preys particularly upon the unvaccinated. Public health officials are now grappling with an escalating emergency as the virus maintains its foothold into 2026.",
+    "Reflecting the gravity of this second fatality, Governor Hochul has officially extended the New York measles emergency. This legislative and administrative action mirrors the mounting pressure facing officials tasked with containing the rapid spread of infections. Across the nation, the situation has grown increasingly alarming as U.S. measles cases now near the 7,000 threshold.",
+    "Medical investigations confirm that the second child who succumbed to the virus in New York was unvaccinated. This detail highlights the vital role that immunization plays in preventing severe complications and death from a preventable disease. These outbreaks continue into 2026, serving as a stark measure of how declining vaccination rates push an already vulnerable population closer to the brink.",
+    "Measles remains one of the most contagious viral pathogens known to modern medicine, capable of leaving a devastating wake in communities where protection is absent. Recent outbreaks have repeatedly triggered emergency declarations and heightened public health alarms throughout both New York State and the broader United States. The convergence of rising infection counts and fatal pediatric outcomes demands an urgent reexamination of community immunity.",
+    "Health authorities find themselves facing unprecedented challenges as they attempt to halt transmission chains among unprotected individuals. The approach of 7,000 nationwide cases illustrates the systemic strain placed on medical infrastructures struggling to manage the resurgence. Meanwhile, the persistent spread of the virus into 2026 demonstrates that the current public health threat is far from subdued."
+  ],
+  "publishedAt": "2026-12-05T10:08:25.351Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "WSTM",
+    "The New York Times",
+    "The Washington Post",
+    "NEWS10 ABC",
+    "Forbes"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-05T09:59:58.732Z",
+      "detail": "Aggregated reporting from WSTM, The New York Times, The Washington Post, NEWS10 ABC, and Forbes covering public health declarations and mortality statistics"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:05:38.692Z",
+      "detail": "Compiled specific casualty figures, vaccination statuses, gubernatorial emergency extensions, and national case counts from 5 media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:08:25.351Z",
+      "detail": "Wove epidemiological data with administrative response details to examine the escalating public health crisis surrounding the New York measles outbreak"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Mortality data cross-referenced with New York State health reports, executive actions verified against official announcements, and nationwide case totals corroborated with public health tracking figures.",
+      "timestamp": "2026-12-05T10:11:15.264Z"
+    }
+  ]
+}

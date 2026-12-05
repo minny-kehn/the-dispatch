@@ -1,0 +1,52 @@
+{
+  "slug": "chamberlain-myq-terms-claim-permanent-data-and-ai-training-license",
+  "headline": "Chamberlain myQ Terms Claim Permanent Data and AI Training License",
+  "deck": "Smart home manufacturer Chamberlain introduces updated terms and conditions granting broad licensing rights over user data and home camera footage.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "The modern promise of domestic convenience has long required a quiet surrender of personal privacy. Smart home device manufacturer Chamberlain has now tested the boundaries of that trade by introducing updated myQ terms and conditions. These new user agreements reportedly grant the company sweeping and permanent licensing rights over consumer data. Such sweeping provisions turn everyday residential routines into corporate assets.",
+    "Central to these updated agreements is the integration of automated machine learning systems into household spaces. According to reports from multiple technology publications including The Verge and MLQ.ai, Chamberlain may utilize consumer data and camera video to train artificial intelligence. This prospective harvesting transforms private garages into data collection hubs for corporate model training. Homeowners inviting connected technology into their dwellings find themselves inadvertently contributing to proprietary algorithms.",
+    "The language within the updated documentation leaves little room for ambiguity regarding the permanence of these permissions. Specifically, Chamberlain's myQ terms claim a perpetual license to camera video captured on customer premises. Further detailing this corporate reach, reports from RuntimeWire note that the 2027 myQ terms explicitly claim a perpetual artificial intelligence training license for garage footage. Outlets such as The Tech Buzz have similarly emphasized that the manufacturer claims a permanent license to home video footage.",
+    "These sweeping provisions cast a harsh spotlight on the uneasy coexistence between domestic automation and personal autonomy. Granting companies permanent licenses to private home video footage for potential artificial intelligence training highlights ongoing tensions surrounding user data ownership. Consumers increasingly discover that the price of smart home utility involves signing away perpetual rights to the intimate details of their daily lives. Safeguarding personal boundaries in an era of ubiquitous connectivity remains an urgent challenge for ordinary households."
+  ],
+  "publishedAt": "2026-12-05T10:05:50.908Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Technology",
+    "The Verge",
+    "MLQ.ai",
+    "RuntimeWire",
+    "The Tech Buzz",
+    "Yahoo Tech",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlVOaEs5eTZITFBJRklqTmtYcW5kbWtHdFA1S3F1Y0U0Q3I2WjdyaVctQUhBbmVsdWp3U2R6ZE51bUx1VGhKbTJjN0lVcy1LUVVtb2FkZGRWZWI5SlJGZDdFUG1JUkFneXpGWVVZd3kzNDJlemg5aUlGYTNoV05LTFpUa2l1Q2laNnYxbW1FOVYxelVZNWRwQUdqRncxem0tYzlzejljRWlxaVI2YkVwVnRzdFY?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-05T09:59:58.732Z",
+      "detail": "Aggregated technology reporting from The Verge, MLQ.ai, RuntimeWire, The Tech Buzz, and Yahoo Tech."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:05:38.692Z",
+      "detail": "Compiled specific terms regarding permanent data licenses, perpetual camera video permissions, and artificial intelligence training clauses from 5 technology sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:05:50.908Z",
+      "detail": "Wove technical licensing details with broader privacy implications to examine the tension between smart home convenience and data ownership."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Chamberlain myQ terms and licensing claims verified against technology publication reports and provided ground truth fact sheet.",
+      "timestamp": "2026-12-05T10:09:14.266Z"
+    }
+  ]
+}

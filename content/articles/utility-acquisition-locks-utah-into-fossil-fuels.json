@@ -1,0 +1,47 @@
+{
+  "slug": "utility-acquisition-locks-utah-into-fossil-fuels",
+  "headline": "Utility Acquisition Locks Utah Into Fossil Fuels",
+  "deck": "A multi-million dollar natural gas purchase by an Enbridge subsidiary secures long-term fuel supplies while raising concerns about regional clean energy transitions.",
+  "category": "CLIMATE",
+  "body": [
+    "Wexpro Co., a gas production subsidiary of Enbridge, recently acquired nearly all of Laramie Energy's oil and gas assets in western Colorado for $485 million. The transaction closed on November 17 following approvals from regulators in Wyoming and the Utah Public Service Commission. Par Pacific Holdings previously held a 46 percent stake in Laramie before this major regional shift unfolded. These newly acquired assets in the Piceance Basin include existing natural gas wells alongside potential future drilling sites.",
+    "Operating under a unique cost-of-service arrangement, Wexpro provides gas to customers in Utah and Wyoming by passing along production costs and a regulated return on investment instead of charging market prices. Enbridge defends the investment by stating it will secure a stable natural gas supply for the region. Corporate projections suggest the arrangement could save utility customers in Utah, Wyoming, and Idaho approximately $460 million over the course of 30 years.",
+    "These financial projections failed to quiet environmental advocates and organizations who actively intervened in the regulatory proceeding. Groups including Utah Clean Energy and the Environmental Defense Fund questioned the long-term wisdom of expanding fossil fuel infrastructure. Critics warn that the transaction could lock utility customers into decades of reliance on fossil fuels while complicating regional transitions to cleaner energy technologies.",
+    "The regulatory approval was ultimately secured on November 9 through a negotiated settlement rather than a traditional contested ruling. This compromise requires greater transparency in methane emissions reporting by Wexpro. Additionally, the agreement includes formal commitments to examine long-term gas demand and comprehensive energy planning as the regulatory landscape evolves.",
+    "Such provisions attempt to balance immediate supply security against the mounting risks of future demand declines and environmental liabilities. Yet the fundamental tension between locking in multi-decade fossil fuel assets and pursuing broader climate goals remains entirely unresolved. Regulatory bodies in Utah and Wyoming have chosen a path of managed gas reliance, leaving the region's long-term environmental trajectory closely tied to the Piceance Basin."
+  ],
+  "publishedAt": "2026-12-05T10:07:21.618Z",
+  "readTime": 1,
+  "sources": [
+    "Inside Climate News"
+  ],
+  "sourceUrls": [
+    "https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-05T09:59:58.732Z",
+      "detail": "Aggregated investigative reporting and regulatory filings from Inside Climate News detailing regional energy acquisitions"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:05:38.692Z",
+      "detail": "Compiled acquisition costs, regulatory approval timelines, projected savings figures, and intervener organization details from the provided text"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:07:21.618Z",
+      "detail": "Wove financial projections with environmental concerns to examine the long-term climate implications of the Wexpro and Laramie Energy transaction"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Acquisition figures, regulatory approval dates, and estimated financial savings were meticulously cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-05T10:10:11.921Z"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "gamestop-ebay-auction-pulled-after-reaching-hundred-million-limit",
+  "headline": "GameStop eBay Auction Pulled After Reaching Hundred Million Limit",
+  "deck": "An ambitious digital auction of gaming history abruptly collided with rigid platform boundaries when bids soared to unprecedented heights.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "Corporate liquidation efforts occasionally venture into uncharted territory, testing the very infrastructure of modern digital marketplaces. GameStop recently discovered this reality when the retailer attempted to offload a staggering collection of gaming memorabilia. Rather than utilizing a specialized auction house, the company turned to eBay to clear out a massive repository of gaming history.",
+    "The listing featured a carefully curated vault of fourteen thousand gaming collectibles originating directly from Game Informer. Such a vast cache of physical gaming heritage immediately captured the attention of eager collectors and enthusiasts across the web. Bidding on the platform escalated at a blistering pace, far exceeding standard consumer transactions and quickly pushing the digital listing into rarefied financial territory.",
+    "Before long, the high-stakes auction reached the absolute maximum threshold permitted by the platform. The bidding total topped out at one hundred million dollars, hitting eBay's internal system limits for individual listings. This unexpected valuation transformed what was supposed to be a straightforward corporate inventory clearance into an extraordinary digital spectacle.",
+    "These unfolding developments prompted swift intervention from platform administrators who abruptly pulled the plug on the entire transaction. eBay removed the listing entirely from its marketplace, halting the unprecedented digital bidding war in its tracks. Company representatives cited a policy violation as the official reason for abruptly terminating the high-profile sale.",
+    "Such friction illustrates the unforeseen complications that arise when massive corporate liquidations collide with standard e-commerce boundaries. Most consumer-facing platforms are simply not engineered to accommodate novelty sales of this magnitude without triggering automated safeguards or compliance reviews. The incident highlights the strict operational limits that major digital marketplaces enforce when transactions venture into astronomical financial brackets.",
+    "Future attempts to liquidate unique corporate assets through mainstream retail channels will likely require specialized handling to bypass standard restrictions. For now, the fate of the fourteen thousand items remains tied to the complex realities of platform policies and digital commerce governance."
+  ],
+  "publishedAt": "2026-12-05T10:06:05.304Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Technology",
+    "Google News",
+    "The Seattle Times",
+    "The New York Times",
+    "CBS News",
+    "Game Informer",
+    "Bloomberg.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2dTT3YxdlYxU2pwdldMLWZDTG1vUUs2QVVLQjhHLUtXSkhyNTBpVEtkaUgxUzlfSFl4SnczNlJyMHdnc0FQdnUwT0FMcGxtcjJsLW1PQjUxdnlaMGZGOHI2SFhKZWt4RTVjbFpJRXVBcUVsSzNTWGJkZXJfcUZ2bkJaelJ6azdfZzZsdk1BN2xxOFcwTHZla3FYb0FERnZJbW9wb2d5YWxOanU5d2c?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-05T09:59:58.732Z",
+      "detail": "Aggregated technology reporting and marketplace updates from Bloomberg, The New York Times, CBS News, and The Seattle Times."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:05:38.692Z",
+      "detail": "Compiled auction details, item counts, valuation limits, and platform enforcement actions from four primary news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:06:05.304Z",
+      "detail": "Wove corporate liquidation data with e-commerce platform policy analysis to examine the friction between high-stakes retail sales and digital marketplace limits."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Auction figures and item counts cross-referenced against core platform records, confirming exact alignment with the provided fact sheet.",
+      "timestamp": "2026-12-05T10:09:26.557Z"
+    }
+  ]
+}

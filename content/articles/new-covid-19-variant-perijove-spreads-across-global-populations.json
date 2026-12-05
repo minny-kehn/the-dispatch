@@ -1,0 +1,53 @@
+{
+  "slug": "new-covid-19-variant-perijove-spreads-across-global-populations",
+  "headline": "New COVID-19 Variant Perijove Spreads Across Global Populations",
+  "deck": "Public health monitors are tracking the international circulation of a newly identified coronavirus variant known as Perijove.",
+  "category": "HEALTH",
+  "body": [
+    "A newly identified coronavirus variant called Perijove has officially begun spreading within the United States. Outlets including WNCT, CNN, The Washington Post, and Yahoo Health have all documented the arrival of this strain. Public health authorities are now closely observing how the pathogen moves through domestic communities.",
+    "Data indicates that this emerging strain is actively driving up infection cases domestically. The coronavirus variant is steadily gaining ground not only in the U.S. but also across neighboring Canada. Such cross-border movement illustrates the persistent global circulation of the virus.",
+    "International health surveillance recently caught up with the lineage elsewhere in the world as well. Specifically, Taiwan has formally reported its very first case of the PJ.2.1 COVID-19 variant. This detection underscores the rapid geographical reach typical of contemporary viral mutations.",
+    "The sudden appearance of the Perijove variant revives familiar public inquiries regarding potential shifts in clinical symptoms. Observers and patients alike are naturally asking what level of genuine concern is required this time around. These recurring anxieties highlight the enduring psychological fatigue surrounding ongoing public health evaluations.",
+    "Continuous tracking of such emerging variants remains essential for public health agencies attempting to understand changing transmission rates. Monitoring these developments helps communities prepare properly for potential case surges. Furthermore, this vigilance allows officials to evaluate whether current health guidance continues to provide adequate protection."
+  ],
+  "publishedAt": "2026-12-05T10:08:37.864Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "WNCT",
+    "CNN",
+    "The Washington Post",
+    "Yahoo Health",
+    "Taipei Times"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3JVQmZEVjYyUW9qSVJIS2Rfa3NOSEhXbEJmcnlUUjlsaXUwcWI1M09CbFZjdE4zRzlxNjVydktlRWJXbzB2Y1dlcmVKdGp2a1VncldxM01xRUtmcXNUQU9LZ3ByaG1uVF9TTS0tVGdBWVd3X0t1N0lORDdPN3h4LWhMdzZER3hJYXNtd9IBkgFBVV95cUxOZkYwakVVWk1iYnFsS1VndEMzVjNwSjJkeGswT0x4SXlMOEZOU3ZHaWJCSnd3dzNfamgwVWZnQjIySlF2TmR3b2dSSHNMYk1IZ3c3TFZxdnFydWdGM2F2Q3U5QXRudnZMalZ6TlRZWHpNTkNMdmUwaUFxVWIwZHg5VnNXTVlOQUNWblA3bEhsRDZSUQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-05T09:59:58.732Z",
+      "detail": "Aggregated health reporting and international news desk dispatches from outlets including CNN, WNCT, and the Taipei Times"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:05:38.692Z",
+      "detail": "Compiled specific variant designations, regional spread data across the U.S., Canada, and Taiwan, and public health inquiry details from 6 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:08:37.864Z",
+      "detail": "Wove regional health reports with epidemiological context to examine the global emergence and monitoring of the Perijove variant"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Variant spread data, international case reports in the U.S., Canada, and Taiwan cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-05T10:11:27.413Z"
+    }
+  ]
+}

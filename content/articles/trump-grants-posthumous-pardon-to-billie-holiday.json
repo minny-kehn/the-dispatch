@@ -1,0 +1,52 @@
+{
+  "slug": "trump-grants-posthumous-pardon-to-billie-holiday",
+  "headline": "Trump Grants Posthumous Pardon to Billie Holiday",
+  "deck": "President Donald Trump has cleared the legendary jazz singer of a historical federal drug conviction from the 1940s.",
+  "category": "CULTURE",
+  "body": [
+    "President Donald Trump has officially granted a posthumous pardon to the celebrated singer and jazz legend Billie Holiday. This administrative action addresses a federal drug conviction that dates back to the 1940s, a legal burden that heavily impacted both her life and her storied career. The decision places a fresh spotlight on the complex struggles faced by cultural icons of her era who frequently found themselves targeted by law enforcement.",
+    "Throughout her lifetime, Holiday's brilliance on stage was continually overshadowed by aggressive policing and the strict drug laws of mid-century America. The historical conviction in question became a defining obstacle during a career that forever altered the landscape of American music. By wiping the slate clean decades after her passing, the recent federal action brings renewed attention to the specific criminal justice history surrounding her 1940s case.",
+    "Posthumous pardons for historical cultural figures serve a vital function in acknowledging past judicial actions and the systemic hurdles navigated by celebrated artists. Legal gestures of this nature formally recognize the heavy burdens carried by performers who shaped the nation's cultural fabric under hostile conditions. Observers note that such pardons offer a measure of retroactive justice, even if they arrive generations too late to alter the lived reality of the artist.",
+    "Alongside the historic clearance granted to Holiday, the presidential action also extended a pardon to recording artist Anuel AA. This pairing links a foundational figure of American jazz history with a contemporary voice from the modern music industry. The simultaneous announcements reflect the diverse array of cases evaluated by the administration during this recent round of clemency decisions."
+  ],
+  "publishedAt": "2026-12-05T10:08:50.455Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "AP News",
+    "BBC",
+    "The Guardian",
+    "PBS",
+    "Billboard",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-05T09:59:58.732Z",
+      "detail": "Aggregated entertainment news reports, cultural analyses, and public records from AP News, BBC, The Guardian, PBS, and Billboard"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:05:38.692Z",
+      "detail": "Compiled pardon details, historical timeframes, and associated musical figures from 6 media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-05T10:08:50.455Z",
+      "detail": "Wove historical context with modern clemency announcements to examine the significance of Holiday's posthumous pardon"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Historical pardon events verified against presidential executive actions and cross-referenced with the provided fact sheet.",
+      "timestamp": "2026-12-05T10:11:38.389Z"
+    }
+  ]
+}
