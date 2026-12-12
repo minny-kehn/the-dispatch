@@ -1,0 +1,54 @@
+{
+  "slug": "gotye-sues-doechii-and-umg-over-unpaid-sample-in-hit-song-anxiety",
+  "headline": "Gotye Sues Doechii and UMG Over Unpaid Sample in Hit Song Anxiety",
+  "deck": "The singer has launched a legal challenge against the rapper and Universal Music Group over a globally recognized track.",
+  "category": "CULTURE",
+  "body": [
+    "A massive legal battle has officially erupted within the contemporary music industry over the use of a globally recognizable hook. Singer Gotye has initiated legal action against rapper Doechii, targeting her prominent track 'Anxiety'. According to reports from major outlets like Billboard and the BBC, the core of the dispute involves the unauthorized or unpaid incorporation of musical elements.",
+    "Specifically, the litigation revolves around the iconic sample taken from Gotye's career-defining smash 'Somebody That I Used to Know'. This bombshell lawsuit brings sharp focus to the intricate and often precarious world of copyright enforcement in modern hip-hop and pop production. The presence of such a recognizable sonic footprint made the track a standout hit, but it has now triggered a significant financial reckoning.",
+    "Court documents reveal that the singer is seeking substantial damages for the alleged failure to properly compensate creators. Gotye filed a ten million dollar lawsuit stating he has not been paid for the sample used in Doechii's song 'Anxiety'. Such staggering figures reflect the immense commercial value tied to legacy hooks in today's fast-moving streaming ecosystem.",
+    "Industry heavyweight Universal Music Group is also named as a defendant in the lawsuit alongside rapper Doechii. The inclusion of the major label elevates the stakes of the proceeding, pulling corporate infrastructure directly into the courtroom. Legal analysts note that disputes involving corporate distributors alongside individual artists typically expose deep friction in how clearance agreements are negotiated and executed.",
+    "These reports come as copyright holders increasingly scrutinize digital-era releases for uncredited or inadequately cleared interpolations. The modern landscape thrives on nostalgic callbacks and familiar samples, yet the financial mechanics behind them frequently lag behind artistic execution. This particular case highlights ongoing legal and financial disputes in the music industry regarding copyright infringement and sample clearances involving major artists and record labels.",
+    "Reflecting on the long-term impact of the dispute, observers point to the high financial stakes and complex clearance processes required when sampling globally recognized hits. Record labels and artists alike must now navigate tighter scrutiny as creators demand rigorous accounting for their intellectual property. As the litigation proceeds through the courts, the outcome may well establish a crucial precedent for how major pop and hip-hop collaborations handle legacy samples in the future."
+  ],
+  "publishedAt": "2026-12-12T16:22:51.079Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Entertainment",
+    "The Cut",
+    "BBC",
+    "Billboard",
+    "Reuters",
+    "AP News",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR3Z6WDhOS2V5b1VOUktYdG9wRjMzeFNLRWZpdzZnN0FnZzJXZGNHamhxOVFmUFNSXzhBSDlILWR1b1hBZWw4Z1g4SDhXWG55RFp2UldXd0tPbVB3UHJlNlZaMXdjZmNEd1RqRDVjSno0MkNPWEc1d0swS2wwRVJVbndBSjB1dw?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:17:01.665Z",
+      "detail": "Aggregated entertainment reporting from outlets including The Cut, BBC, Billboard, Reuters, and AP News."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:19:50.706Z",
+      "detail": "Compiled specific litigation details, defendant names, and the ten million dollar figure from five media sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:22:51.079Z",
+      "detail": "Wove legal facts and industry context to examine the broader implications of copyright disputes and sample clearances in modern music."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Litigation details, corporate defendants, and the ten million dollar figure verified directly against the provided fact sheet.",
+      "timestamp": "2026-12-12T16:24:39.437Z"
+    }
+  ]
+}

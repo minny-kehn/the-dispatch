@@ -1,0 +1,53 @@
+{
+  "slug": "nemesiis-hackers-deploy-artificial-intelligence-to-target-enterprise-servers",
+  "headline": "NemesIIS Hackers Deploy Artificial Intelligence to Target Enterprise Servers",
+  "deck": "A newly emergent campaign exploiting critical Windows infrastructure reveals how malicious actors are successfully integrating artificial intelligence into automated post-patch persistence strategies.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "Digital security analysts are tracking an aggressive wave of intrusions targeting Internet Information Services servers running ASP.NET applications. This malicious campaign centers on a critical flaw tracked as CVE-2026-142748, which security firms have identified as NemesIIS. Researchers from organizations including Huntress describe the ongoing situation as a severe exploitation event currently experiencing mass exploitation across the digital landscape.",
+    "The severity of the threat prompted Microsoft to issue an emergency fix for the critical flaw, which has faced continuous, active targeting by malicious actors. Alongside this intervention, the vendor also released a separate update to address CVE-2026-105519 as part of broader mitigation efforts. These urgent patches arrive while industry observers characterize the unfolding cyber incident as a chaotic hacker free-for-all.",
+    "What distinguishes this particular campaign from standard server compromises is the integration of advanced technology by the threat actors. Specifically, the NemesIIS hackers are utilizing a tool known as ARTEX AI to automate their operations and locate valuable targets. This represents a calculated escalation in how automated systems are deployed against enterprise infrastructure.",
+    "Rather than merely breaching a system for immediate disruption, the artificial intelligence tool is deployed to hunt specifically for ASP.NET keys. Securing these cryptographic keys allows the attackers to preserve their illicit access even after system administrators apply the emergency vendor patches. By maintaining this persistent foothold, the threat actors effectively bypass standard remediation cycles and retain control over compromised enterprise environments.",
+    "Security researchers emphasize that this malicious activity poses a severe risk to organizational networks globally. The combination of an actively exploited zero-day or critical flaw with automated artificial intelligence targeting highlights a dangerous evolution in threat actor capabilities. Enterprise defenders now face the dual challenge of rapidly deploying emergency patches while hunting for deeply embedded, AI-assisted persistence mechanisms."
+  ],
+  "publishedAt": "2026-12-12T16:20:03.307Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Technology",
+    "Google News",
+    "The Hacker News",
+    "Huntress",
+    "Reuters",
+    "Ars Technica",
+    "Cisco Talos Blog"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa01Oekwta3J1YzduT2Q3dXRFUklDRnc2Nmlacm1veWhhTEtaOGxwREFNMkdnVmE3bUZwLU1Vd2NjQnhEcTNrc0l3a2xNdnczWGZaclAzZ0xKbDRrelpSUDBIdGtGOHFiSFFhcWkwbEpZdHZ0VEF3WUVtUEs1TkMtZGNR?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:17:01.665Z",
+      "detail": "Aggregated cybersecurity advisories, threat intelligence reports, and vendor vulnerability disclosures from multiple technology news sources."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:19:50.706Z",
+      "detail": "Compiled specific CVE identifiers, automated tooling details, and vendor patching metrics from 7 specialized security and news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:20:03.307Z",
+      "detail": "Wove technical vulnerability data with analysis of artificial intelligence integration to examine the evolving threat landscape facing enterprise infrastructure."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Vulnerability identifiers, vendor patches, and AI tool integration cross-referenced and verified against the official fact sheet.",
+      "timestamp": "2026-12-12T16:23:02.025Z"
+    }
+  ]
+}

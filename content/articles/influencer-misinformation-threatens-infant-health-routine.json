@@ -1,0 +1,49 @@
+{
+  "slug": "influencer-misinformation-threatens-infant-health-routine",
+  "headline": "Influencer Misinformation Threatens Infant Health Routine",
+  "deck": "An investigative report reveals the severe medical consequences when a mother follows online advice to skip routine newborn Vitamin K shots.",
+  "category": "HEALTH",
+  "body": [
+    "Modern digital spaces increasingly intersect with maternity wards in ways that alarm practicing physicians worldwide. A troubling new investigative report published by ProPublica documents how online rhetoric directly breaches the delicate trust between parents and medical professionals. These digital platforms now host creators who routinely advise against established preventative care practices meant to safeguard newborns.",
+    "Expectant and new parents navigating social media often encounter charismatic voices questioning standard neonatal interventions. Among these routine safeguards is the preventative Vitamin K injection, administered at birth to protect infants from rare yet severe bleeding disorders. Medical professionals have watched with growing apprehension as this essential prophylaxis becomes a target for unverified skepticism online.",
+    "The real-world friction between internet advice and clinical medicine recently culminated in a critical infant health emergency. Trusting an influencer who warned against the standard newborn medication, a mother chose to avoid the routine Vitamin K shot for her son. This single decision left the infant unprotected against Vitamin K Deficiency Bleeding, a dangerous condition the injection is specifically designed to prevent.",
+    "Following the lack of the preventative treatment, the young boy's condition deteriorated rapidly as bleeding began inside his brain. This terrifying medical crisis illustrates the immediate physical toll that digital misinformation can exact upon vulnerable populations. Healthcare providers continually emphasize that these prophylactic measures are rooted in decades of rigorous clinical evidence rather than arbitrary hospital protocol.",
+    "The incident uncovered by ProPublica forces a sobering examination of accountability in the digital health landscape. When online content creation directly discourages proven medical interventions, the consequences rarely remain confined to a screen. Physicians and public health advocates now face the arduous task of countering viral narratives with clinical facts while caring for patients who have already been led astray."
+  ],
+  "publishedAt": "2026-12-12T16:22:13.024Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "ProPublica"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUFNFeTBkWDR6NmtONVFnMHRxQ1BTYUNRdlktUThPdVM2R1BSNFBQSEVkZWhmZUljaHNVb3B1dkI4TVN1eDh2YVkxaDEwWVpyQ001VXZHVURyYzJ1TUU5VDJpb0JpT2lDb0NycUpkZm9wTzZHYkF0MmVOcU51c1RoSDZkN29aLTBJOGc?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:17:01.665Z",
+      "detail": "Investigative journalism reports, health news aggregation, and medical safety disclosures"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:19:50.706Z",
+      "detail": "Compiled specific incident details, ProPublica investigative findings, and context regarding newborn Vitamin K practices from health news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-12T16:22:13.024Z",
+      "detail": "Wove investigative reporting on infant health emergencies with broader context on medical misinformation to examine the real-world dangers of online influencer advice"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Specific investigative events and claims regarding the ProPublica report cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-12T16:24:06.884Z"
+    }
+  ]
+}
