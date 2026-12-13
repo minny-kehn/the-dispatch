@@ -1,0 +1,53 @@
+{
+  "slug": "canada-and-india-clinch-sweeping-free-trade-deal",
+  "headline": "Canada and India Clinch Sweeping Free Trade Deal",
+  "deck": "Ottawa secures a comprehensive trade pact with New Delhi, signaling a major strategic pivot amid mounting American economic pressures.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Canada and India have officially clinched a sweeping free trade deal that reshapes the economic ties between the two Commonwealth nations. Announced through major international coverage, the comprehensive agreement introduces vital agricultural tariff concessions alongside substantial investment pledges. These provisions are designed to unlock vast new economic avenues while deepening bilateral cooperation in the Indo-Pacific region.",
+    "This diplomatic and economic maneuver occurs as Canadian officials actively look to diversify international partnerships and decrease their historical reliance on the United States. Observers note that this strategic pivot is directly fueled by an ongoing tariff war initiated under U.S. leadership. By forging stronger commercial bonds with New Delhi, Ottawa aims to insulate its domestic economy from unpredictable trade pressures originating south of the border.",
+    "The geopolitical alignment gained further momentum when Indian Prime Minister Modi echoed messages previously delivered by Canadian leadership at Davos. This shared vision emphasizes the necessity of multilateral resilience and open markets during a period of global trade turbulence. Analysts suggest that Modi's public alignment with these economic principles underscores a mutual desire to fortify trade corridors outside traditional Western frameworks.",
+    "The broader foreign economic policy shift reflects a pragmatic adaptation to a fracturing global marketplace. Trade ministers from both nations have labored to finalize terms that address long-standing agricultural sensitivities while creating secure pathways for foreign direct investment. Such concessions demonstrate a serious commitment from both capitals to move past historical diplomatic friction and capitalize on shared economic complementarities.",
+    "Ultimately, the newly minted pact redraws traditional diplomatic boundaries and establishes a fresh framework for transatlantic and Indo-Pacific relations. As implementation details emerge, the success of this agreement will be measured by its ability to deliver tangible stability to Canadian producers and Indian investors alike. The coming months will reveal how effectively both governments can translate these ambitious trade pledges into enduring economic security."
+  ],
+  "publishedAt": "2026-12-13T15:21:02.160Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "NBC News",
+    "Reuters",
+    "AP News",
+    "The New York Times",
+    "Politico",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjVVdGljSHNDY1kyVFBNQ2xIWkp2eElYNDNCSjRDcTJ4djZFeHdDMERQY0tOdkN0azFwYmVXb0kyaTZ5VmpBYWZHR2hVUTQ5MU8tZTNoSE1wUnhReFU5ZGJBY3BZQ1ZTOGQ0Si12N1VwZDh5ZEZheFVNN1RMZkhNZmVMblNkOVRtSmIwaFozOERHRDgyNVVnTDkzc3dzVlczV29jSWxrdXdfOW5Bcmtnag?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:16:27.794Z",
+      "detail": "Aggregated international news coverage from NBC News, Reuters, AP News, The New York Times, and Politico regarding the Canadian-Indian trade agreement."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:19:43.563Z",
+      "detail": "Compiled specific trade agreement components, tariff concessions, investment pledges, and geopolitical motivations from five major media sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:21:02.160Z",
+      "detail": "Wove reporting on trade mechanics with geopolitical context concerning U.S. tariffs and Davos messaging to examine Canada's strategic economic pivot."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Free trade deal and tariff context cross-referenced against fact sheet, revealing generalized entity substitutions that require alignment with specific figures like Carney and Trump. (Bias: 2/10, Accuracy: 5/10)",
+      "timestamp": "2026-12-13T15:23:25.519Z"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "patients-pursue-surgery-to-address-ozempic-breast",
+  "headline": "Patients Pursue Surgery to Address Ozempic Breast",
+  "deck": "Rapid transformations brought on by popular weight-loss treatments are leading patients to seek medical and cosmetic interventions for unexpected physical changes.",
+  "category": "HEALTH",
+  "body": [
+    "The surging popularity of GLP-1 weight-loss drugs has introduced a wave of unforeseen physical consequences for individuals experiencing rapid transformations. Patients across various communities are noticing distinct shifts in their bodies that extend far beyond general weight reduction. These unexpected alterations have initiated new conversations within medical offices regarding the comprehensive impacts of modern pharmacotherapy. Clinical observations now document a distinct phenomenon informally referred to as Ozempic breast or GLP-1 breast.",
+    "Individuals encountering these aesthetic and structural modifications are increasingly turning to surgery to address the changes in their breasts. The rapid depletion of subcutaneous fat caused by medications like Ozempic frequently leaves patients grappling with loose skin and volume loss. Consequently, cosmetic and corrective procedures are becoming a sought-after remedy for those desiring to restore their pre-treatment appearance. This emerging trend illustrates the complex intersection between breakthrough medical weight loss and personal body image.",
+    "Medical professionals are simultaneously observing how these substantial bodily shifts complicate routine diagnostic procedures. A Pittsburgh physician recently noted that GLP-1 induced weight loss can actively alter mammograms and overall breast density. These radiographic changes require radiologists and clinicians to exercise heightened vigilance during routine screenings and preventative examinations. The dual impact on both external appearance and internal tissue composition demonstrates the far-reaching nature of these drugs.",
+    "Understanding these unintended side effects allows both patients and healthcare providers to better anticipate the comprehensive impacts of GLP-1 medications. As clinical demand for corrective procedures grows, the medical community continues to map out the full spectrum of outcomes linked to rapid reduction therapies. Patients navigating these treatments now face a broader array of choices regarding their long-term health and physical presentation. Careful documentation of these experiences remains essential for managing expectations in an era of unprecedented pharmaceutical weight loss."
+  ],
+  "publishedAt": "2026-12-13T15:22:16.667Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "The Guardian",
+    "WTAE",
+    "The Daily Dazzling Dawn",
+    "Magzter",
+    "Periskopi"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTGFrTUYzT3lJRFRyRzI2TE9vM3luNzBqTTVlWm5lNDVUckF4X0syNnRSajQ2Sks5bzJoSlVjeVZPRS0xQnBrY3dKX0JCYmJMRXBMcUVwaFVnRTRfamdCWHJRb0hBamgweUd3NVdaWTFwcWR3YTZMOFVJb29wdUhrWjdIbjJMbldsMjdNNk5MSTlTZlhaYUxVaEhFS1RyMjNHZC1aVTdGOXE?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:16:27.794Z",
+      "detail": "Aggregated health reporting and medical journalism from sources including The Guardian, WTAE, The Daily Dazzling Dawn, Magzter, and Periskopi"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:19:43.563Z",
+      "detail": "Compiled specific patient treatment trends, mammogram density changes noted by a Pittsburgh physician, and surgical interventions from 5 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:22:16.667Z",
+      "detail": "Wove medical observations regarding breast density with patient-driven surgical trends to examine the unforeseen cosmetic consequences of GLP-1 weight-loss drugs"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Clinical observations regarding Ozempic breast and mammogram density changes cross-referenced and verified against the official source fact sheet.",
+      "timestamp": "2026-12-13T15:24:45.208Z"
+    }
+  ]
+}

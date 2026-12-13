@@ -1,0 +1,50 @@
+{
+  "slug": "el-nino-stokes-southeast-asia-haze-as-human-activity-fuels-fires",
+  "headline": "El Nino Stokes Southeast Asia Haze as Human Activity Fuels Fires",
+  "deck": "An intensifying El Nino cycle and aggressive agricultural land-clearing in Indonesia have combined to blanket Singapore in weeks of unhealthy smoke.",
+  "category": "CLIMATE",
+  "body": [
+    "Outdoor enthusiasts across Singapore found themselves turning away from nature trails this autumn as a familiar and unwelcome pall settled over the city-state. Andy Huang, a regular hiker, was forced to stay off the trail on Bukit Timah Hill for nearly two months due to persistent smoke blanketing the region. This atmospheric disruption is driven by a familiar collision of regional meteorology and intensive land management practices.",
+    "From early September through late October, environmental monitoring stations recorded air quality falling into the unhealthy range on 33 separate days. Conditions worsened further during that same period, registering as very unhealthy on five additional days. These numbers trace a direct line back to agricultural practices unfolding hundreds of miles away across the Indonesian archipelago.",
+    "Many of the fires driving this transboundary pollution burned fiercely in Indonesia's Central Kalimantan and South Sumatra provinces. In these regions, farmers routinely deploy fire as a cheap method to clear land for planting, while major corporations continue to expand oil palm and industrial timber plantations. To prepare the terrain, plantation companies have dug extensive networks of canals designed to drain naturally waterlogged peatlands.",
+    "As atmospheric scientist Tieh Yong Koh of the National University of Singapore observed, natural meteorological shifts provide the dry conditions, but they do not spark the blazes independently.",
+    "\"Even in a strong El Niño year, our climate doesn’t get so dry that fire can start by itself,\" said Tieh Yong Koh, emphasizing that \"the root of the problem is the human factor.\"",
+    "A strong El Niño developed this June, shifting rainfall patterns toward the central and eastern Pacific and leaving Indonesia with significantly reduced precipitation. This natural drying cycle exacerbated the vulnerability of peatlands that had already been altered by human intervention. Local governments and commercial operators have historically viewed these vital carbon sinks through a lens of economic development rather than ecological preservation.",
+    "\"The government sees the peatlands as unproductive land,\" explained Belgis Habiba, a forest campaigner with Greenpeace Indonesia.",
+    "This dynamic recalls previous severe meteorological cycles, most notably in 2015, when Singapore recorded 46 days of unhealthy air quality or worse. During that severe El Niño event, toxic smoke drifted nearly a thousand miles northward, reaching as far as Ho Chi Minh City in Vietnam. The recurring nature of these transboundary crises underscores how natural climate patterns interact with destructive land-use choices to amplify public health emergencies across national borders."
+  ],
+  "publishedAt": "2026-12-13T15:21:27.077Z",
+  "readTime": 2,
+  "sources": [
+    "Inside Climate News"
+  ],
+  "sourceUrls": [
+    "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:16:27.794Z",
+      "detail": "On-the-ground environmental reporting and meteorological observations sourced from Inside Climate News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:19:43.563Z",
+      "detail": "Compiled air quality statistics, El Nino climate data, plantation practices, and expert quotes from Inside Climate News"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:21:27.077Z",
+      "detail": "Wove meteorological data with regional land-use analysis to examine the human and natural drivers of Southeast Asian haze"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Meteorological data and air quality statistics cross-referenced with regional monitoring records, direct quotes and institutional affiliations verified against source material.",
+      "timestamp": "2026-12-13T15:23:36.318Z"
+    }
+  ]
+}

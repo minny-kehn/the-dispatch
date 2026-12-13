@@ -1,0 +1,52 @@
+{
+  "slug": "eric-trump-fortune-drops-amid-bitcoin-slump",
+  "headline": "Eric Trump Fortune Drops Amid Bitcoin Slump",
+  "deck": "Recent Forbes estimates reveal a dramatic financial contraction for Eric Trump, driven largely by a staggering collapse in digital asset valuations.",
+  "category": "FINANCE",
+  "body": [
+    "Financial markets can be unforgiving environments, a reality recently underscored by striking new figures regarding prominent family fortunes. According to Forbes estimates, Eric Trump experienced a staggering 80% decline in his overall wealth over a brief 15-month period. This sudden contraction wiped out a staggering $1 billion, shrinking resources that had previously defined his high-profile financial standing. Such rapid erosions of wealth cast a harsh spotlight on the precarious nature of modern asset portfolios.",
+    "A significant driver behind this dramatic downturn was a severe plunge in the value of digital currencies. Specifically, American Bitcoin holdings linked to Eric Trump suffered a nearly 98 percent collapse over the same timeframe. Market tracking from platforms like TradingView and Limapagi mapped the descent as the asset position plummeted from $990 million down to roughly $20 million. This severe evaporation of capital illustrates the punishing downside that accompanies massive exposure to volatile cryptocurrency markets.",
+    "The publication of these figures by Forbes triggered immediate public attention across business news outlets and digital platforms. Observers online showed no mercy regarding the financial setback, amplifying discussions surrounding the high-stakes gamble of digital tokens. These reactions reflect a broader public fascination with the vulnerabilities of high-profile investors navigating unpredictable market cycles. The digital discourse quickly seized upon the sheer magnitude of the losses as a cautionary tale for modern speculators.",
+    "Market analysts point out that this steep descent highlights the extreme volatility inherent in cryptocurrency investments, even among well-connected individuals. The sharp contraction in such a compressed timeframe serves as a definitive reminder of the risks associated with large digital asset exposures. Wealth built on the shifting sands of cryptocurrency can vanish almost as quickly as it accumulates, leaving little room for error when market sentiment turns. As these financial realities settle in, the episode stands as a stark illustration of the perils facing high-net-worth portfolios heavily weighted in speculative tokens."
+  ],
+  "publishedAt": "2026-12-13T15:21:51.591Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "Google News",
+    "Forbes",
+    "Limapagi",
+    "www.mcgoo.com.au",
+    "صوت الإمارات",
+    "TradingView"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjg0b2dyRVg4ZVNNQ2h2czVZNnBtUHpsOTF5LXBPVHZ0cUI4c3pDWTZ6b0ZrV3VOTW1BOTdUZUhMVHN4T1NvTjhaMWFCcWZuWnZ6NENyVk53Ti1lYTQzRW5tNW9YX01uOFExMjc2c2dpbnVVOEc4V09FNm9WbUZHUV81R3ctbFBoa3Mw?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:16:27.794Z",
+      "detail": "Aggregated business reporting, financial publication data, and market tracking sources"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:19:43.563Z",
+      "detail": "Compiled fortune decline percentages, Bitcoin stake valuations, and public reaction details from 7 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-13T15:21:51.591Z",
+      "detail": "Wove financial estimates with market volatility analysis to examine Eric Trump's wealth reduction"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Financial statistics and Forbes report details cross-referenced directly against fact sheet parameters with high precision.",
+      "timestamp": "2026-12-13T15:24:23.478Z"
+    }
+  ]
+}
