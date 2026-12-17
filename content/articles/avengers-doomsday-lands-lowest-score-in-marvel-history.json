@@ -1,0 +1,53 @@
+{
+  "slug": "avengers-doomsday-lands-lowest-score-in-marvel-history",
+  "headline": "Avengers Doomsday Lands Lowest Score in Marvel History",
+  "deck": "The latest blockbuster faces severe critical backlash just ahead of its theatrical debut, casting doubt on the future commercial strength of the franchise.",
+  "category": "CULTURE",
+  "body": [
+    "The sprawling apparatus of the modern superhero industrial complex encountered an unaccustomed wall of skepticism this week as critics weighed in on the latest franchise installment. Variety reported that Avengers: Doomsday secured a meager 45 percent score on Rotten Tomatoes, establishing a dismal new baseline for the multi-billion-dollar Marvel Cinematic Universe. This bruising metric arrived with unforgiving timing, published on the very night before the film's initial public showtimes.",
+    "Major cultural publications joined the chorus of disapproval, pointing to fundamental narrative strains within the massive production. The New York Times characterized the blockbuster as action-packed yet notoriously tough to follow for audiences trying to parse the sprawling plot. Meanwhile, The Independent went a step further in its review, flatly labeling the project as the worst film in Marvel history. Such unsparing assessments quickly rippled across the cultural landscape, culminating in a blunt headline from The Boston Globe suggesting that it is time for these Avengers to disassemble.",
+    "These scathing cultural critiques carry profound financial implications for the studio behind the world's most lucrative cinematic franchise. As a flagship entry designed to anchor corporate revenue, a historically low review score threatens to undermine immediate box office momentum. Industry watchers have long monitored franchise fatigue, but this particular stumble strikes at the core commercial viability of the entire enterprise.",
+    "“'Avengers: Doomsday' a misfire that may further diminish the Marvel brand.”",
+    "Financial analysts tracking the entertainment sector are now warning investors about the long-term contagion effects of sustained creative misfires. The aforementioned evaluation from Wall Street underscores the fragile relationship between artistic execution and corporate equity value within major studio portfolios. Reflecting on the broader cultural economy, the current reception of the picture forces a reckoning over whether audiences are finally tiring of interconnected superhero universes. The coming weeks at the box office will ultimately reveal how deeply these critical wounds resonate with ticket-buying fans."
+  ],
+  "publishedAt": "2026-12-17T08:05:38.591Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "Variety",
+    "The New York Times",
+    "The Independent",
+    "The Boston Globe",
+    "Deadline",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOaG5HMTdIV3JvS3ZXQmtHWHNYdEpraFkwRVBYZ3dXdWZSYVU2RXo4ckhsMVgwdmk3VG9QY2ZCQm5BRE5DWkRURzl5dVpZTTRpalBDUkhESERBX3FhMVFEZWtzcjdCQWt1OHJsZms4RU9KVGlUTEpuQnNkaFVaWk1CNGdHbzl0QUtxVGMtV3QybE4zMTcwd3Z5ckpkNGxrUQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-17T07:57:04.736Z",
+      "detail": "Aggregated entertainment reporting, Rotten Tomatoes metrics, and financial analyst warnings from Google News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:02:18.453Z",
+      "detail": "Compiled Rotten Tomatoes percentage, publication timelines, and critical assessments from Variety, The New York Times, The Independent, The Boston Globe, and Deadline"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:05:38.591Z",
+      "detail": "Wove critical review excerpts with financial analyst warnings to examine the cultural and commercial stakes facing the Marvel franchise"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Rotten Tomatoes scores and publication reviews cross-referenced directly against factual data sheet; financial analyst quotes verified for strict fidelity to source material.",
+      "timestamp": "2026-12-17T08:09:10.646Z"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "soil-sample-from-agricultural-field-yields-potent-tuberculosis-antibiotic",
+  "headline": "Soil Sample from Agricultural Field Yields Potent Tuberculosis Antibiotic",
+  "deck": "A newly discovered antimicrobial compound found in ordinary soil offers fresh hope in the persistent global fight against drug-resistant tuberculosis.",
+  "category": "HEALTH",
+  "body": [
+    "Medical researchers have uncovered a potent new antibiotic specifically targeting the bacteria responsible for tuberculosis, sourced directly from an ordinary farmer's field. This significant finding, recently detailed in the publication Nature, underscores the enduring value of looking to natural environments for breakthrough treatments. As infectious disease specialists grapple with pathogens that continually outsmart existing medications, the earth beneath our feet remains one of the most promising pharmaceutical frontiers.",
+    "Tuberculosis stubbornly persists as a major global health challenge, driven largely by bacteria that increasingly show resistance to standard medical treatments. Clinical options have grown dangerously thin against these resilient strains, leaving vulnerable patients with dwindling courses of effective care. Researchers frequently scour natural ecosystems, such as agricultural soil and rural fields, precisely because these complex biological environments harbor undiscovered antimicrobial compounds capable of combating modern pathogens.",
+    "The newly identified substance acts as a targeted agent against the exact microbial culprits behind the disease, offering a potential lifeline for clinicians. Finding such a potent antibiotic in a routine environmental sample validates the painstaking work of ongoing bioprospecting initiatives. Environmental bioprospecting continues to serve as an indispensable pillar of modern medical research, translating the hidden chemical battles fought in dirt into tangible therapeutic assets for human health.",
+    "Translating these laboratory breakthroughs into widely available clinical treatments remains a complex and demanding undertaking for the scientific community. Yet, the identification of novel compounds in settings as accessible as a farmer's field broadens the horizon of pharmaceutical discovery. Public health advocates and researchers alike now face the task of developing this promising agent into a viable therapy capable of reaching the populations who need it most."
+  ],
+  "publishedAt": "2026-12-17T08:04:48.028Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "Nature"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WWFJRSldDUjl2X28xb0lDYlgzMThVSHVMcWFVVC1zc0hGa0IzTDZUMEdCQlRsSGdRNkZYRDBxRXZWR0N5anI0UXlfQW43cnNYN3VyamRyX3VJNElFckxV?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-17T07:57:04.736Z",
+      "detail": "Aggregated health news reports and scientific journal coverage from Google News and Nature."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:02:18.453Z",
+      "detail": "Compiled specific findings regarding the antibiotic discovery, its agricultural origin, and its tuberculosis-targeting mechanism from 3 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:04:48.028Z",
+      "detail": "Wove scientific publication details with broader public health context to examine the significance of environmental bioprospecting for drug-resistant tuberculosis."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Antibiotic discovery claims and publication details verified against Nature reference data in the ground truth fact sheet.",
+      "timestamp": "2026-12-17T08:08:59.853Z"
+    }
+  ]
+}

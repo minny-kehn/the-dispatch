@@ -1,0 +1,52 @@
+{
+  "slug": "israeli-strike-kills-four-un-peacekeepers-in-southern-syria",
+  "headline": "Israeli Strike Kills Four UN Peacekeepers in Southern Syria",
+  "deck": "An artillery strike in southern Syria claims the lives of four international personnel, prompting an immediate halt to northern operations and urgent calls for accountability.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "An Israeli artillery strike has hit a United Nations facility in southern Syria, resulting in the deaths of four international peacekeepers. This tragic event places international observers squarely in the crossfire of active military exchanges in the region. Major international news organizations, including The Washington Post, AP News, The Guardian, and Reuters, have confirmed the fatalities stemming from the strike on the UN base.",
+    "Israeli military operations in the area have occasionally intersected with zones where these international monitors are stationed to observe ceasefires and buffer zones. Such installations remain inherently vulnerable during active military engagements, raising difficult questions about the safety of international personnel on the ground. The United Nations maintains this vital presence specifically to stabilize volatile border regions and deter further escalation.",
+    "Following the deadly incident, the Israel Defense Forces announced that they have halted all artillery fire in the north pending a thorough probe into the strike. Military commands frequently enact such operational pauses to reevaluate targeting protocols and address severe security breaches. Israeli authorities have stated that the military 'inadvertently' killed the four UN peacekeepers during the operation.",
+    "Diplomatic repercussions have materialized swiftly across international capitals as foreign ministries respond to the loss of life. Governments with personnel serving in the mission are demanding transparency and accountability from military leadership. Among them, Nepal has formally called for a comprehensive investigation into the deadly strike on the UN peacekeepers in Syria.",
+    "The death of international personnel by state military forces represents a critical diplomatic and security incident capable of widening regional tensions. Incidents of this magnitude routinely trigger immediate demands for independent inquiries and operational reviews by military commands to prevent recurrence. Observers note that maintaining the integrity of international peacekeeping infrastructure remains essential for regional stability as hostilities persist across the border zones."
+  ],
+  "publishedAt": "2026-12-17T08:03:09.144Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "The Washington Post",
+    "AP News",
+    "The Times of Israel",
+    "The Guardian",
+    "Reuters"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTk5b3VCeHFkdllZVXhLdkprVFVuNkhSbGN3QlFaakxiS3ByWTZEMng1NHBhbnJWSkFCSGdrbGFhYTIxVW9XSkRpbF9OT1ZyMzZCUVlfVHcyTXBxYm1GbDFQSl9PMlRTdGU3Qy02bEFQMlFucExyd2JILXd4TUZfZ2p3M212Qmd2NFBmNFUxcmpOZ09VRERQbGVZZE5aZlZpZzNlX2NxRWhNVjd5MXBwb1ln?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-17T07:57:04.736Z",
+      "detail": "Aggregated international news reports from Reuters, The Guardian, AP News, The Washington Post, and The Times of Israel"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:02:18.453Z",
+      "detail": "Compiled casualty figures, military statements, and diplomatic responses regarding the strike on the UN facility"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:03:09.144Z",
+      "detail": "Wove verified event details with diplomatic context to examine the operational and international fallout of the strike"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Casualties, operational pauses, and diplomatic responses cross-referenced and verified directly against the provided fact sheet.",
+      "timestamp": "2026-12-17T08:07:28.479Z"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "climate-change-omitted-from-g-20-leaders-declaration",
+  "headline": "Climate Change Omitted from G-20 Leaders Declaration",
+  "deck": "The landmark exclusion of environmental policy from the G-20 leaders declaration signals a striking shift in global diplomatic consensus.",
+  "category": "CLIMATE",
+  "body": [
+    "Climate change has been omitted from the G-20 leaders' declaration for the very first time in the history of these international summits. This critical development was recently brought to light through reporting published by The Washington Post. Observers tracking global environmental policy are now confronting the immediate implications of this unexpected absence.",
+    "The G-20 leaders' declaration serves as a major international document produced during high-level summits. Historically, these texts have consistently outlined consensus agreements among the world's major economies on pressing global issues. Environmental and climate change policies have routinely found a home within these foundational frameworks.",
+    "Such a notable omission from a major international G-20 declaration marks a distinct departure from established diplomatic priorities. Analysts monitoring the negotiations suggest that this development could signal changing political dynamics among major global economies concerning international climate action. The traditional solidarity surrounding environmental challenges appears to be facing new internal pressures.",
+    "The absence of these crucial discussions casts a harsh spotlight on the shifting realities of multilateral governance. As the world's largest economic powers recalibrate their diplomatic strategies, environmental commitments that once seemed secure are now subject to intense political friction. These reporting developments from Google News and environmental monitors capture an unfolding reality that may reshape future global cooperation."
+  ],
+  "publishedAt": "2026-12-17T08:03:46.662Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Environment",
+    "Google News",
+    "The Washington Post"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbnhWYkpuSm5WVU9TR3NtWlgwNlh4dTBsczVvY2w1YjdEZmJxNHlZZ2xPajI4ZGFPaXNvdWkyOHVxQjRQVE1JMnJmdVRQVmxHSUNLLWUySWZPUFZJU0FSdzU2R0xWa19sN2tTYWczVEF4OHc3YlVDY1VRdV9POWlZWGFUM2ttREpySW5mQmMwLS16MWVJUGtfaHhrTm55cXpMc2d5WWljSk1TTFFkSFE3OXNwU2VIY2hyekRyZWpwSHVvNWdCQkE?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-17T07:57:04.736Z",
+      "detail": "Aggregated international environmental reporting and news monitoring data from Google News and The Washington Post"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:02:18.453Z",
+      "detail": "Compiled specific documentation confirming the historical omission of climate change from the G-20 leaders declaration"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:03:46.662Z",
+      "detail": "Wove summit reporting with institutional context to examine the shifting diplomatic dynamics of global climate action"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "G-20 declaration omission claims cross-referenced with The Washington Post report and verified against source availability in Google News.",
+      "timestamp": "2026-12-17T08:08:04.798Z"
+    }
+  ]
+}

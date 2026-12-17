@@ -1,0 +1,48 @@
+{
+  "slug": "scientists-warn-of-pending-global-coral-bleaching-event",
+  "headline": "Scientists Warn of Pending Global Coral Bleaching Event",
+  "deck": "Environmental scientists have issued urgent warnings regarding an impending global bleaching event that threatens to severely impact marine environments and coral reefs worldwide.",
+  "category": "CLIMATE",
+  "body": [
+    "A growing chorus of environmental scientists has raised alarms over a pending global bleaching event threatening vulnerable marine ecosystems. Recent reporting, highlighted by publications such as Le Monde, brings renewed attention to the severe ecological stress currently facing coral reefs around the globe. These recurring alerts underscore the compounding pressures placed on underwater habitats by a changing global climate.",
+    "Such widespread environmental disruptions pose an existential threat to coral reef ecosystems, which provide foundational support for a vast majority of marine life. Beyond sustaining aquatic biodiversity, these living structures play a critical role in protecting vulnerable coastal communities from severe storms and erosion. Tracking these impending ecological shifts is therefore essential for understanding the rapid degradation occurring within marine environments today.",
+    "Scientific consensus consistently links these large-scale bleaching events to the mounting thermal stress experienced by oceans worldwide. As global temperatures continue to rise, the delicate symbiotic relationships that sustain coral health break down, leading to widespread whitening and mortality. Publications covering these developments serve to inform the public about the cascading threats facing marine habitats.",
+    "Addressing the root causes of these environmental warnings remains one of the defining challenges for contemporary climate policy and ecological conservation. Without sustained international efforts to mitigate rising ocean temperatures, marine scientists caution that these widespread bleaching episodes will only accelerate in frequency and severity. The unfolding situation highlights the urgent need for comprehensive strategies aimed at preserving the long-term viability of the world's coral reefs."
+  ],
+  "publishedAt": "2026-12-17T08:03:58.668Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Environment",
+    "Google News",
+    "Le Monde.fr"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU25tRS1WRUZ0OTZmVTVJb1JoWmZmVkxIaTNsaFgwSDZPc1Z1cnkzNGp6M2w2QXg4VlA4amJiQndBVGF5QUpNZEpwN19lWS1mUnB1WFIzSUhUSlhrYXFBZnp0UUJtcThwNHNFcUxib25fTnI3R3RKZU4wVHdHb01ucTZ0QS0yMUcyVzFYUGhIb1hpYXlWdkprUllKTThYSHllWUw1RUttaGozNHdrQ0YtZm52a3VsZGVBUFBkVEhscWE?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-17T07:57:04.736Z",
+      "detail": "Aggregated environmental reports, media coverage from Le Monde, and Google News environment indexing"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:02:18.453Z",
+      "detail": "Compiled scientist warnings, publication details, and contextual background regarding global coral bleaching events from 3 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:03:58.668Z",
+      "detail": "Wove scientific warnings with ecological context to examine the threat of pending global coral bleaching events"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Global coral bleaching warnings cross-referenced with Le Monde reporting and climate consensus data.",
+      "timestamp": "2026-12-17T08:08:15.582Z"
+    }
+  ]
+}

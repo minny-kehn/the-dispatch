@@ -1,0 +1,52 @@
+{
+  "slug": "iran-widens-strikes-on-vessels-in-the-strait-of-hormuz",
+  "headline": "Iran Widens Strikes on Vessels in the Strait of Hormuz",
+  "deck": "Expanding maritime attacks across a vital global trade corridor push international markets and energy supplies closer to the brink.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Recent military escalations in the Middle East have taken a dangerous turn as Iranian strikes widen to target commercial maritime traffic in the Strait of Hormuz. The affected vessels now carry an eclectic and critical array of cargo, ranging from liquefied natural gas to livestock such as goats. This broadening campaign casts a harsh spotlight on the profound vulnerability of international shipping lanes that millions depend upon.",
+    "Global energy markets reacted swiftly to the maritime violence, with oil prices extending their gains as the extent of the disruptions became clear. The Strait of Hormuz serves as an irreplaceable choke point for worldwide petroleum and commercial supplies. Consequently, any hostility directed at this corridor sends immediate shockwaves through financial systems far beyond the region.",
+    "Among the specific targets struck in the waterway was a major LNG tanker, underscoring the severe risks facing energy carriers. Iranian authorities have claimed that two separate tankers fell victim to naval mines during the exchanges. These incidents paint a grim picture of escalating maritime warfare that routinely ignores the separation between military targets and vital civilian commerce.",
+    "Despite the lingering dangers and the physical scars left on passing ships, economic necessity continues to pull vessels back into the perilous waters. Tankers are persistently heading back toward the oil-transfer hubs situated near Hormuz, driven by the relentless demands of the global energy market. This dangerous calculus forces shipping crews to brave hostile zones simply to keep international supply chains functioning.",
+    "The systematic targeting of tankers and cargo carriers threatens not only regional stability but the very architecture of global trade security. Analysts suggest that the widening scope of these attacks marks a perilous departure from previous containment strategies. As tensions mount and essential commodities remain caught in the crossfire, the margin for diplomatic error grows dangerously thin."
+  ],
+  "publishedAt": "2026-12-17T08:02:56.572Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Google News",
+    "Al Jazeera",
+    "Yahoo Finance",
+    "Reuters",
+    "Semafor"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-17T07:57:04.736Z",
+      "detail": "Aggregated international news reports, market updates, and geopolitical intelligence data."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:02:18.453Z",
+      "detail": "Compiled specific attack targets, commodity price reactions, and official statements from multiple news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-17T08:02:56.572Z",
+      "detail": "Wove maritime incident reports with economic analysis to examine the global impact of the Strait of Hormuz disruptions."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Maritime escalation claims and oil price reactions cross-referenced successfully against regional reporting data from the provided fact sheet.",
+      "timestamp": "2026-12-17T08:07:17.428Z"
+    }
+  ]
+}
