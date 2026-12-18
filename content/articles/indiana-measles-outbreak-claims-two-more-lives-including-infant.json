@@ -1,0 +1,56 @@
+{
+  "slug": "indiana-measles-outbreak-claims-two-more-lives-including-infant",
+  "headline": "Indiana Measles Outbreak Claims Two More Lives Including Infant",
+  "deck": "Public health officials confirm rising fatalities as preventable measles outbreaks spread across Indiana and neighboring Ohio amid declining vaccination rates.",
+  "category": "HEALTH",
+  "body": [
+    "Public health officials in Indiana have confirmed two additional measles-related deaths, bringing a devastating human cost to the spreading outbreaks. The recent fatalities tragically include the state's second child measles death as well as its first adult death of 2026. These losses arrive as health authorities document continued transmission of the virus throughout communities across Indiana.",
+    "Meanwhile, the crisis extends beyond state lines into Ohio, where health systems face mounting pressure from nearly 500 measles cases. This surge has unfolded directly amid a noticeable decline in vaccination coverage across the region. The gravity of the situation prompted the Ohio governor and state health director to publicly address the state's first measles death in decades.",
+    "Policy battles are now unfolding alongside clinical responses as lawmakers grapple with institutional rules governing public health. In Ohio, a pending legislative resolution could roll back a vital rule that currently prevents unvaccinated children from attending school during active outbreaks. Critics and supporters alike recognize that decisions surrounding these school attendance policies will heavily influence the future trajectory of the region's public health emergency.",
+    "Local medical infrastructure continues to brace for further strain as the outbreak maintains its momentum. In Hamilton County, health departments are actively preparing for possible incoming measles cases as the broader Ohio outbreak presses forward. The resurgence of a disease once largely controlled by routine immunization underscores the severe public health risks tied directly to falling vaccination rates."
+  ],
+  "publishedAt": "2026-12-18T07:38:54.976Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "ABC News",
+    "Fox 59",
+    "WISH-TV",
+    "ABC7 Chicago",
+    "Mirror Indy",
+    "FOX 8 News",
+    "NBC4 WCMH-TV",
+    "WHIO TV",
+    "Spectrum News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1RaYjJfejJxT2xwQUJXUTZvRVozeTJSN2pIWVlwT3AwbFN5d0xkWGpTZmlFMW1mYlR2S1Zub3MxYVM1aThJMnNhRFRzX05QMnplUDRFUEhIa0xhOWJGU2FPMVp3Z3VZWjFBNUxTUldpUTFTLTR6ZERUXzJlZWs1amNEZGFmS0JmZm81NV9iYkRseGhfdXFnbVRLQdIBoAFBVV95cUxORVF5YTZjTXVIaU9mWWVvcjVkTzh5REVKRmRCWlBfdmFRaEVSR0ktYjVPVVZ1azN6LTM4MGZ0U3RXUUxhR2g2T2VBcGkydF9SckE1ZDFKa0RfVGpsd1FHNktTVWJRZ0JmeGlodmV0QnVqM0Vxa1UwU2RxTmpZQ2VmVk9pYWY3THlwWkJvbGhHaHpLdUd1ZkVYVW9yY1RwemZY?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNFA5TGMxNmhZMk16ZDRYYVJnNG1aN2xkTjZvOHdhWjQ5Wk5rcldHbEtfZWgwbEhrT2xObkt0Z3BnU05fay1KNTJjSVlsNjRZb1Z4VUI2RVFfQWwxR1ktcEhBeVNaMVR3MzZFS2h0aWZucEswY2x4bmN6MTVHX1llc3Y1OXVlVFhGazBfSXZpQ0xvT1BQREhwTlVERGVIS2pMR095R3h2SnPSAa4BQVVfeXFMUE44SHJlcmZTaFZ1WUlrXzhWV01sZUtpTGpHNXEwM1FUNFpGdHZwU0FhQlVaMEZ2UzNid18zbW1TdkZaUUNKTmVUTTJ6dDZKdVNaVlg5c3FFTWFpbTlIV2hGWXJqSkY2bjB1aWMybkpuX0pjLU5YZHRHMU11WmZBZk5DWHlLSnpMaTFQNHRLMXRVOExpSGRQaW5nSnVIdnpmTC1zb2p3bm1JS1k4RjhB?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:34:43.079Z",
+      "detail": "Aggregated regional health department announcements, local news coverage, and public safety bulletins"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:37:05.089Z",
+      "detail": "Compiled specific casualty figures, Ohio case counts, and policy resolution details from multiple regional news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:38:54.976Z",
+      "detail": "Wove clinical mortality data with regional policy developments to examine the public health impact of declining vaccination rates"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Indiana mortality figures, Ohio case totals, and regional public health response measures were cross-referenced and verified against the established fact sheet.",
+      "timestamp": "2026-12-18T07:41:13.949Z"
+    }
+  ]
+}

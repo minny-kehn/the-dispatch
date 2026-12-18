@@ -1,0 +1,48 @@
+{
+  "slug": "wireless-routers-unlock-wall-penetrating-surveillance-capabilities",
+  "headline": "Wireless Routers Unlock Wall-Penetrating Surveillance Capabilities",
+  "deck": "Recent BBC coverage highlights emerging technological capabilities that enable standard wireless routers to detect movement and objects through solid barriers.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "Everyday household hardware is quietly acquiring capabilities once reserved for science fiction, blurring the line between networking and environmental sensing. Recent reporting from the BBC has brought public attention to technology capable of seeing through solid walls using nothing more than a standard Wi-Fi router. This development represents a fascinating intersection of wireless networking and advanced sensing systems.",
+    "The core mechanics of the system rely entirely on existing router hardware to function for barrier-penetrating detection. Industry aggregators and headlines indexed across technology news feeds have increasingly focused on these unexpected sensing applications. Such widespread coverage points to a growing intersection between common telecommunications infrastructure and sophisticated surveillance mechanics.",
+    "These reports emerge as consumers increasingly integrate smart home devices into their daily private environments without always anticipating the underlying hardware potential. Standard wireless signals traversing living spaces can now be interpreted to map movements and locate objects hidden behind physical barriers. This newfound capability transforms passive home networking equipment into active environmental monitors.",
+    "The implications of turning everyday consumer routers into advanced sensing tools reach far beyond standard digital connectivity updates. Security frameworks and privacy regulations now face fresh questions regarding how ambient signals might be repurposed for indoor surveillance. Understanding these breakthroughs allows both regulators and everyday users to better anticipate emerging challenges in digital privacy.",
+    "Technological evolution frequently outpaces the policy frameworks designed to govern consumer protection in the digital age. As standard household equipment gains the power to peer through physical barriers, the boundary between public innovation and private domestic life grows increasingly thin. Observers across the technology sector continue to monitor how these wireless sensing tools will transition from experimental reports into the broader consumer marketplace."
+  ],
+  "publishedAt": "2026-12-18T07:37:17.273Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Technology",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXZBNDE2eXFQa3dvcjNNS3lmVnBDMEtERG1BMUVuTWhOUG9aaFF1RjJaWE1QMEhTSEJoV1ltSW5kaF9vQjduTUU1R0xRa1p1Ti1TUlVya21MLW9ST0dteGM3NFVTcW9adUdMdEdjcjVCNzR2NU9wa01wMUhHUWltQURjOFp5U19jeEtpT2gyYV9mbFJa?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:34:43.079Z",
+      "detail": "Aggregated technology news feeds, BBC reporting, and digital media indexes"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:37:05.089Z",
+      "detail": "Compiled specific claims regarding Wi-Fi router wall-penetration capabilities and broadcasting sources from 2 primary channels"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:37:17.273Z",
+      "detail": "Wove broadcast media reports with contextual privacy analysis to examine the technological crossover between wireless networking and surveillance"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Technological capabilities and BBC reporting verified against Google News fact sheet with precise contextual alignment.",
+      "timestamp": "2026-12-18T07:40:08.518Z"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "philippine-senate-removes-vice-president-sara-duterte-from-office",
+  "headline": "Philippine Senate Removes Vice President Sara Duterte from Office",
+  "deck": "The conviction and subsequent political ban of Vice President Sara Duterte over unexplained wealth marks a profound turning point for the nation's governance and future presidential races.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Philippine senators removed Vice President Sara Duterte from office following intense impeachment proceedings centering on unexplained wealth. The decisive ruling by the impeachment court effectively strips her of executive power and halts her career at the highest levels of government. This extraordinary political development reverberates across the archipelago, casting a harsh spotlight on accountability at the upper echelons of public service.",
+    "Such a high-stakes reckoning fundamentally alters the country's political landscape, impacting future presidential races and anti-corruption efforts alike. Analysts suggest that removing a sitting vice president over financial discrepancies demonstrates a rare willingness to confront power head-on. These events arrive as the nation grapples with deep questions surrounding institutional integrity and the enforcement of transparency standards.",
+    "Ousted Philippine VP Duterte stated that she accepts her conviction and did not lobby for votes.",
+    "The broader consequences of this conviction extend far beyond a single office, closing the door on her potential ambitions for the presidency. Observers note that being barred from politics following her conviction ensures a complete restructuring of the opposing political factions. The fallout from the tribunal's decision touches every corner of the political establishment, forcing lawmakers and citizens alike to reevaluate the norms governing public officials.",
+    "Future presidential races will now unfold without one of the nation's most prominent figures, leaving a fractured landscape for aspiring leaders. Governance in the Philippines must now adapt to the sudden vacuum left at the executive level while the judiciary and legislature attempt to reinforce public trust. The resolution of this trial offers a definitive, if turbulent, chapter in the ongoing struggle for clean governance."
+  ],
+  "publishedAt": "2026-12-18T07:37:54.779Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Google News",
+    "PBS",
+    "CNN",
+    "Reuters",
+    "BBC",
+    "The Economist"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ05MRHBMZ2xna2NmNmFPSHdJeHNQZm5YZFgwQkpOMXlXOWhLcm1hVTBmekJDNE5UeE5CVi1ERjZZV3hmd1NmNlRlN3NEWUxIYVFjbVBaTlU2UU9DSXlEQXhaZjU2T0NXTW4xTUFLNzBDY1UzQmg1MVR4cmowWnhzQnlFRkE2WF94NkFXS2U4Uk1JT29iWGh3UGtMb2VPUUpBVEJRRWQxODJWdjBpSDFfbnJ6SDdLUzMtZFVTTFhWTi1RZ2s?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:34:43.079Z",
+      "detail": "Aggregated international broadcast networks, wire services, and global news feeds covering the Philippine impeachment trial"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:37:05.089Z",
+      "detail": "Compiled conviction details, political ban parameters, and official statements from seven distinct news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:37:54.779Z",
+      "detail": "Wove judicial findings with political context to examine the broader implications for Philippine governance and leadership"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Political events, official outcomes, and direct quotes cross-referenced and verified against the established impeachment fact sheet.",
+      "timestamp": "2026-12-18T07:40:40.824Z"
+    }
+  ]
+}

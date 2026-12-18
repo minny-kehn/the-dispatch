@@ -1,0 +1,53 @@
+{
+  "slug": "bank-of-japan-raises-rates-to-31-year-high",
+  "headline": "Bank of Japan Raises Rates to 31-Year High",
+  "deck": "The central bank shifts away from decades of ultra-low monetary policy as core inflation surges across the nation.",
+  "category": "FINANCE",
+  "body": [
+    "Financial markets adjusted to a historic monetary shift on Wednesday as the Bank of Japan raised interest rates to their highest level since 1995. This decisive move pushes borrowing costs to a 31-year high, fundamentally altering a financial landscape that has long been defined by extreme accommodation. Such a policy adjustment breaks decisively from decades of ultra-low or negative interest rates traditionally utilized to stimulate the domestic economy.",
+    "Driving this policy reversal is mounting economic pressure from domestic price increases. Japan recently recorded a surge in core inflation that brought the metric to its highest level in a full year. Central bank officials responded to these persistent pressures by delivering the anticipated rate hike, signaling that this adjustment may not be the last.",
+    "Market participants quickly priced in the central bank's signals regarding the path ahead. Authorities explicitly indicated that more rate hikes are likely to come as they continue to monitor inflationary trends. This forward guidance marks a profound transformation in how the institution manages the world's third-largest economy.",
+    "Foreign exchange desks reacted immediately to the higher yield environment across the Pacific. The Japanese yen firmed following the expected interest rate hike by the Bank of Japan, gaining notable ground against major counterparts. Meanwhile, currency traders observed that the US dollar simultaneously experienced its best run since 2023, creating a complex cross-current in global forex markets.",
+    "Broader equity markets absorbed the tightening news alongside ongoing anxieties in the technology sector. Across the region, Asia stocks finished the session mixed as artificial intelligence concerns persisted alongside the BOJ rate hike. Investors found themselves juggling the dual headwinds of shifting monetary policy and recalibrated valuations in high-flying tech shares.",
+    "This departure from long-standing loose monetary policy places Japan squarely alongside global central banks navigating persistent inflationary pressures. The transition away from cheap money touches everything from corporate borrowing to household purchasing power. Observers across international financial capitals are watching closely to see how the domestic economy absorbs these higher borrowing costs."
+  ],
+  "publishedAt": "2026-12-18T07:38:42.922Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "Google News",
+    "Reuters",
+    "CNBC",
+    "WSJ",
+    "Investing.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:34:43.079Z",
+      "detail": "Aggregated financial market reports, central bank announcements, and economic data feeds from Reuters, CNBC, WSJ, and Investing.com"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:37:05.089Z",
+      "detail": "Compiled central bank interest rate levels, inflation metrics, currency movements, and regional stock market reactions from 5 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:38:42.922Z",
+      "detail": "Wove central bank policy shifts with currency and equity market data to examine the domestic and international financial impacts"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Interest rates, currency movements, and regional stock market reactions verified against the provided macroeconomic fact sheet.",
+      "timestamp": "2026-12-18T07:41:02.594Z"
+    }
+  ]
+}

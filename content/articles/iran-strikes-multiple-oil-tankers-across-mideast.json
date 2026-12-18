@@ -1,0 +1,53 @@
+{
+  "slug": "iran-strikes-multiple-oil-tankers-across-mideast",
+  "headline": "Iran Strikes Multiple Oil Tankers Across Mideast",
+  "deck": "A sudden escalation in the Strait of Hormuz has sent shockwaves through vital shipping lanes as regional tensions reach a new boiling point.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Commercial maritime traffic faced an unprecedented disruption as reports emerged of multiple vessel strikes across the Middle East. Within a single 24-hour period, a series of coordinated attacks targeted vital shipping lanes that sustain international commerce. The events, referenced in the Early Edition published on December 17, 2026, underscore a dangerous shift in regional stability.",
+    "At least eight oil tankers were struck across the Middle East within this compressed timeframe. This flurry of hostility represents a record single-day toll for the critical waterway, casting a harsh spotlight on the vulnerability of global trade routes. The Strait of Hormuz, long considered a geopolitical powder keg, has now become the epicenter of an intensifying maritime confrontation.",
+    "Analysts note that the operational scope of these hostile actions has expanded significantly beyond traditional targets. Recent escalations have involved Iranian strikes widening to hit vessels carrying a variety of cargo ranging from gas to goats. This broadening of targets demonstrates a calculated effort to pressure regional logistics and test the resilience of maritime traffic.",
+    "These attacks on commercial and oil tankers in vital Middle Eastern choke points pose a direct threat to global energy supplies and maritime trade security. Monitoring these incidents remains crucial for understanding regional stability and potential disruptions to international commodity flows. The chaotic scenes unfolding in these waters push an already volatile geopolitical landscape closer to the brink.",
+    "Meanwhile, global markets and shipping authorities are carefully assessing the durability of supply chains in the wake of the strikes. Despite Iran broadening its tanker attacks, overall oil flows are holding strong for the time being. This surprising resilience in energy transportation provides a narrow buffer against widespread economic panic, though anxiety among international shippers continues to mount."
+  ],
+  "publishedAt": "2026-12-18T07:37:42.085Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Google News",
+    "The Times of Israel",
+    "Al Jazeera",
+    "WSJ",
+    "Bloomberg.com",
+    "Just Security"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:34:43.079Z",
+      "detail": "Aggregated international news reports, regional monitoring feeds, and geopolitical updates from outlets including The Times of Israel, Al Jazeera, and WSJ."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:37:05.089Z",
+      "detail": "Compiled specific strike statistics, vessel cargo variations, and shipping lane data from 7 referenced sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-18T07:37:42.085Z",
+      "detail": "Wove maritime incident data with broader economic observations to examine the implications of the Hormuz tanker strikes."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All specific tanker attack statistics, cargo variations, and publication date references were rigorously cross-referenced and fully verified against the provided fact sheet.",
+      "timestamp": "2026-12-18T07:40:29.985Z"
+    }
+  ]
+}
