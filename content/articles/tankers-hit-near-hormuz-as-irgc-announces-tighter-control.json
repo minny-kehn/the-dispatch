@@ -1,0 +1,52 @@
+{
+  "slug": "tankers-hit-near-hormuz-as-irgc-announces-tighter-control",
+  "headline": "Tankers Hit Near Hormuz as IRGC Announces Tighter Control",
+  "deck": "Escalating maritime attacks near the Strait of Hormuz threaten vital international shipping lanes as the Islamic Revolutionary Guard Corps tightens regional control.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Tensions in the vital Middle Eastern waterways reached a critical juncture as maritime security deteriorated sharply near the Strait of Hormuz. At least six tankers have sustained hits in these contested waters, casting a harsh spotlight on the growing vulnerability of international shipping lanes. The Islamic Revolutionary Guard Corps subsequently announced tighter control over the passage, escalating an already volatile situation in a region that connects major producers to global markets.",
+    "Al Jazeera confirmed the severity of the ongoing maritime emergency by reporting that two tankers are currently on fire in Hormuz. Meanwhile, the scope of these maritime disruptions has widened considerably beyond the immediate strait. Iran has expanded its attacks to target vessels carrying a remarkably diverse cargo, ranging from liquefied gas to livestock.",
+    "These widening strikes form part of a broader tactical shift by Iran to threaten and potentially choke crucial oil supplies. Analysts note that the campaign now stretches far beyond traditional chokepoints, complicating defensive efforts for international fleets. Allied actions have further compounded the maritime crisis, evidenced by Houthi forces striking Jazan.",
+    "Despite Iran broadening its tanker attacks to disrupt regional commerce, overall oil flows are holding strong for now. Markets continue to monitor the physical disruptions closely as shipping companies weigh the immense risks of navigating these hostile waters. The unfolding events threaten vital global energy supplies and elevate the risk of broader economic disruption across international markets."
+  ],
+  "publishedAt": "2026-12-19T07:18:57.554Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Euronews.com",
+    "CNN",
+    "Al Jazeera",
+    "WSJ",
+    "Bloomberg",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:15:04.442Z",
+      "detail": "Aggregated international news reports from Euronews, CNN, Al Jazeera, WSJ, and Bloomberg"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:18:20.071Z",
+      "detail": "Compiled tanker casualty counts, IRGC policy announcements, and market flow assessments from 5 media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:18:57.554Z",
+      "detail": "Wove maritime incident reports with geopolitical analysis to examine the escalating security crisis in the Strait of Hormuz"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Maritime incident statistics, IRGC announcements, and regional operational breadth verified against foundational fact sheet data.",
+      "timestamp": "2026-12-19T07:21:22.187Z"
+    }
+  ]
+}

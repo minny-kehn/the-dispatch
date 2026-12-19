@@ -1,0 +1,48 @@
+{
+  "slug": "mega-dairies-face-growing-opposition-over-environmental-costs",
+  "headline": "Mega-Dairies Face Growing Opposition Over Environmental Costs",
+  "deck": "A recent report by The New Lede examines how the environmental impacts of large-scale agricultural operations in America are driving community resistance.",
+  "category": "CLIMATE",
+  "body": [
+    "The expansion of large-scale agricultural operations across the United States has increasingly drawn scrutiny over their environmental impacts. Communities and environmental advocates are raising pressing concerns regarding how these facilities affect local ecosystems. These worries are fueling a palpable wave of opposition against the country's growing network of mega-dairies.",
+    "A comprehensive report published by The New Lede casts a harsh spotlight on these exact environmental costs. The investigation details how local resistance is mounting in response to the ecological footprint left by industrial milk production. Environmental impacts are specifically cited as the primary driver of this sustained community opposition.",
+    "Understanding the environmental footprint of large agricultural operations remains crucial as rural communities balance economic agricultural output with ecological preservation. Local residents and advocates find themselves grappling with the realities of intensive farming right in their backyards. Opposition to these mega-dairies highlights broader, persistent tensions surrounding modern farming practices and environmental regulation.",
+    "The ongoing friction between agricultural expansion and ecological stewardship points to difficult choices ahead for policymakers and industry leaders alike. As communities continue to voice their apprehensions, the debate over how to regulate large-scale facilities intensifies. Resolving these deep-seated conflicts will require careful navigation of both agricultural necessity and environmental protection."
+  ],
+  "publishedAt": "2026-12-19T07:19:21.385Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Environment",
+    "Google News",
+    "The New Lede"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV09oazZZbElWazdJUlZUWV9PUHRObnY0WV9ET2VsdGMxUTl1UDA5UEFfUTNSNi1SLUxQbWhTQV9ablJSX25qbGhfTDNIcGJkWjZqMVgxVTh3aHhYRjRUVTNZTmVoOUFicUhwSFBpY1pwOElYSjhCWXpDOU14aldnRDNsOXgzSC0wNnNnQ2JuSjZYVnRMWUtNMmFHYkM1Yzgz?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:15:04.442Z",
+      "detail": "Aggregated environmental reporting, agricultural news feeds, and specialized media coverage from Google News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:18:20.071Z",
+      "detail": "Compiled report findings, publication details, and core opposition drivers from The New Lede coverage"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:19:21.385Z",
+      "detail": "Wove agricultural expansion data with environmental impact analysis to examine community opposition to mega-dairies"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Report findings cross-referenced with The New Lede publication data and core claims verified against the provided fact sheet.",
+      "timestamp": "2026-12-19T07:21:43.947Z"
+    }
+  ]
+}

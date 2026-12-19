@@ -1,0 +1,52 @@
+{
+  "slug": "nvidia-board-details-white-house-pressure-campaign-to-reinstate-ceo-jensen-huang",
+  "headline": "Nvidia Board Details White House Pressure Campaign to Reinstate CEO Jensen Huang",
+  "deck": "Newly disclosed board communications reveal how external political and national security pressures forced a leadership reversal at one of America's most critical technology firms.",
+  "category": "FINANCE",
+  "body": [
+    "Corporate governance and high-level government influence recently collided behind closed doors during a profound leadership crisis at Nvidia. Following the unexpected resignation of chief executive Jensen Huang, the company's board of directors found themselves grappling with an unstable executive vacuum. To navigate this turbulence, directors felt compelled to engage in extensive consultations with powerful figures outside the corporate boardroom.",
+    "Congressional investigators have now received detailed accounts from the chipmaker revealing a concerted White House pressure campaign to bring Huang back to the helm. These extraordinary disclosures paint a clear picture of how heavily external political forces weighed on internal corporate maneuvers. Rather than operating within a purely private sphere, the board's emergency deliberations directly intersected with the priorities of top federal officials.",
+    "Consultations ahead of the reinstatement reached deep into the upper echelons of the federal apparatus. Board members actively conferred with top Trump administration officials while trying to steady the foundational technology enterprise. Furthermore, directors spoke directly with key figures Clayton and Bessent following the initial resignation to gauge the broader implications of the executive departure.",
+    "National security considerations heavily dictated the frantic pace of these corporate discussions. Before finalizing Huang's return, the board felt obligated to consult with U.S. national security officials to ensure continuity for critical domestic tech infrastructure. Such extraordinary interventions underscore the delicate, deeply entangled relationship between private corporate giants and the federal government.",
+    "External political pressures of this magnitude rarely become public knowledge in modern corporate history. Yet the disclosures to Congress expose the hidden levers that shaped a major leadership decision at a premier semiconductor powerhouse. Understanding these dynamics offers a rare glimpse into the heavy hand of government influence over private enterprise when national interests hang in the balance."
+  ],
+  "publishedAt": "2026-12-19T07:19:59.138Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "Google News",
+    "NBC News",
+    "The New York Times",
+    "CNN",
+    "ABC News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVdwdG5WNTdnWlRjX0FGQklkM3dlbDRZN3JHU0owOHJidlBNYlhxODFsbU1RU1ZPQTlWZU5YTW8xb3VWX3JwT0hKWnducVpnLW5jaEtTcUhaVWRZZVFUa2dZUExoMUk0SkFvRldzRVBRa1cxdk4xV1ZmYmZRclViZWtmQUFHc0FUNzR0ZjNSaGMxd05ZdzY5MjQ1RVY5ZHhsWkNLamZraGFIaXNGTmh1Z3p2c0FteEI2T2pZVW9fSQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:15:04.442Z",
+      "detail": "Aggregated investigative reporting from NBC News, The New York Times, CNN, ABC News, and business news feeds regarding Nvidia's leadership crisis."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:18:20.071Z",
+      "detail": "Compiled specific disclosures made to Congress by Nvidia's board concerning White House pressure, administration consultations, and national security discussions."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:19:59.138Z",
+      "detail": "Wove corporate governance records with political context to examine the intersection of high-level government influence and domestic technology infrastructure."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "White House pressure campaign details, congressional disclosures, and administration consultations verified against the core event logs.",
+      "timestamp": "2026-12-19T07:21:54.708Z"
+    }
+  ]
+}

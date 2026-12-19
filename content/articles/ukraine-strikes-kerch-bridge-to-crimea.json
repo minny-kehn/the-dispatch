@@ -1,0 +1,52 @@
+{
+  "slug": "ukraine-strikes-kerch-bridge-to-crimea",
+  "headline": "Ukraine Strikes Kerch Bridge to Crimea",
+  "deck": "A massive drone assault damages the strategic link connecting Russia to the illegally annexed Crimean Peninsula.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Ukrainian forces have struck the key bridge to Crimea, an action that Russian authorities have formally acknowledged. The operation specifically targeted the Kerch rail bridge, which serves as a vital logistical artery linking the Russian mainland to the peninsula. This infrastructure has long been a primary target for Kyiv as military strategists seek to disrupt critical supply lines in the ongoing war.",
+    "Intelligence and monitoring reports indicate that the fresh attack involved up to 300 drones swarming the heavily defended crossing. Consequently, the Crimean Bridge sustained visible damage, with its second arch bearing the brunt of the aerial assault. Such strikes deal both a material and psychological blow to Moscow's military logistics in the region.",
+    "These developments unfold against the backdrop of a grinding war of attrition that has now reached Day 1,758 of the battlefield updates. The timing of the operation carries distinct weight, occurring just days after Vladimir Putin publicly defended the ongoing invasion. Demonstrating the continued capability to breach defenses around this prized infrastructure directly challenges the narrative of secure Russian control over Crimea.",
+    "The Kerch bridge remains much more than a mere transit route, functioning as a pillar of geopolitical ambition and military reinforcement for the Kremlin. By repeatedly targeting this physical connection, Ukrainian commanders aim to fracture the supply chains feeding occupying forces in the south. The unfolding situation along the strait demonstrates the persistent vulnerability of strategic assets deep within contested zones."
+  ],
+  "publishedAt": "2026-12-19T07:19:09.637Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "The Independent",
+    "BBC",
+    "The Guardian",
+    "Al Jazeera",
+    "EUobserver",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ01VZ19laFFKNFhmM0p3VmljYU5DVnBwYm9McHhybC1OWkhtWHZ5RVNxQjk2M0lhUGlXOUZadkl2X1NqZnQ3UkR0WGZzQjQydG1rREh3UmRZNkFtMWtjdlFLaWtuakpzOWRTZjNkT1B5TTZMM3V5cklIR3NiZTUyWXJ5TGNNZGNGcHFWdHFhREcwcnNYWjAyOWYtZmI?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:15:04.442Z",
+      "detail": "Aggregated international media reports from outlets including The Independent, BBC, The Guardian, Al Jazeera, and EUobserver"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:18:20.071Z",
+      "detail": "Compiled specifics regarding the drone assault, bridge damage, timeline data, and official acknowledgments from multiple news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:19:09.637Z",
+      "detail": "Wove tactical military updates with geopolitical context to examine the ongoing significance of strikes against Crimean infrastructure"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Drone counts, conflict timeline days, and structural damage reports were strictly cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-19T07:21:33.008Z"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "eff-demands-google-opt-out-and-launches-ai-blocking-extension",
+  "headline": "EFF Demands Google Opt-Out and Launches AI-Blocking Extension",
+  "deck": "Digital rights advocates have stepped into the search engine wars by releasing a tool that strips generative artificial intelligence from Google results.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "The Electronic Frontier Foundation has formally called on Google to let everyone turn off AI in Search. This bold demand places digital rights advocates squarely in the middle of an escalating debate over forced technological integration. Millions of users navigate search engines daily only to find traditional link structures buried beneath automated text summaries. By challenging this default state, advocacy groups are forcing a conversation about consumer autonomy in the digital age.",
+    "Complementing this public appeal, the organization launched an AI-removing extension designed to block Google's AI Overviews. According to reports from Lifehacker, the newly released browser extension effectively blocks these automated summaries for good. The initiative, titled 'Just the Links: Giving You Control Over AI Overviews,' represents a direct technical countermeasure against mandatory platform updates. Users now have a functional mechanism to reclaim the traditional web browsing experience.",
+    "Industry observers quickly noted a glaring double standard in how these automated features are deployed across different demographics. The Register pointedly raised the question of why Google can easily turn off AI Overviews for school kids while refusing to offer the same simple option to the general public. This disparity highlights the friction between corporate product strategies and user preference.",
+    "This tension matters because it highlights profound user resistance to mandatory AI features integrated into critical daily tools like web search. By providing a technical workaround and publicly demanding opt-out controls, digital rights groups are actively pushing back against platform lock-in. Advocates argue that individuals deserve greater agency over the technology interfaces they rely on for essential information every single day.",
+    "Reflecting on the broader digital landscape, the launch of this tool marks a significant escalation in consumer advocacy surrounding artificial intelligence. Technology companies frequently champion these generative systems as necessary advancements for all audiences. Yet the appetite for simpler, link-based navigation remains robust among people who prefer direct access to source material.",
+    "The ongoing friction suggests that software developers cannot simply assume universal acceptance of automated search overhauls. As more people seek out workarounds to bypass unrequested features, public pressure on major tech firms will likely intensify. Giving consumers a genuine choice remains the core demand underpinning the entire initiative."
+  ],
+  "publishedAt": "2026-12-19T07:18:45.438Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Technology",
+    "TechCrunch",
+    "Lifehacker",
+    "Electronic Frontier Foundation",
+    "The Register",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakVkMFJuX2ZncU40OTRMVzJ3Uy04aW1zTmthd21sRXkwUzVPU1RyWUV5OGRIU3B1V05MUXJxaVVVMkg4akh0NldHRW1LWWNDN1pfUFh4SW5rNE5GZ2t0Njd5UGstcHpkSjlzaERrNjh1Nk1SQWFFMEhuZmY4cnhpLWxGVGJ3V3puRnJsTnVSSFpoTTJIN2VQRUdJLUJjMkFLaTB0YWhFbXF1ZW5pY1lvYThqTXhITDl0STZINGxtektGbWNO?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:15:04.442Z",
+      "detail": "Aggregated technology reporting from TechCrunch, Lifehacker, The Register, and direct announcements from the Electronic Frontier Foundation."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:18:20.071Z",
+      "detail": "Compiled specific campaign initiatives, browser extension details, and journalistic commentary regarding Google search features from 4 primary sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:18:45.438Z",
+      "detail": "Wove technical workaround details with digital rights advocacy context to examine consumer resistance to mandatory artificial intelligence."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "EFF campaign demands, extension titles, and media reporting from Lifehacker and The Register cross-referenced and verified against the ground truth fact sheet.",
+      "timestamp": "2026-12-19T07:21:11.331Z"
+    }
+  ]
+}

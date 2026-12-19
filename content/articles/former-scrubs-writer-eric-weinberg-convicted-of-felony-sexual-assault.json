@@ -1,0 +1,52 @@
+{
+  "slug": "former-scrubs-writer-eric-weinberg-convicted-of-felony-sexual-assault",
+  "headline": "Former Scrubs Writer Eric Weinberg Convicted of Felony Sexual Assault",
+  "deck": "A Los Angeles County jury has found the television writer and producer guilty on multiple counts of rape and sexual assault following a high-profile trial.",
+  "category": "CULTURE",
+  "body": [
+    "A Los Angeles County jury has delivered a definitive verdict against former television writer and producer Eric Weinberg, convicting him on 11 felony sexual assault counts. The legal proceedings paint a grim picture of abuse by a prominent figure within the entertainment industry. Investigators and prosecutors systematically built a case that exposed the predatory nature of his actions behind closed doors.",
+    "The charges brought against Weinberg encompass multiple counts of rape and sexual assault involving women whom he lured to his home. These harrowing accounts reveal a calculated pattern of behavior that exploited his professional status to trap unsuspecting victims. By bringing these allegations into a public courtroom, the justice system has forced a reckoning with abuses that too often remain hidden in private residences.",
+    "Weinberg is best known for his extensive creative work on the popular television comedy series Scrubs. That professional pedigree once granted him considerable influence within Hollywood circles, insulating him from scrutiny for years. The recent verdict now radically alters that legacy, tethering his name permanently to violent criminal acts rather than sitcom contributions.",
+    "This significant legal outcome highlights ongoing efforts within the legal system to aggressively prosecute perpetrators of sexual violence in the entertainment sphere. Accountability has historically eluded powerful individuals within the television and film industries. The Los Angeles jury's decision reflects a shifting willingness to validate survivors and hold offenders fully responsible under the law.",
+    "Reflecting the severity of the jury's findings, Weinberg now faces the grim reality of spending the remainder of his life behind bars. Sentencing will determine the exact duration of his imprisonment for the 11 felony counts. As the legal process reaches this critical juncture, the focus remains firmly on the courage of the women who came forward to secure justice."
+  ],
+  "publishedAt": "2026-12-19T07:20:37.024Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "The New York Times",
+    "Variety",
+    "Deadline",
+    "ABC7 Los Angeles",
+    "Los Angeles"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUjl6bnc2eWF0UzJiU1JmQkxYZEJSREhwQlZYbmVTRGU4Z1NRdVlVNEVuM0ZnUW0wdHV6bTk3Qk5IaTZCYTVVcnA1c3RUY1FMaVRpV0R2azNySFFfcGdDNjFxYXZtT1BMOGYwZC10dWJtemhUR3hwajFidzN3WWdfUTd1Zzk3cXBSblZ4aDB4enFNU3M?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:15:04.442Z",
+      "detail": "Aggregated entertainment reports, legal filings, and trial coverage from outlets including The New York Times, Variety, Deadline, and ABC7 Los Angeles"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:18:20.071Z",
+      "detail": "Compiled conviction counts, biographical details, and sentencing exposure facts from 6 entertainment and news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-19T07:20:37.024Z",
+      "detail": "Wove trial outcomes with industry context to examine the accountability of a prominent television figure within the legal system"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Conviction counts, judicial jurisdiction, and professional background cross-referenced and verified against the official fact sheet.",
+      "timestamp": "2026-12-19T07:22:27.024Z"
+    }
+  ]
+}
