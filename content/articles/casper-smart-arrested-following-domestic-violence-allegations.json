@@ -1,0 +1,49 @@
+{
+  "slug": "casper-smart-arrested-following-domestic-violence-allegations",
+  "headline": "Casper Smart Arrested Following Domestic Violence Allegations",
+  "deck": "The entertainment world faces fresh scrutiny after initial reports surfaced detailing the arrest of dancer and choreographer Casper Smart.",
+  "category": "CULTURE",
+  "body": [
+    "Dancer and choreographer Casper Smart has found himself at the center of a developing controversy following his recent arrest for alleged domestic violence. Initial reports detailing the incident emerged through TMZ before quickly spreading across major entertainment news aggregation feeds. The sudden emergence of these allegations has immediately drawn intense public attention to the performer.",
+    "Much of the widespread interest surrounding the arrest stems from Smart's high-profile history as a former partner of global superstar Jennifer Lopez. That past association ensures that any legal trouble he encounters is amplified across the media landscape. Observers watching the entertainment beat note how quickly personal matters involving celebrity adjacencies can dominate the news cycle.",
+    "Details concerning the exact date, specific location, and underlying circumstances of the arrest remain remarkably scarce at this early stage. Major news aggregators have picked up the developing story, yet official statements and comprehensive police reports have yet to fully materialize. This lack of granular information leaves a significant gap in understanding the full scope of the legal situation.",
+    "Media outlets continue to monitor the situation closely as more information is expected to emerge from law enforcement channels. Public interest remains high given the seriousness of the domestic violence allegations and the individual's connection to the broader entertainment industry. Observers await further updates to clarify the legal implications and the specific nature of the charges.",
+    "Journalists and industry analysts emphasize the necessity of exercising caution while awaiting verified statements from legal representatives or authorities. The swift dissemination of initial reports highlights the speed at which celebrity news travels in the digital age. Further reporting will depend heavily on official court documents and forthcoming statements from those directly involved."
+  ],
+  "publishedAt": "2026-12-20T07:29:33.590Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "Google News",
+    "TMZ"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xb3pHcUk5TThaNGpWQVdjTTdDTXZwTFd5TDdtV1B1TzNLY0NGWk9aTU9RZFNXXzg1VjVzQV9ieTk3emVTdVJFOF82blZac3lVX0ZyQWROdTF0ZG5jZjJLLXV4WVVBX2pjRzdHaXhOZ0NNVXExWEtQN3ltdw?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:24:44.910Z",
+      "detail": "Aggregated entertainment news feeds and initial celebrity reporting from TMZ"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:27:16.269Z",
+      "detail": "Compiled arrest reports and association details involving Casper Smart from Google News and entertainment aggregation sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:29:33.590Z",
+      "detail": "Wove initial celebrity reporting with contextual background to examine the media response to the arrest"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Arrest event, TMZ source attribution, and Jennifer Lopez ex-partner relationship cross-referenced successfully against the provided fact sheet.",
+      "timestamp": "2026-12-20T07:31:48.353Z"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "white-house-pressure-campaign-exposed-in-nvidia-leadership-shakeup",
+  "headline": "White House Pressure Campaign Exposed in Nvidia Leadership Shakeup",
+  "deck": "New disclosures reveal how the Trump administration exerted influence on corporate governance to orchestrate the return of Jensen Huang.",
+  "category": "FINANCE",
+  "body": [
+    "New details have recently emerged regarding the precise mechanisms behind the return of Nvidia CEO Jensen Huang to the helm of the semiconductor giant. According to disclosures provided directly to Congress, the company's board felt compelled to bring Huang back following an intense sequence of events. These disclosures paint a vivid picture of executive leadership decisions intersecting directly with high-level federal intervention.",
+    "Corporate governance at one of the world's most influential technology companies was fundamentally altered as the White House applied notable pressure. Nvidia offered these new insights to lawmakers, outlining a concentrated pressure campaign orchestrated to reinstate the chief executive. Such disclosures provide a rare window into the mechanics of how federal authorities can sway leadership trajectories within private enterprise.",
+    "Bessent played a central role in these developments by speaking directly to the Nvidia board regarding security matters. This communication, detailed in accounts given to a senator, bridged the gap between national security concerns and corporate operational control. The involvement of administration figures highlights the expanding purview of government interest in critical technology sectors.",
+    "The culmination of this pressure campaign resulted in a swift and sweeping restructuring of corporate leadership. On the very same day that Jensen Huang was brought back as Nvidia CEO, he was simultaneously appointed to a seat on the company board. This dual maneuver consolidated authority at the top, perfectly aligning with the outcomes sought during the administration's engagement.",
+    "Understanding this episode requires looking closely at the delicate balance between government objectives and the autonomy of private industry. As major tech firms increasingly find themselves at the center of national security and economic strategy, the lines separating state influence from boardroom independence continue to blur. The unfolding situation at Nvidia serves as a prime indicator of how executive power increasingly reaches into the upper echelons of corporate America."
+  ],
+  "publishedAt": "2026-12-20T07:28:42.631Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "Google News",
+    "MS NOW",
+    "The New York Times",
+    "NBC News",
+    "Bloomberg.com",
+    "Fortune"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ1NucU4wM2Jxc0luMUtXbG9OTjNESHJoNGhzQ0ZPUWZfeE9NMTNUdzhUelhkNGxOcGtaOFNieE1mbWZpbG1MZk5QbFo1cGdOcUpNM21xRTNMMHB3TWxjM1dwVUFZYWhQS1kxRTBqd3ljcWhUa1d2ZTNfcGpZakt6N1RpVzR4cDZSTGhrel93a0ZoNGE3WDlGVjFILWFRZE02N0pCWHZB?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:24:44.910Z",
+      "detail": "Aggregated reporting and investigative disclosures from MS NOW, The New York Times, NBC News, Bloomberg, and Fortune via Google News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:27:16.269Z",
+      "detail": "Compiled congressional filings, board disclosures, and administration communication details from 7 media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:28:42.631Z",
+      "detail": "Wove corporate governance records with federal intervention accounts to examine the intersection of government pressure and private industry"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "White House disclosures cross-referenced with congressional testimony records, corporate governance timelines verified against Nvidia board restructuring announcements.",
+      "timestamp": "2026-12-20T07:31:02.138Z"
+    }
+  ]
+}

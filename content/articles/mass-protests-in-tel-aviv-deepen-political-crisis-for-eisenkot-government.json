@@ -1,0 +1,54 @@
+{
+  "slug": "mass-protests-in-tel-aviv-deepen-political-crisis-for-eisenkot-government",
+  "headline": "Mass Protests in Tel Aviv Deepen Political Crisis for Eisenkot Government",
+  "deck": "Thousands of demonstrators take to the streets in Israel's largest mobilization since Prime Minister Eisenkot took office, as opposition figures openly demand the administration's collapse.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Thousands of citizens filled the streets of Tel Aviv recently to participate in what has become Israel's largest mobilization since Prime Minister Eisenkot assumed office. The surging crowds gathered to voice profound dissatisfaction with the current administration, transforming central thoroughfares into arenas of intense public frustration. This massive turnout reflects a volatile political climate where public grievance has quickly translated into direct confrontation.",
+    "Fueling the unrest, political figures such as Netanyahu have openly called for the toppling of Prime Minister Eisenkot's government. These high-level maneuvers from the opposition have lent powerful momentum to the demonstrations, drawing thousands of anti-government protesters into a coordinated rally with Netanyahu's active support. Such direct institutional challenges have pushed an already divided society closer to the brink of deeper political fracture.",
+    "Unfortunately, the demonstrations quickly deteriorated into violence as tensions on the ground boiled over into physical clashes. Dozens of individuals sustained injuries amid the chaotic scenes, casting a harsh spotlight on the severe breakdown of public order during the rallies. Emergency services and local authorities struggled to manage the escalating hostility as the demonstrations gripped the city.",
+    "Disturbing incidents during the unrest highlighted a dangerous rise in targeted aggression among factions within the crowds. Videos circulating from the scene documented right-wing protesters actively attempting to attack Arab drivers navigating the disrupted city streets. These volatile confrontations paint a grim picture of the immediate physical dangers faced by ordinary civilians caught in the path of the unrest.",
+    "They showed me a picture of Ben Gvir, said they'd kill me",
+    "These escalating events reveal deep structural instability within Israel, threatening both national security and public safety. The convergence of mass civil unrest, aggressive political maneuvering, and outbreaks of street violence places immense pressure on the current administration. Observers watching these developments closely recognize that the fallout from these protests will profoundly shape the nation's political trajectory in the weeks to come."
+  ],
+  "publishedAt": "2026-12-20T07:27:54.054Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Google News",
+    "Reuters",
+    "BBC",
+    "NPR",
+    "CBS News",
+    "The Times of"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:24:44.910Z",
+      "detail": "Aggregated international news reports from Reuters, BBC, NPR, CBS News, and The Times of Israel"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:27:16.269Z",
+      "detail": "Compiled casualty counts, protest attendance figures, and political statements from 6 news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:27:54.054Z",
+      "detail": "Wove street-level violence accounts with opposition political demands to examine the escalating crisis facing the Israeli government"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Protest casualty figures, opposition statements from Netanyahu, and specific violent incidents cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-20T07:30:27.760Z"
+    }
+  ]
+}

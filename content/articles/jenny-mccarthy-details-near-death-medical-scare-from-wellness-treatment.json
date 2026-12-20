@@ -1,0 +1,56 @@
+{
+  "slug": "jenny-mccarthy-details-near-death-medical-scare-from-wellness-treatment",
+  "headline": "Jenny McCarthy Details Near-Death Medical Scare From Wellness Treatment",
+  "deck": "The public disclosure by Jenny McCarthy regarding a severe reaction to an alternative health procedure brings renewed attention to the hidden dangers of unregulated wellness trends.",
+  "category": "HEALTH",
+  "body": [
+    "Public figures frequently share personal health disclosures that draw intense public scrutiny across various media platforms. These accounts often spark broader conversations regarding the safety, oversight, and regulation of alternative wellness treatments. Recent reports from outlets including E! News, People.com, and the New York Post document one such alarming incident involving media personality Jenny McCarthy. Her public revelation places a sharp focus on the unforeseen consequences that can accompany fringe health practices.",
+    "The wellness treatment in question triggered severe physical distress, resulting in extreme and dangerous side effects. Specifically, the procedure caused severe diarrhea that quickly pushed her body toward a critical condition. Such reactions demonstrate how quickly unverified health interventions can jeopardize an individual's physical well-being. Outlets such as The Economic Times joined a wide network of publications in detailing the severity of the medical emergency.",
+    "The physical toll of the ordeal escalated rapidly as internal symptoms manifested in terrifying ways. During the ordeal, the severe reaction made her feel as though her body was completely failing under the strain. These terrifying moments capture the sudden vulnerability that can arise when stepping outside conventional medical frameworks.",
+    "Reflecting on the terrifying severity of the medical emergency, she offered a blunt assessment of the incident.",
+    "\"I nearly died\"",
+    "That stark realization captures the sheer peril of the unregulated procedure she underwent. Complementing that assessment, she described the visceral panic of the physical symptoms taking over her body.",
+    "“My heart was beating out of my chest”",
+    "Such graphic descriptions illustrate the acute terror of experiencing an adverse reaction to a health treatment. Incidents of this nature serve as powerful warnings regarding the potential risks associated with alternative health practices lacking proper oversight. The widespread coverage across major media outlets ensures that her frightening ordeal reaches a broad public audience.",
+    "These reports come as a reminder of the vital need for strict medical supervision when pursuing health regimens. Consumer awareness remains a critical defense against the marketing claims often surrounding trendy wellness procedures. Observers note that when public figures share stories about dangerous reactions, they inadvertently highlight systemic gaps in consumer protection. Understanding these risks helps to foster a more cautious and informed approach to personal health management."
+  ],
+  "publishedAt": "2026-12-20T07:29:20.156Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Health",
+    "E! News",
+    "People.com",
+    "The Economic Times",
+    "New York Post",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2U2b2pRVDE4UVF1QUVabjFMdlFYdXRGTUFaNDgzekdYd0h2ZFJIdTdKclZ5QzhZS3FUODM4d0NUcHdJN0xLNU9QLWVoTlpCRzBSSW04X0RXTHhSbFBUOWFDTmxMdlVjcHBwZ0VweWxDdTR4ek03X3RjMXdLNFh3bW9jQ2lPVGRuQjVXVXpGZ2FPaDZlUGdxZHEtVlYwdkw2dGV5RGlmNnVyVDQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:24:44.910Z",
+      "detail": "Aggregated entertainment and health journalism reports from E! News, People.com, The Economic Times, and the New York Post"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:27:16.269Z",
+      "detail": "Compiled specific statements, symptom details, and publication sources regarding Jenny McCarthy's wellness treatment incident from 5 media outlets"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:29:20.156Z",
+      "detail": "Wove celebrity health disclosure reports with contextual analysis on alternative wellness safety to examine the risks of unregulated health practices"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Quotes and factual event details cross-referenced directly with the provided fact sheet, confirming accurate attribution to Jenny McCarthy and cited media outlets.",
+      "timestamp": "2026-12-20T07:31:36.664Z"
+    }
+  ]
+}

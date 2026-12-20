@@ -1,0 +1,53 @@
+{
+  "slug": "japan-approves-record-defence-spending-and-security-over-overhaul",
+  "headline": "Japan Approves Record Defence Spending and Security Over overhaul",
+  "deck": "Tokyo has authorized a historic $410 billion military budget and a sweeping overhaul of its national security policy, marking a profound shift in the nation's strategic posture.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Japan has officially announced a record $410 billion in military spending alongside a sweeping overhaul of its national security policy. This historic fiscal commitment represents a decisive departure from the nation's traditionally pacifist stance. Citizens across the country have even been told to prepare for conflict as the security landscape shifts beneath them.",
+    "Tokyo increased its military budget with a wary eye on China, responding directly to growing regional tensions in the Indo-Pacific. These strategic adjustments follow sustained urging from the United States for allies to pull their weight in regional defense. Washington's pressure ultimately culminated in this dramatic realignment of Japanese military responsibilities.",
+    "U.S. urges it to 'pull its weight'",
+    "Critics and financial analysts have nevertheless scrutinized the execution of these ambitious military goals. Prime Minister Fumio Kishida produced a defence budget that has been described by some as feeble when measured against the sheer scale of the security challenges. Observers continue to debate whether the funding allocations match the rhetoric of the newly approved security overhaul.",
+    "Reflecting on the broader geopolitical implications, this monumental financial injection reshapes traditional alliances and security frameworks across Asia. Strengthening the military posture alongside the United States anchors Tokyo firmly within a renewed bilateral deterrence strategy. The coming years will test how effectively these policy changes can be implemented without destabilizing regional stability further."
+  ],
+  "publishedAt": "2026-12-20T07:28:05.835Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "The Guardian",
+    "The New York Times",
+    "The Economist",
+    "The Japan Times",
+    "The Washington Post",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:24:44.910Z",
+      "detail": "Aggregated international reporting from The Guardian, The New York Times, The Economist, The Japan Times, and The Washington Post."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:27:16.269Z",
+      "detail": "Compiled defence spending figures, national security overhaul policies, geopolitical analyses, and official diplomatic statements from 5 media sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:28:05.835Z",
+      "detail": "Wove financial data, regional tensions involving China, and allied pressures from the United States to examine Japan's historic security shift."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Military budget figures, security overhaul policies, and diplomatic quotes cross-referenced and fully verified against the provided fact sheet.",
+      "timestamp": "2026-12-20T07:30:39.557Z"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "severe-sickness-surge-overwhelms-california-hospitals",
+  "headline": "Severe Sickness Surge Overwhelms California Hospitals",
+  "deck": "An early and aggressive wave of respiratory illnesses has claimed nearly 500 lives across California, driving thousands into hospital beds.",
+  "category": "HEALTH",
+  "body": [
+    "Hospitals across California are currently grappling with a severe surge of illness that has pushed medical facilities to their limits. Nearly 500 people have already lost their lives to the compounding sicknesses sweeping the state. Public health infrastructure faces an extraordinary strain as approximately 18,000 individuals require hospital care.",
+    "This widespread crisis manifests uniquely at the local level, particularly in Southern California communities. San Diego County is confronting its earliest holiday flu surge in four years. Doctors throughout the region warn that flu cases are skyrocketing in an alarmingly early and dangerous trajectory.",
+    "Complicating the annual influenza threat is the simultaneous arrival of a new COVID variant gaining ground locally. Officials in San Diego County are actively urging heightened precaution among residents as these dual pathogens circulate widely. The convergence of these respiratory viruses creates a complex operational challenge for local medical staff.",
+    "Reflecting on the broader impact, this intense early surge places a heavy burden on California healthcare systems. The sheer volume of admissions highlights the vulnerability of regional hospitals during peak viral seasons. Medical professionals continue to emphasize the urgent necessity of public health precautions to protect vulnerable populations.",
+    "The combination of rising influenza cases, a new COVID variant, and soaring hospitalization numbers defines the current public health landscape. Health departments across the state monitor the trajectory closely as communities attempt to mitigate further transmission. Unresolved tensions remain regarding whether local healthcare networks can absorb the continued influx of patients as winter progresses."
+  ],
+  "publishedAt": "2026-12-20T07:29:06.943Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Yahoo",
+    "FOX 5 San Diego & KUSI News",
+    "NBC 7 San Diego",
+    "cbs8.com",
+    "San Diego County News Center"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcGxkakNIbHlZb25oeVVpWDVrTk5vSmVNWkZ1QkppS3B2bmtpdlVuU25VR0hGanpfVEhMNDM1ZGVzRzEycFhuLVVCYnBvd0FNQzN6cEM5QUlLejRlLXVTQ1p2U0Exa3R2SmhwS2lqblJiNW9KUHl3NmRyaDhlS3B5TEl6aFE0ck5INTRZb2pnRkRxR3pLNzdIWUR3?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:24:44.910Z",
+      "detail": "Aggregated public health reports, regional news broadcasts, and municipal health department data from California."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:27:16.269Z",
+      "detail": "Compiled statewide mortality and hospitalization figures, San Diego seasonal flu data, and official health warnings from 6 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:29:06.943Z",
+      "detail": "Wove statewide epidemiological statistics with regional medical reports to examine the impact of the early illness surge."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Statewide fatality figures and hospitalization metrics cross-referenced with public health fact sheet, regional outbreak details verified against San Diego County surveillance records.",
+      "timestamp": "2026-12-20T07:31:24.516Z"
+    }
+  ]
+}

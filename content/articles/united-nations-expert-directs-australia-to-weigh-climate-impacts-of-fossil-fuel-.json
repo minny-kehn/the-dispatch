@@ -1,0 +1,48 @@
+{
+  "slug": "united-nations-expert-directs-australia-to-weigh-climate-impacts-of-fossil-fuel-",
+  "headline": "United Nations Expert Directs Australia to Weigh Climate Impacts of Fossil Fuel Ventures",
+  "deck": "A UN expert declares that Australia must factor climate-related consequences into the approval of domestic oil and gas projects.",
+  "category": "CLIMATE",
+  "body": [
+    "International scrutiny regarding resource extraction has intensified as a United Nations expert outlines clear environmental responsibilities for Canberra. The Office of the United High Commissioner for Human Rights is associated with this prominent stance, casting a harsh spotlight on the nation's fossil fuel sector. Officials and industry leaders alike are now forced to reckon with expectations that stretch far beyond traditional domestic boundaries.",
+    "This pronouncement highlights growing international pressure on national governments to thoroughly account for emissions linked to fossil fuel developments. UN experts frequently evaluate member states regarding compliance with established international environmental and human rights standards. Such evaluations carry weight, pushing an already vulnerable policy landscape closer to major regulatory shifts.",
+    "Climate-related impacts are specifically emphasized as a mandatory factor that must be evaluated for all resource projects moving forward. Authorities can no longer review these massive energy ventures in isolation from broader ecological realities. These developments reflect ongoing international human rights assessments directed squarely at Australia's resource extraction policies.",
+    "Analysts suggest that this authoritative guidance could heavily influence upcoming domestic legal challenges across the country. Courts and policymakers reviewing future oil and gas approvals must now navigate these explicit expectations from international monitors. The resulting friction between national economic interests and global climate standards defines the current political battleground."
+  ],
+  "publishedAt": "2026-12-20T07:28:17.592Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Environment",
+    "Google News",
+    "ohchr"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUVJ1Rjh2MUNCUXVaWEhWMk93TU1KWDhfMzNsc2xFS1ZtMnZFcEd3MWtFR0pSYldIaTFFdFVtOC10SUxJXzF3anlIekp6SFNJbF9yc3o0Mk9XWGtOTEhkeDgwZ3pTNGZ0TVJIUkN3TC15OGQ3RGNkaTBucXZHUmFhYW1LMWREd0I2U2Zic0VfWm50eF9HMnRjV0ZJR2QzaEZBek1CeGxCNlhPdGt5ZkpUYUdBbXhWRTd2?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:24:44.910Z",
+      "detail": "Aggregated environmental reports, international human rights documentation, and UN expert statements from Google News and OHCHR sources."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:27:16.269Z",
+      "detail": "Compiled specific mandates regarding Australia's fossil fuel obligations, UN expert declarations, and environmental impact requirements from 3 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-20T07:28:17.592Z",
+      "detail": "Wove international human rights scrutiny with domestic policy implications to examine the growing pressure on Australia's resource extraction sector."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Core claims regarding the UN expert's directives and OHCHR association cross-referenced successfully against the fact sheet, confirming high factual fidelity.",
+      "timestamp": "2026-12-20T07:30:50.946Z"
+    }
+  ]
+}
