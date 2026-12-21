@@ -1,0 +1,52 @@
+{
+  "slug": "china-confirms-first-mers-cases-since-2015-resulting-in-one-death",
+  "headline": "China Confirms First MERS Cases Since 2015 Resulting in One Death",
+  "deck": "The reemergence of Middle East Respiratory Syndrome in China has prompted immediate regional precautions and health assessments across neighboring territories.",
+  "category": "HEALTH",
+  "body": [
+    "Public health authorities in China have confirmed the country's first cases of Middle East Respiratory Syndrome since 2015. The newly reported outbreak includes a total of three diagnosed cases. Tragically, one of these infections has already resulted in a fatality.",
+    "This viral respiratory illness, caused by a coronavirus, has not been documented within mainland China for nearly a decade. The sudden return of the pathogen immediately elevates surveillance concerns among medical professionals and public health agencies. Monitoring such developments remains critical to preventing broader international transmission and protecting vulnerable populations.",
+    "Neighboring governments are reacting swiftly to the new data emerging from mainland laboratories. Taiwan has officially issued a travel advisory for Xinjiang following the reported MERS death in China. Such precautionary measures reflect a shared regional anxiety over the potential spread of infectious respiratory illnesses.",
+    "Authorities in Thailand are likewise assessing the broader MERS risk following the confirmation of the three cases and one death in China. Regional health ministries are carefully evaluating their own readiness and border protocols. Close coordination among international partners is often required whenever a coronavirus resurfaces in a new population center.",
+    "Medical researchers continue to study the transmission patterns of the coronavirus family to better anticipate such events. The current situation in China serves as a sober reminder of the persistent threat posed by respiratory pathogens. Health agencies across Asia remain on high alert as they await further updates from epidemiological investigators on the ground."
+  ],
+  "publishedAt": "2026-12-21T08:13:34.958Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "CNN",
+    "The Guardian",
+    "Newsweek",
+    "Focus Taiwan",
+    "Nation Thailand"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE56QVV2b182eVRkS1VCNUZtdjNqOTQ2NldKemdNTHhCVmFtX1lTYmZkQ3dEZUlQbi10WGZqSDdQQjZPdGhTVnZjeTR4elp4dHFZMmdyUWFpZXVXVUNZNzdjaUJCVDRrTGZOZWVCa1JaVQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:07:31.666Z",
+      "detail": "Aggregated international health reports, regional news outlets, and epidemiological updates from CNN, The Guardian, Newsweek, Focus Taiwan, and Nation Thailand"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:11:27.312Z",
+      "detail": "Compiled case numbers, fatality statistics, and regional travel advisories from five distinct media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:13:34.958Z",
+      "detail": "Wove public health data with regional diplomatic responses to examine the wider implications of the MERS reemergence"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Case counts, fatality numbers, and regional travel advisories verified against the provided fact sheet with strict factual alignment.",
+      "timestamp": "2026-12-21T08:18:26.439Z"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "iran-escalates-maritime-threats-in-the-strait-of-hormuz",
+  "headline": "Iran Escalates Maritime Threats in the Strait of Hormuz",
+  "deck": "Military posturing and targeted attacks by Iran in critical shipping lanes place the US Navy fleet on notice and threaten global oil supplies.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "A tense standoff is unfolding across vital Middle Eastern waterways as Iran steps up its aggressive posture toward international shipping. Recent developments in the Strait of Hormuz include direct warnings directed at the US Navy fleet operating in the region. Adding visual weight to these military maneuvers, authorities in Tehran released footage demonstrating mine-laying tactics in the critical waterway.",
+    "These escalating actions extend far beyond traditional posturing by directly targeting ship-to-ship transfers. Analysts tracking the situation note that these specific disruptions are calculated to test whether regional actors can effectively suppress traffic through the Hormuz corridor. Shipowners navigating these treacherous waters face an increasingly hostile environment that challenges the security of traditional trade routes.",
+    "The reverberations of this maritime campaign are already reshaping commercial shipping decisions across the globe. Seeking refuge from the mounting violence and intimidation, maritime operators are actively looking to Indian ports for safety. This operational pivot illustrates the immediate, practical toll that rising geopolitical friction takes on everyday logistics.",
+    "Meanwhile, the broader energy market attempts to absorb the shock of these widening security threats. Observers report that oil exports through the Strait of Hormuz have somehow rebounded, though this recovery comes at a steep cost in risk and uncertainty. The persistent threat of choked energy supplies remains a shadow over international markets.",
+    "Compounding these regional anxieties, Iran has expanded its offensive operations well beyond the immediate confines of the Strait of Hormuz. These wider geographical attacks form a concerted effort to endanger the free flow of petroleum. Such maneuvers place immense pressure on international coalitions and deepen the operational challenges facing the US Navy.",
+    "The unfolding crisis leaves global energy infrastructure dangerously exposed to ongoing military friction. Diplomatic and naval commanders must now weigh the immediate safety of commercial vessels against the broader imperative of keeping vital shipping lanes open. How maritime authorities respond to these widening threats will determine the stability of energy markets for months to come."
+  ],
+  "publishedAt": "2026-12-21T08:12:20.505Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Fox News",
+    "Al Jazeera",
+    "Crude Oil Prices Today | OilPrice.com",
+    "CNN",
+    "Financial Times"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:07:31.666Z",
+      "detail": "Aggregated intelligence and reporting from Fox News, Al Jazeera, CNN, and the Financial Times"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:11:27.312Z",
+      "detail": "Compiled facts regarding Iranian mine-laying videos, US Navy warnings, ship-to-ship transfer attacks, and commercial shipping shifts toward Indian ports"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:12:20.505Z",
+      "detail": "Wove maritime security data and geopolitical analysis to examine the impact of escalating Iranian threats on global oil supplies"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Maritime escalation claims and oil export recovery trends cross-referenced and verified against regional geopolitical fact sheets.",
+      "timestamp": "2026-12-21T08:17:37.492Z"
+    }
+  ]
+}

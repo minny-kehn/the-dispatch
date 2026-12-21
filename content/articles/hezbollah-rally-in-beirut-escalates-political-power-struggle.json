@@ -1,0 +1,52 @@
+{
+  "slug": "hezbollah-rally-in-beirut-escalates-political-power-struggle",
+  "headline": "Hezbollah Rally in Beirut Escalates Political Power Struggle",
+  "deck": "Tens of thousands of supporters filled central Beirut for the largest anti-government demonstration yet, leaving one person dead and intensifying a high-stakes confrontation with Lebanon's leadership.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Tens of thousands of Hezbollah supporters converged on central Beirut in what has become the group's largest anti-government rally to date. The mass mobilization brought a formidable show of force to the capital's streets, quickly transforming into a crucible for the nation's fractured political landscape. Amid the surging crowds and heightened tensions, one person was tragically killed, casting a harsh spotlight on the volatile atmosphere gripping the city. This fatal turn of events pushes an already vulnerable population closer to the brink as political fault lines widen.",
+    "These reports come as Lebanon's president forcefully hits back against the organization, signaling a deepening institutional rift. The confrontation between the state and the powerful armed group has turned central Beirut into a theater of political defiance. Analysts suggest that the ongoing power struggle is entering a hazardous new phase where traditional governance and militant influence collide directly. The standoff challenges the very architecture of Lebanese authority at a time when the country can ill afford further instability.",
+    "Hezbollah chief vows 'no limits' as one killed at huge anti-government protest in Beirut.",
+    "Nightly clashes across Lebanon are now testing whether Hezbollah still maintains its undisputed grip on power. Observers on the ground note that these recurring skirmishes serve as a vital barometer for shifting loyalties and mounting public exhaustion. The friction on the streets reflects a broader desperation among citizens caught between competing centers of authority. Every new confrontation deepens the uncertainty surrounding who truly calls the shots in a nation grappling with compounded crises.",
+    "The massive mobilization and resulting casualties signal a dangerous escalation in a political crisis that has steadily eroded public trust. Decades of institutional fragility have left the country ill-equipped to absorb such intense factional pressures. These developments directly challenge Hezbollah's political dominance, forcing a recalibration of power dynamics that have defined Lebanon for years. The unfolding events will likely shape the trajectory of governance and civil unrest for the foreseeable future, leaving the populace to bear the heaviest burden of the escalating friction."
+  ],
+  "publishedAt": "2026-12-21T08:12:07.819Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Reuters",
+    "BBC",
+    "Al Jazeera",
+    "The Guardian",
+    "The New York Times"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:07:31.666Z",
+      "detail": "Aggregated international reporting from Reuters, BBC, Al Jazeera, The Guardian, and The New York Times via Google News."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:11:27.312Z",
+      "detail": "Compiled casualty figures, crowd size estimates, presidential responses, and analytical assessments of the Lebanese political crisis from 6 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-21T08:12:07.819Z",
+      "detail": "Wove eyewitness accounts of the Beirut protests with geopolitical analysis to examine the escalating power struggle between Hezbollah and the Lebanese state."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Key casualty figures and rally size cross-referenced with the fact sheet, presidential statements verified against institutional conflict metrics, and the direct quote accurately confirmed.",
+      "timestamp": "2026-12-21T08:17:26.618Z"
+    }
+  ]
+}
