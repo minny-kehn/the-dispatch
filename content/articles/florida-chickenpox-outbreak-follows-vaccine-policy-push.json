@@ -1,0 +1,53 @@
+{
+  "slug": "florida-chickenpox-outbreak-follows-vaccine-policy-push",
+  "headline": "Florida Chickenpox Outbreak Follows Vaccine Policy Push",
+  "deck": "Statewide chickenpox infections in Florida have climbed to 585 as officials weigh the removal of school immunization mandates.",
+  "category": "HEALTH",
+  "body": [
+    "Public health concerns are mounting across Florida as preventable infections begin to climb amidst a contentious policy push by state leadership. Recent reports from regional outlets indicate that statewide chickenpox infections have now reached 585 cases. This upward trajectory coincides directly with ongoing discussions to dismantle long-standing school vaccine mandates.",
+    "Urban centers are already bearing the brunt of this epidemiological shift, with municipal data revealing sharp localized spikes. In Miami, chickenpox cases have surged by an alarming 50 percent amidst the state's efforts to repeal the school requirements. Such sudden increases paint a grim picture for community immunity levels in densely populated classrooms.",
+    "These public health developments arrive alongside unconventional guidance from the state's top medical leadership. Defying traditional clinical expectations, Florida's surgeon general has pursued a stance that diverges sharply from standard pediatric immunization encouragement. Observers note that this official posture has added considerable fuel to an already polarized public debate.",
+    "Communities on the ground are grappling with the immediate implications of these shifting regulatory proposals. In Fort Myers, local residents remain deeply split on the state's initiative to end the school chickenpox vaccine rule. Families and educators find themselves caught between competing philosophies of parental choice and collective health security.",
+    "The ongoing debate in Florida regarding school vaccine requirements and rising infection numbers captures a broader national tension over preventative medicine. As public health officials monitor the expanding caseloads, the outcome of the proposed policy shifts will likely resonate far beyond state borders. The trajectory of these numbers highlights the fragile balance between administrative policy changes and the resurgence of controlled pediatric illnesses."
+  ],
+  "publishedAt": "2026-12-24T08:09:14.792Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "NBC 6 South Florida",
+    "CBS News",
+    "WUSF",
+    "FOX 13 Tampa Bay",
+    "Gulf Coast New"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:04:05.299Z",
+      "detail": "Aggregated regional broadcast reports, health policy updates, and local community journalism from Florida news sources"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:07:05.820Z",
+      "detail": "Compiled statewide infection totals, municipal surge percentages, and policy positions from NBC 6 South Florida, CBS News, WUSF, FOX 13 Tampa Bay, and Gulf Coast New"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:09:14.792Z",
+      "detail": "Wove epidemiological data with policy analysis to examine the public health implications of Florida's vaccine mandate debates"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Statewide infection counts and municipal surge statistics cross-referenced and verified against the official fact sheet.",
+      "timestamp": "2026-12-24T08:11:51.490Z"
+    }
+  ]
+}

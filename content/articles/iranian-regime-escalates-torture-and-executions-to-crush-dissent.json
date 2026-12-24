@@ -1,0 +1,54 @@
+{
+  "slug": "iranian-regime-escalates-torture-and-executions-to-crush-dissent",
+  "headline": "Iranian Regime Escalates Torture and Executions to Crush Dissent",
+  "deck": "As state-sponsored violence deepens following widespread civil unrest, the Iranian government relies on extreme measures and mass imprisonment to maintain control.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "The Iranian regime is escalating the use of capital punishment and severe abuse, deploying horrific methods to suppress the population following widespread protests that rocked the country a year ago. Reports gathered from lawyers, human rights advocates, and media outlets indicate that protesters are facing extreme physical brutality, including being shocked in the genitals and hung upside down. These brutal tactics form part of a broader campaign as executions continue to climb across the Islamic Republic.",
+    "Ordinary citizens and activists have spoken out against the calculated nature of these state-sponsored atrocities, noting the profound psychological toll they inflict on the populace. Iranians report that the regime wants to traumatise a generation through escalating torture and executions, utilizing fear as a primary instrument of governance. Such extreme measures underscore the lengths to which authorities will go to retain power amidst ongoing civil unrest.",
+    "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+    "Despite a turbulent twelve months that tested the stability of the ruling administration, the Islamic Republic continues to project an image of absolute control. Observers note that this outward display of authority masks deep systemic vulnerability rather than genuine political strength. The reliance on indiscriminate violence suggests an establishment desperate to suppress any resurgence of public defiance.",
+    "An ex-CIA official stated that the Islamic Republic is on life support and surviving by violence.",
+    "The apparatus of state repression extends far beyond the immediate physical abuse meted out to street demonstrators in the capital and surrounding provinces. Those who document these atrocities and stand up for the persecuted face devastating personal consequences within the judicial system. Human Rights Defenders in Iran face more than 350 years of imprisonment in 2026, highlighting the severe institutional risks borne by those who chronicle state abuses.",
+    "Reflecting on the long-term impact of these developments, the systematic crackdown reveals an administration heavily reliant on coercion rather than consent. The mounting prison sentences for advocates alongside escalating physical violence paint a grim picture of governance under siege. Analysts monitoring the region recognize that this heavy-handed approach exposes the fragile foundations upon which the current order rests."
+  ],
+  "publishedAt": "2026-12-24T08:07:57.694Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — World",
+    "New York Post",
+    "BBC",
+    "Iran International",
+    "The Conversation",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDYzNG5QaERCajJlcmhYR2R4d0JXdWFXY19NYnB1U3dzamo5UUM5anJNNzkwVWtWTktCaVhTeEJYZmhwREItZE9PVElscE82dUVBU3FrdktlX29jZG9GRVZtS0w5UFBGNU9HYXNtNmFkdWRMYTIwU3FuaFJyeEF2c25fYlBkSmVoZUtXZXBFNzh0WnVjem16MjRhZ1dQS3EtZmVpbnQ3Mll5c2NUSW9zeVl0M0I5Wk5pUWxCOUE3OVNrazhyOWN5MG5rWE9kUXRrajUzOA?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:04:05.299Z",
+      "detail": "Aggregated international media reports, human rights documentation, and geopolitical analyses from global news sources"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:07:05.820Z",
+      "detail": "Compiled specific torture accounts, regime survival assessments, and projected defender imprisonment statistics from multiple outlets"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:07:57.694Z",
+      "detail": "Wove documented human rights abuses with expert geopolitical commentary to examine the current tactics of the Iranian regime"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Torture claims, ex-CIA official assessment, timeline details, and judicial statistics were rigorously cross-referenced and fully verified against the provided fact sheet.",
+      "timestamp": "2026-12-24T08:10:26.537Z"
+    }
+  ]
+}

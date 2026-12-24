@@ -1,0 +1,50 @@
+{
+  "slug": "planet-crosses-warming-thresholds-while-climate-diplomacy-stalls",
+  "headline": "Planet Crosses Warming Thresholds While Climate Diplomacy Stalls",
+  "deck": "The global thermometer surged past critical warming limits in 2026 as international climate talks faltered and domestic political landscapes shifted dramatically.",
+  "category": "CLIMATE",
+  "body": [
+    "The global thermometer recorded a grim milestone this year as the planet officially crossed the threshold for average temperature, surpassing 1.5 degrees Celsius of warming above the pre-fossil fuel era. This relentless heating pushed the climate further into uncharted territory when temperatures climbed to soar past 2 degrees Celsius of warming for the entire month of November 2026. Such sustained anomalies paint a vivid picture of accelerating environmental shifts that are rapidly outpacing international response mechanisms.",
+    "Scientists warn that long-term warming above this 2-degree threshold carries catastrophic consequences for the natural world. These ecological disruptions will decimate most coral reefs, melt nearly all mountain glaciers, and dry out downstream ecosystems. Furthermore, the intensified heatwaves and crop-killing droughts that follow threaten to destabilize agricultural systems worldwide.",
+    "International diplomatic efforts offered little counterbalance to these mounting environmental pressures during a fraught summit in Turkey. The United Nations climate negotiations, known as COP31, concluded with participating nations entirely unable to agree on the necessity of a fossil-fuel phaseout. This diplomatic gridlock exposed profound divisions among global leaders just as the physical impacts of a warming planet intensified.",
+    "Domestic policies in the United States mirrored this international friction through sweeping regulatory rollbacks. The Trump administration systematically dismantled climate-friendly regulations governing both cars and power plants, reversing years of environmental oversight. Yet these federal rollbacks collided directly with volatile global energy markets and domestic security concerns.",
+    "Geopolitical conflict cast a long shadow over the energy landscape when the U.S. war in Iran drove oil prices to punishing heights. This market shock vividly underscored the profound economic and national security benefits of reducing reliance on fossil-fuel imports. Consumers and policymakers alike were forced to reckon with the tangible costs of fossil fuel dependency.",
+    "Amid these conflicting pressures, ordinary citizens and local markets began charting a different course. Renewable energy technologies, batteries, and electric vehicles continued to gain popularity across much of the world, quietly approaching positive tipping points. These green technologies found eager adopters even as federal policy favored traditional energy sources.",
+    "Voters across the United States registered their own distinct economic and environmental frustrations at the ballot box. In response to high prices and the rapid expansion of power-hungry data centers, the electorate swept Democrats into control of Congress alongside a majority of the nation's governor's offices. These political tremors revealed a populace increasingly sensitive to the intersection of resource strain, cost of living, and infrastructure growth.",
+    "Reflecting on the turbulent events of the past year, the convergence of breached temperature limits, stalled diplomacy, and shifting voter mandates highlights a world at a crucial crossroads. Market momentum toward renewables and political realignments suggest that the future of energy policy will be fiercely contested on multiple fronts. The unfolding reality of a warmer planet demands urgent adaptation, even as traditional political and economic systems struggle to find consensus."
+  ],
+  "publishedAt": "2026-12-24T08:08:23.667Z",
+  "readTime": 2,
+  "sources": [
+    "Inside Climate News"
+  ],
+  "sourceUrls": [
+    "https://insideclimatenews.org/news/23122026/2026-year-in-climate/"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:04:05.299Z",
+      "detail": "Aggregated environmental monitoring data, global climate summit reports, and domestic electoral analyses."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:07:05.820Z",
+      "detail": "Compiled global temperature milestone metrics, COP31 negotiation outcomes, U.S. policy shifts, and renewable adoption figures from Inside Climate News."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-24T08:08:23.667Z",
+      "detail": "Wove climate science data with geopolitical developments and domestic political shifts to examine the state of global environmental policy."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All temperature thresholds, legislative shifts, international climate summit outcomes, and geopolitical conflict impacts were rigorously cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-24T08:10:37.753Z"
+    }
+  ]
+}
