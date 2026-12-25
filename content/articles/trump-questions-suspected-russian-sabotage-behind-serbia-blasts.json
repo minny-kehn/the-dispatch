@@ -1,0 +1,53 @@
+{
+  "slug": "trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+  "headline": "Trump Questions Suspected Russian Sabotage Behind Serbia Blasts",
+  "deck": "Recent deadly explosions at a Serbian arms plant have drawn international scrutiny and linked Russia's GRU to covert operations targeting traditional allies.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "A series of deadly explosions at a vital Serbian explosives and arms facility have sent shockwaves across Eastern Europe and sparked intense international scrutiny. The incident specifically struck the Prva Iskra plant, leaving devastation in its wake and shattering any lingering sense of regional security. These catastrophic blasts immediately drew the attention of intelligence agencies worldwide, transforming a localized industrial disaster into an international security crisis.",
+    "Subsequent investigations by United States intelligence have linked these fatal events directly to Russia's GRU military intelligence agency. Such a revelation introduces a grim dimension to ongoing security concerns, pointing toward aggressive covert operations reaching deep into foreign territory. Meanwhile, political figures have begun weighing in on the implications of the attack, with Donald Trump openly questioning the suspected Russian sabotage behind the blasts in Serbia.",
+    "Analysts suggest that the timing and nature of the destruction send a chilling geopolitical message to Moscow's onetime friends that no one is safe. By striking a facility within a historically friendly or neutral nation, the operation demonstrates a sweeping disregard for traditional diplomatic alignments. This calculated pressure campaign exposes the vulnerability of states that once believed their historical ties might insulate them from regional conflict.",
+    "Following the Prva Iskra explosion, foreign policy experts and strategic institutions argue that the West should confront Russia directly over the breach. These developments arrive amid deepening debates among Western leaders regarding the appropriate threshold for retaliation and containment. The involvement of military intelligence machinery forces an urgent reassessment of how allied governments manage covert hostilities.",
+    "The broader geopolitical fallout touches upon long-standing anxieties regarding the reach of foreign intelligence networks operating within sovereign European borders. As intelligence assessments circulate among foreign ministries, policymakers grapple with the reality of asymmetric warfare unfolding in manufacturing and defense sectors. The unfolding crisis demonstrates how swiftly industrial infrastructure can become a frontline in modern geopolitical friction."
+  ],
+  "publishedAt": "2026-12-25T08:26:39.304Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "AP News",
+    "The New York Times",
+    "Radio Free Europe/Radio Liberty",
+    "NBC News",
+    "CSIS | Center for Strategic and International Studies",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:22:22.836Z",
+      "detail": "Aggregated intelligence reports, wire service dispatches, and geopolitical analyses from international news outlets"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:25:49.215Z",
+      "detail": "Compiled specific facility details, US intelligence links to the GRU, and political reactions from 6 designated sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:26:39.304Z",
+      "detail": "Wove regional security data with diplomatic context to examine the implications of suspected sabotage on traditional alliances"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Specific claims of Russian GRU involvement, the Prva Iskra plant explosions, and political reactions were successfully cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-25T08:30:09.729Z"
+    }
+  ]
+}

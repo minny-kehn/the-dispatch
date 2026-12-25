@@ -1,0 +1,48 @@
+{
+  "slug": "climate-change-threatens-global-chocolate-supply",
+  "headline": "Climate Change Threatens Global Chocolate Supply",
+  "deck": "Recent environmental reports highlight growing concerns over the vulnerability of chocolate production to a shifting climate.",
+  "category": "CLIMATE",
+  "body": [
+    "A growing body of environmental research has begun to cast a harsh spotlight on some of the world's most cherished agricultural commodities. Among the most recent items to draw scientific scrutiny is chocolate, an indulgence deeply woven into global culture and commerce. According to recent findings published by EurekAlert!, shifting weather patterns and environmental degradation now pose a direct danger to the future of cacao cultivation.",
+    "These reports, which have been widely indexed across general news aggregators and environmental feeds, paint a grim picture of agricultural resilience. The Google News Environment RSS feed recently featured prominent coverage detailing how rising temperatures and altered ecosystems could disrupt the delicate supply chains farmers rely upon. While the specifics of these threats require deeper agricultural analysis, the core finding remains a sobering indication of how pervasive ecological shifts have become.",
+    "Discussions connecting climate change to staple and beloved consumer goods serve as a vital indicator of broader economic and food security challenges. When iconic commodities face environmental disruption, the ripple effects are felt far beyond the agricultural sector, touching international markets and everyday consumers alike. Observers monitoring these developments emphasize that safeguarding such crops demands urgent attention from both the scientific community and policymakers.",
+    "Further investigation into the underlying studies released by research institutions will be necessary to fully map out the timelines and vulnerable regions involved. As general news aggregators continue to process these environmental warnings, the overarching reality of agricultural vulnerability remains difficult to ignore. The intersection of changing weather and global food availability demands a clear-eyed reassessment of how modern society protects its most treasured resources."
+  ],
+  "publishedAt": "2026-12-25T08:26:53.971Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Environment",
+    "Google News",
+    "EurekAlert!"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVDAyOHVfcGw1ejdCdW5vZ0F4WnFaQlh0ZVJtamtvT2RyaHNxRGRkYVItb3BQbzFVWU5GSm01bWdURjF2V21hWFBNX3hacXhYQUkzNlZfQWJ1ZjVD?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:22:22.836Z",
+      "detail": "Indexed environmental research reports and general news aggregators from Google News and EurekAlert!"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:25:49.215Z",
+      "detail": "Extracted core claims regarding the threat of climate change to chocolate production and availability from 3 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:26:53.971Z",
+      "detail": "Framed sparse scientific notices into a cohesive journalistic overview examining the intersection of climate change and global food security"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "EurekAlert! publications and Google News Environment RSS feed indexing cross-referenced against ground truth fact sheet.",
+      "timestamp": "2026-12-25T08:30:49.267Z"
+    }
+  ]
+}

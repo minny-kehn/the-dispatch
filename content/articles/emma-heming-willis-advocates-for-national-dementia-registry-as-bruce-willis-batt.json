@@ -1,0 +1,52 @@
+{
+  "slug": "emma-heming-willis-advocates-for-national-dementia-registry-as-bruce-willis-batt",
+  "headline": "Emma Heming Willis Advocates for National Dementia Registry as Bruce Willis Battles FTD",
+  "deck": "The family of beloved actor Bruce Willis shares a candid health update while pushing for broader systemic support and awareness surrounding frontotemporal dementia.",
+  "category": "CULTURE",
+  "body": [
+    "Generations of moviegoers remember the effortless swagger and sharp-witted resilience Bruce Willis brought to the silver screen. Today, however, those iconic cinematic moments contrast sharply with the quiet reality of his ongoing battle with frontotemporal dementia. The beloved action star can famously no longer say his signature Die Hard line, marking a poignant shift in a legendary career. These sobering developments paint a vivid picture of a neurodegenerative condition that quietly reshapes family dynamics long before the public fully grasps the loss.",
+    "Ahead of the holiday season, Emma Heming Willis shared a deeply personal update on the actor's health and communication abilities. Such disclosures pull back the curtain on the grueling progression of frontotemporal dementia, a disease that profoundly alters the lives of everyone in the household. Public figures rarely reveal the intimate details of their physical decline, choosing instead to protect their privacy behind closed doors. Yet this family has chosen transparency, using their platform to shed light on a diagnosis that routinely catches loved ones entirely unawares.",
+    "Reflecting on the immense strain of navigating this neurological landscape, commentary in national publications has explored the compounding grief experienced by spouses. Living alongside frontotemporal dementia means watching a partner slowly slip away while managing complex daily care routines without a clear roadmap. Families frequently find themselves isolated in their struggles, wrestling with a medical establishment that often lacks adequate tracking and specialized support networks. The daily reality for caregivers involves an exhausting vigil, balancing medical management with emotional preservation.",
+    "Stepping forward to transform personal hardship into systemic advocacy, Emma Heming Willis has called for the establishment of a national dementia registry. Establishing such a registry would significantly improve tracking, research, and resource allocation for a disease that currently receives far less attention than other major neurodegenerative conditions. Advocacy of this caliber pushes an already vulnerable population closer to the brink of recognition, demanding structural change from policymakers and healthcare institutions alike. The push for a national registry serves as a vital indicator of how public visibility can be leveraged to demand better infrastructure for caregivers.",
+    "The ongoing journey of the Willis family bridges the gap between Hollywood stardom and the universal heartbreak of aging and illness. While the iconic action hero faces his hardest battle yet, the conversations sparked by his diagnosis refuse to fade quietly into the background. Institutions and lawmakers now face mounting pressure to address the systemic gaps highlighted by courageous family advocates who refuse to suffer in silence. Ultimately, the willingness to share these private struggles offers a measure of solace and community to millions of families navigating the exact same labyrinth."
+  ],
+  "publishedAt": "2026-12-25T08:29:24.167Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Entertainment",
+    "NBC News",
+    "ABC News",
+    "USA Today",
+    "Los Angeles Times",
+    "T"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNazlnZ1RsY05vYnQ1ZTVPOWVmUXo0UFR2SGMxYXJuMGVGRU1PTEN3SWVpeGsydjN6d2t3eGUtUlVYLXRZS3RvNnBab0s1djF1ZzVRa2ZBWGxTWjFuS0RDVXJmc1oxenhNRzY4aURpeWh5LUxkVUIwc2VEMlRhcU5Zdkp3RENBbVdpZl9CbFJmc1RqN0MwTnA1QlFJdXY2N0I4blowUEZKR21vUm5yTGVpdTFRT3Jodw?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:22:22.836Z",
+      "detail": "Aggregated entertainment news reports, health updates, and editorial commentary from multiple media sources including NBC News, ABC News, USA Today, and the Los Angeles Times"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:25:49.215Z",
+      "detail": "Compiled specific facts regarding Bruce Willis's health status, communication challenges, and Emma Heming Willis's public statements advocating for a national dementia registry"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:29:24.167Z",
+      "detail": "Wove entertainment journalism with health advocacy reporting to examine the personal and systemic impacts of frontotemporal dementia through the lens of a public figure"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Health update details and advocacy claims cross-referenced and verified against the established fact sheet.",
+      "timestamp": "2026-12-25T08:32:13.314Z"
+    }
+  ]
+}

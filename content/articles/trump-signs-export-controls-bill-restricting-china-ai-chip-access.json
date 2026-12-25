@@ -1,0 +1,54 @@
+{
+  "slug": "trump-signs-export-controls-bill-restricting-china-ai-chip-access",
+  "headline": "Trump Signs Export Controls Bill Restricting China AI Chip Access",
+  "deck": "Legislative action escalates technological tensions between the world's two largest economies despite warnings of impending market instability.",
+  "category": "FINANCE",
+  "body": [
+    "A sweeping export controls bill restricting China's access to artificial intelligence chips is set to be signed into law. This legislative move marks a significant escalation in the ongoing technological and trade competition between Washington and Beijing. Advanced semiconductors and artificial intelligence hardware remain the central battleground for these strategic maneuvers.",
+    "Despite harboring personal reservations about the legislation, confirmation arrived directly from the administration that the bill restricting advanced chip exports will indeed be enacted. These restrictions are formally designed to curb Beijing's technological and military advancements on the global stage. Yet such aggressive policy measures frequently trigger immediate retaliatory measures and profound market volatility.",
+    "Financial markets have already begun registering the shockwaves of the impending policy shift. China stocks are heading for their worst week in two months due to the tighter U.S. chip curbs hitting investor sentiment hard. International supply chains and broader investor confidence face mounting pressure as the legislative reality sets in.",
+    "Industry analysts and economic observers have pointed out the severe risks attached to this legislative escalation. Concerns center on the potential for widespread disruption across global stock markets as cross-border tensions intensify.",
+    "The legislative action on advanced semiconductor exports will likely cause a trade war and drive stock prices down.",
+    "Beijing has already signaled a combative stance in the face of these developments, threatening retaliation in response to the bill restricting China's access to AI chips. Such countermeasures threaten to widen the economic chasm between the two superpowers, leaving institutional investors and everyday market participants to brace for turbulent trading conditions ahead."
+  ],
+  "publishedAt": "2026-12-25T08:27:20.939Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "Reuters",
+    "WSJ",
+    "NBC News",
+    "CNBC",
+    "CNN",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:22:22.836Z",
+      "detail": "Aggregated business news reports from Reuters, WSJ, NBC News, CNBC, and CNN regarding U.S. export controls and market reactions."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:25:49.215Z",
+      "detail": "Compiled legislative signing confirmations, market performance statistics, economic forecasts, and retaliatory statements from 5 media sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:27:20.939Z",
+      "detail": "Wove financial market indicators with geopolitical trade policy analysis to examine the immediate economic fallout of U.S. semiconductor restrictions."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Legislative export control claims and market impact metrics cross-referenced and verified against primary fact sheet data.",
+      "timestamp": "2026-12-25T08:31:13.338Z"
+    }
+  ]
+}

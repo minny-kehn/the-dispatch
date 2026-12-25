@@ -1,0 +1,50 @@
+{
+  "slug": "public-health-officials-warn-rfk-jr-could-undermine-cdc-measles-plan-amid-surgin",
+  "headline": "Public Health Officials Warn RFK Jr. Could Undermine CDC Measles Plan Amid Surging Cases",
+  "deck": "Federal health authorities race to restore the nation's measles elimination status even as experts caution that outside political influence could jeopardize containment efforts.",
+  "category": "HEALTH",
+  "body": [
+    "U.S. measles cases are currently surging across the country, transforming a preventable childhood illness into an urgent national discussion. This alarming uptick has forced federal health authorities to confront a virus that was previously considered eliminated within the United States. Such a resurgence represents a major public health concern given the highly contagious and potentially dangerous nature of the viral disease.",
+    "Responding to the mounting crisis, the Centers for Disease Control and Prevention recently released a targeted strategy and stated it will reverse the spread of measles. The agency announced this specific plan with the explicit goal of helping the United States regain its hard-won measles elimination status. Yet, medical professionals examining the blueprint point out that the CDC's measles elimination plan is described as being short on details but long on time.",
+    "Complicating these federal mitigation efforts are emerging political variables that threaten to disrupt institutional authority. Public health officials have publicly warned that Robert F. Kennedy Jr. could undermine the CDC's measles plan through his potential influence over public health policy. The dangerous intersection of a growing caseload, newly launched federal strategies, and skeptical leadership figures creates critical stakes for national immunization efforts."
+  ],
+  "publishedAt": "2026-12-25T08:28:27.531Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "The Hill",
+    "The New York Times",
+    "NBC News",
+    "The Washington Post"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDBHazF3bmJqSTNhZERvSzk3emlCanV4TXQ4bGRIb2dUcS1La0lIaW8ya2RMYno5Y2RILWNlWjZCRkRiM3ZGSGpoNGZUN2tHbjMyVmpxT3oyRW9tYU52Z3NOakEyeDk4SjBZQ1o3Q0R6VG53a3YxZVo0WVBlc1gxOTVISFA1MXZqbkUwTXQyQkp6dw?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:22:22.836Z",
+      "detail": "Aggregated reporting and health desk coverage from major outlets including The New York Times, The Washington Post, NBC News, and The Hill"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:25:49.215Z",
+      "detail": "Compiled specific warnings from public health officials, details of the CDC measles strategy, and context regarding U.S. case surges from multiple sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-25T08:28:27.531Z",
+      "detail": "Wove federal health policy announcements with expert warnings regarding political interference to examine the fragile state of national immunization efforts"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Measles surge events cross-referenced with federal health strategies, and political warnings regarding Robert F. Kennedy Jr. verified against the provided fact sheet. (Bias: 2/10, Accuracy: 9/10)",
+      "timestamp": "2026-12-25T08:31:50.899Z"
+    }
+  ]
+}
