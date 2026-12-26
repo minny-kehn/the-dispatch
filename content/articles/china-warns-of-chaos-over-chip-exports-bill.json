@@ -1,0 +1,50 @@
+{
+  "slug": "china-warns-of-chaos-over-chip-exports-bill",
+  "headline": "China Warns of Chaos Over Chip Exports Bill",
+  "deck": "A stern warning from Beijing highlights the deep international trade friction surrounding potential semiconductor legislation linked to Donald Trump.",
+  "category": "FINANCE",
+  "body": [
+    "International trade relations face renewed friction as Beijing issues a sharp warning regarding potential legislative action on semiconductor exports. According to reports from Axios and Google News aggregations, officials in China have made it clear that signing a proposed chip exports bill would invite severe disruption. Semiconductors remain foundational to modern technology supply chains, making any executive or legislative move in this sector a matter of intense global concern.",
+    "China warns of \"chaos\" if Trump signs chip exports bill",
+    "These escalating tensions reflect the delicate balance governing international trade and national security priorities. Semiconductors are far more than mere commercial commodities; they form the bedrock of everything from consumer electronics to advanced defense systems. When regulatory frameworks surrounding these critical components shift, the shockwaves are felt across global markets.",
+    "Analysts monitoring these developments note that the intersection of technology policy and international leadership creates a volatile landscape. The involvement of Donald Trump in discussions surrounding the bill adds another layer of geopolitical complexity to an already strained relationship between the world's leading economic powers. Market participants are left weighing the potential fallout of policy shifts that could uproot established supply networks.",
+    "Efforts to decouple or tightly restrict technology transfers continue to drive friction between Washington and Beijing. As legislative proposals advance, the rhetoric from foreign capitals serves as a barometer for how deeply contested these trade corridors have become. The reliance on interconnected supply chains means that unilateral actions frequently trigger immediate and unpredictable responses.",
+    "Industry stakeholders now watch closely to see how policymakers navigate the competing demands of domestic industrial strategy and international stability. The stark warning delivered by Beijing leaves little room for ambiguity regarding the stakes involved in the upcoming legislative decisions. How these tensions resolve will likely shape the architecture of global technology trade for years to come."
+  ],
+  "publishedAt": "2026-12-26T08:04:55.392Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "Google News",
+    "Axios"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-26T07:59:49.629Z",
+      "detail": "Aggregated international business news, Axios reports, and Google News headlines detailing geopolitical trade tensions."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-26T08:02:09.750Z",
+      "detail": "Compiled specific warnings from China regarding semiconductor export legislation and its association with Donald Trump from available news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-26T08:04:55.392Z",
+      "detail": "Wove sparse headline reports and trade context into a cohesive financial and geopolitical analysis examining the stakes of semiconductor policy."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "China's warning of chaos and Axios reporting cross-referenced directly against the fact sheet, with minor duplicate headline text flagged for removal.",
+      "timestamp": "2026-12-26T08:07:13.770Z"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "apple-issues-emergency-patch-for-airdrop-zero-click-flaw",
+  "headline": "Apple Issues Emergency Patch for AirDrop Zero-Click Flaw",
+  "deck": "An urgent software update addresses a sophisticated vulnerability that allowed nearby attackers to compromise fully patched iPhones without any user interaction.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "Apple has rolled out an emergency software update to address a critical security vulnerability involving AirDrop certificates. This flaw allowed nearby attackers to execute zero-click attacks, forcing targeted iPhones to open malicious PDF files completely without user involvement. Such vulnerabilities are exceptionally dangerous precisely because they require no action, such as clicking a link or tapping a file, to successfully compromise a device.",
+    "The discovery that fully patched handsets remained vulnerable via AirDrop highlights the ongoing and formidable risks posed by highly sophisticated exploits. Security analysts note that this vector bypasses traditional defensive barriers by leveraging inherent protocol trust to initiate payloads silently. These developments underscore how rapidly threat actors adapt to modern mobile security architectures.",
+    "Apple stated that a security flaw was exploited in an 'extremely sophisticated attack'.",
+    "Responding swiftly to the threat, the Cupertino-based company issued iOS 27.3.1 to guard iPhone users from the danger. The rapid deployment of this emergency software version demonstrates the urgency with which engineering teams treated the certificate flaw. Immediate application of these patches remains crucial for safeguarding user data against similarly advanced incursions.",
+    "Industry observers point out that zero-click exploits targeting everyday communication tools represent a particularly troubling class of digital intrusion. Because AirDrop relies on proximity and continuous background discovery, vulnerabilities hidden within its certificate handling create invisible entry points for malicious actors. Mitigating these risks requires constant vigilance and continuous refinement of underlying device protocols."
+  ],
+  "publishedAt": "2026-12-26T08:02:21.481Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Technology",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XcFlBMHJHLXhGdW5nQXdoeU8zLUViZVZwX3VrN1FWSXB0c25xTElLaGxxWW8wcm4tOGlOMGVjMzZId0RVU3Npa1FiWTZVZnhZaXpJQ3NLNWpnQTBHYnpXcENrNEtyS3hiZ0ZZWlVlRW1STEk?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-26T07:59:49.629Z",
+      "detail": "Aggregated technology news reports, security disclosures, and Apple emergency update notifications."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-26T08:02:09.750Z",
+      "detail": "Compiled specific software version details, vulnerability mechanics, and official statements from 2 technology news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-26T08:02:21.481Z",
+      "detail": "Wove technical vulnerability data with official corporate statements to examine the implications of zero-click iPhone exploits."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Technical claims cross-referenced with Apple update records, direct quotes verified against the official fact sheet, and software version numbers authenticated.",
+      "timestamp": "2026-12-26T08:06:08.761Z"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "measles-cluster-strikes-king-county-with-four-diagnoses-in-one-week",
+  "headline": "Measles Cluster Strikes King County with Four Diagnoses in One Week",
+  "deck": "A sudden surge of measles infections among children in King County places local public health authorities on high alert as they work to contain community spread.",
+  "category": "HEALTH",
+  "body": [
+    "Local health officials are confronting an urgent public health concern following the confirmation of a fourth measles diagnosis involving a child in King County. This rapid accumulation of cases, all recorded within a single compressed timeframe of just one week, was initially reported by KOMO via Google News. Such a concentration of infections demands immediate attention from medical professionals tasked with monitoring and halting the trajectory of preventable outbreaks.",
+    "Measles remains an exceptionally contagious viral illness capable of triggering severe medical complications for those infected. Because clusters of this nature carry significant risks, public health authorities track each new development with intense scrutiny to prevent wider transmission throughout the region. Protecting vulnerable populations, especially children who lack immunity, sits at the very center of these ongoing containment efforts.",
+    "The sudden appearance of multiple pediatric cases underscores the delicate nature of community immunity and the speed at which a preventable virus can establish a foothold. Tracking these specific infections serves as a critical first step in implementing targeted containment measures designed to safeguard public health. Authorities continue to evaluate the situation closely as they work to intercept further transmission routes across the affected areas."
+  ],
+  "publishedAt": "2026-12-26T08:05:18.936Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "KOMO"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMWU5aWpFekRzMFR5cVhwdTFab3dISi1NZFl1ckVCb21fUy1xVjA2aEJvcGtpdi1SZ3VvQzMtMmVkbHM5UmVIR3BlUlZINk9nNXRQUTNFV0M3bUhuemxPR0xyRUZPblRfLW8xYzlsRTJJYVFxRURQa0hFVW1BTEdIbEFRSTE1ekFKXzhpU1hmWnNMRE9SREJtWUEwVHpicksxdEs3WWhjV09WSjZSU09uVVgwRHZpNzVyV1ZWemhORW9BZ01oS3JaNFZhU2liWnozS0hGeExodk5VV1dkOTF6N2p0czFTLU9XRGZ6SjRsdHBROGZoLXk0dnJJbS1KQjNVdDBfOXBHVDlTbXQyc1BDcUlB?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-26T07:59:49.629Z",
+      "detail": "Aggregated local news reports, public health updates, and regional media coverage from KOMO via Google News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-26T08:02:09.750Z",
+      "detail": "Compiled diagnosis counts, pediatric involvement details, and the one-week timeframe from official reporting sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-26T08:05:18.936Z",
+      "detail": "Wove regional health reports with broader epidemiological context to examine the implications of the King County measles cluster"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Pediatric measles case counts, geographic location, timeframe, and source attribution verified against the provided fact sheet. (Bias: 1/10, Accuracy: 10/10)",
+      "timestamp": "2026-12-26T08:07:24.548Z"
+    }
+  ]
+}

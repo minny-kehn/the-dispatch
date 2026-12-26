@@ -1,0 +1,54 @@
+{
+  "slug": "russian-missiles-target-kyiv-as-christmas-truce-expires",
+  "headline": "Russian Missiles Target Kyiv as Christmas Truce Expires",
+  "deck": "The immediate resumption of hostilities across Ukraine shatters hopes for a lasting diplomatic pause.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Winter air raid sirens pierced the morning quiet across the Ukrainian capital as the designated holiday pause officially expired. Major international news organizations documented the sudden escalation, reporting that the city once again faced direct aerial threats. Residents who had experienced a brief respite during the festive period were forced back into shelters as the reality of the ongoing war resumed with brutal punctuality.",
+    "Russian forces hammered Kyiv with a barrage of missiles mere moments after the Christmas cease-fire concluded. According to local authorities, the barrage struck critical areas of the city almost simultaneously with the expiration of the truce. This immediate violence effectively erased the temporary quiet that had settled over the region during the holiday observance.",
+    "The mayor of Kyiv publicly confirmed the missile strikes, detailing the sudden onslaught that targeted the urban center. Broadcasters including CBS News, NBC News, and Google News tracked the swift transition from relative calm to active bombardment. These official reports paint a grim picture of a capital city caught in the crosshairs of an unrelenting military campaign.",
+    "Beyond the capital, the assault extended across multiple regions as Russian drones and missiles pummeled various parts of Ukraine. CNN and other outlets confirmed that the renewed offensive was widespread rather than isolated to a single strategic target. This nationwide barrage demonstrates the sheer operational capacity and intent of the attacking forces as soon as the diplomatic window closed.",
+    "These developments illustrate the profound fragility of temporary truces within the broader conflict. Analysts note that such pauses fail to generate any momentum toward genuine, long-term de-escalation between the warring nations. Instead, the immediate return to violence highlights an entrenched hostility that quickly consumes any brief humanitarian openings.",
+    "Diplomatic efforts now face the grim reality of a conflict that continues to escalate without restraint. The swift return to missile strikes underscores how easily peace talks and temporary cease-fires collapse under the weight of sustained military ambitions. As international observers assess the aftermath of these latest attacks, the prospects for a lasting resolution remain deeply uncertain."
+  ],
+  "publishedAt": "2026-12-26T08:02:46.678Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "CBS News",
+    "The New York Times",
+    "DW.com",
+    "CNN",
+    "NBC News",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-26T07:59:49.629Z",
+      "detail": "Aggregated international reporting from major news outlets including CBS News, The New York Times, DW.com, CNN, and NBC News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-26T08:02:09.750Z",
+      "detail": "Compiled specific event reports of missile and drone attacks in Kyiv and across Ukraine following the expiration of the Christmas ceasefire from 6 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-26T08:02:46.678Z",
+      "detail": "Wove eyewitness reporting of the attacks with geopolitical analysis to examine the fragility of temporary wartime truces"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Missile attack events and mayoral confirmation cross-referenced and verified against the official fact sheet.",
+      "timestamp": "2026-12-26T08:06:30.371Z"
+    }
+  ]
+}
