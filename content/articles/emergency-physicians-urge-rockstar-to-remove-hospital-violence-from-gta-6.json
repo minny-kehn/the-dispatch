@@ -1,0 +1,46 @@
+{
+  "slug": "emergency-physicians-urge-rockstar-to-remove-hospital-violence-from-gta-6",
+  "headline": "Emergency Physicians Urge Rockstar to Remove Hospital Violence from GTA 6",
+  "deck": "An association of emergency physicians is publicly calling on developer Rockstar Games to eliminate upcoming scenes depicting violence against hospital staff in Grand Theft Auto 6.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "The ongoing cultural tension between creative freedom in the entertainment industry and the real-world safety of essential workers has entered a new phase. An emergency-physician association is formally urging Rockstar Games to remove specific content from the highly anticipated video game Grand Theft Auto 6. This public appeal places the spotlight squarely on how interactive media handles sensitive societal roles and occupational hazards.",
+    "At the center of the controversy are scenes featured in the upcoming game that depict violence directed specifically toward hospital staff members. High-profile releases within the Grand Theft Auto series have historically attracted scrutiny and public debate regarding their unfiltered portrayal of violence. Professional medical groups frequently monitor such entertainment products precisely because fictional depictions can intersect with the lived realities of healthcare professionals.",
+    "Public advocacy of this nature demonstrates how media depictions involving specific occupations can spark immediate demands for content modification. Professional associations representing essential workers are increasingly proactive in addressing how their members are represented in mainstream digital spaces. These developments illustrate the delicate balance developers must navigate as virtual environments push boundaries of realism and interactive engagement."
+  ],
+  "publishedAt": "2026-12-27T08:02:42.231Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Technology",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXpnQVNOQW9PanF2UHNiLThrZXoxNkt5QUF1MDZrdU1zTTBDemI4N3hhcnVvcXNxeFZveHE2UnFMT09STlJ5X3JxUjJkMWd4bzk5bVBfSUx6SUJaUjdKTnFKbDVIejcxS3AxVWRubXNtWl9TSTlyV24yNE8xUklrblRscTdwcDNaMlZ3RzMyMXozdXVMTEtpUVNFR2o1VnN6bFE?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:00:03.039Z",
+      "detail": "Aggregated Google News technology reports detailing professional medical association advocacy"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:29.814Z",
+      "detail": "Compiled specific demands from emergency physicians regarding video game content from Google News sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:42.231Z",
+      "detail": "Wove media scrutiny details with professional advocacy context to examine the intersection of gaming content and healthcare representation"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Core factual claims and event details verified against the source fact sheet with appropriate contextual framing applied. (Bias: 2/10, Accuracy: 9/10)",
+      "timestamp": "2026-12-27T08:05:44.199Z"
+    }
+  ]
+}

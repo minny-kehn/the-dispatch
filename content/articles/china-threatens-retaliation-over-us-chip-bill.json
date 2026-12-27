@@ -1,0 +1,53 @@
+{
+  "slug": "china-threatens-retaliation-over-us-chip-bill",
+  "headline": "China Threatens Retaliation Over US Chip Bill",
+  "deck": "Beijing has issued strong warnings of chaos and potential retaliation as Washington advances restrictive new legislation targeting artificial intelligence semiconductor exports.",
+  "category": "FINANCE",
+  "body": [
+    "Washington finds itself at the center of a deepening international trade dispute as lawmakers advance a contentious artificial intelligence chip export bill. The proposed legislation has immediately triggered severe diplomatic blowback from Beijing, casting a harsh spotlight on the fragility of global technological supply chains. Officials in China have explicitly threatened retaliation if the measure is ultimately signed into law, warning that the restrictions threaten to destabilize international markets.",
+    "These escalating tensions extend far beyond bilateral friction between the world's two largest economies. International partners, including European and Japanese allies, have publicly joined Beijing in condemning the measures as both unnecessary and unwise. This rare alignment of criticism highlights a profound global disagreement over the efficacy of unilateral technology curbs.",
+    "Such trade barriers risk fracturing an already delicate technological ecosystem that underpins modern computing infrastructure. Analysts note that these export controls are viewed by proponents as a strategic mechanism to help prevent conflict in Asia, illustrating the immense security stakes embedded within commercial semiconductor policy. Yet, the friction demonstrates how economic policy has become the primary theater for great power competition.",
+    "Beijing has consistently maintained that these American chip restrictions will ultimately backfire against their creators. Chinese officials argue that technological blockades will not suppress their capabilities, but rather spur domestic breakthroughs and accelerate independent innovation. This dynamic risks isolating American manufacturers while incentivizing targeted nations to engineer entirely parallel technological ecosystems.",
+    "These competing pressures paint a grim picture for the future of multilateral trade cooperation in the technology sector. The looming threat of retaliation from Beijing introduces profound uncertainty for multinational corporations relying on uninterrupted component flows. Ultimately, the legislative push over semiconductor exports accelerates a high-stakes geopolitical battle with far-reaching consequences for the global economy."
+  ],
+  "publishedAt": "2026-12-27T08:04:04.450Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "Google News",
+    "NewsNation",
+    "Axios",
+    "The New York Times",
+    "Noahpinion",
+    "Bloomberg.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:00:03.039Z",
+      "detail": "Aggregated international news reports, financial analysis pieces, and geopolitical commentary from multiple outlets including Axios and Bloomberg."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:29.814Z",
+      "detail": "Compiled specific retaliatory threats from China, international criticisms from Europe and Japan, and strategic export control analyses from 7 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:04:04.450Z",
+      "detail": "Wove financial reporting with geopolitical context to examine the global market implications of proposed U.S. semiconductor export restrictions."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Diplomatic retaliation claims and strategic export control analysis cross-referenced and verified against the fact sheet.",
+      "timestamp": "2026-12-27T08:06:52.137Z"
+    }
+  ]
+}

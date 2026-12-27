@@ -1,0 +1,49 @@
+{
+  "slug": "congo-ebola-outbreak-tops-seven-thousand-deaths-amid-mounting-violence",
+  "headline": "Congo Ebola Outbreak Tops Seven Thousand Deaths Amid Mounting Violence",
+  "deck": "Ongoing regional conflict severely impedes humanitarian access as the Democratic Republic of Congo battles its fastest-growing Ebola health crisis on record.",
+  "category": "HEALTH",
+  "body": [
+    "Public health monitors report that the toll from the ongoing epidemic has officially crossed a devastating threshold. Over seven thousand lives have now been lost in what medical authorities document as the fastest-growing Ebola outbreak of its kind in the Democratic Republic of Congo. Recent coverage from PBS highlights the sheer magnitude of the emergency unfolding across the region. This grim milestone casts a harsh spotlight on the immense difficulties health workers face on the ground every single day.",
+    "Controlling the spread of the virus requires robust community engagement and secure health infrastructure. Yet, these essential measures remain profoundly difficult to implement while regional conflict destabilizes the area. Ongoing violence consistently interferes with outbreak responses, demonstrating how immediate security challenges directly obstruct disease containment and humanitarian relief efforts. When armed hostilities disrupt medical operations, vulnerable communities are left dangerously exposed to the advancing pathogen.",
+    "The Democratic Republic of Congo has historically faced recurring Ebola outbreaks, testing the resilience of local populations and international responders alike. Each successive wave of the virus interacts unpredictably with pre-existing regional tensions and fractured infrastructure. These complex dynamics consistently impede medical access, turning routine containment strategies into perilous logistical hurdles. The current trajectory of the epidemic reflects these compounding vulnerabilities.",
+    "The death toll surpassing seven thousand highlights the severe public health crisis unfolding in Congo without exception. Analysts and humanitarian agencies continue to monitor the situation as security barriers complicate every phase of clinical intervention. Mitigating further loss of life depends entirely on restoring safe corridors for medical personnel and supplies. Until lasting stability allows for unobstructed health interventions, the outbreak will continue to challenge the international community's capacity to protect at-risk populations."
+  ],
+  "publishedAt": "2026-12-27T08:04:54.768Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "Google News - Health",
+    "PBS"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3lodnlEVXNMVDFPSWxuUEIxM3d2RDdHS1ZMWjRpNlozWHRMS2dkQVlrRnZLekZ4T1Jwd0ZQRjdTLXpZb3ZfMmVrZHhaYXhkRklJNWtxVHlwQ3lra2JEcEo4U2paV0h0MlBmU1JjblZ3ZkxnMzhldWxpVzIwMzhZUFhndW9tMEhpZUttM1JkMGY3UjRKcEN1dTJXN2FmX3AwdFlRcV9paG5OOW5pcjIwQjVNYl9vY29mUkVr?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:00:03.039Z",
+      "detail": "Aggregated health journalism and public broadcasting reports from PBS and Google News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:29.814Z",
+      "detail": "Compiled mortality statistics, outbreak velocity metrics, and security impact details from 4 reporting sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:04:54.768Z",
+      "detail": "Wove epidemiological data with contextual conflict analysis to examine the public health emergency in Congo"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Ebola death toll statistics and PBS reporting references cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-27T08:07:15.165Z"
+    }
+  ]
+}

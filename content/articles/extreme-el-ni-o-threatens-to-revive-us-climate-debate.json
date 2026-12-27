@@ -1,0 +1,47 @@
+{
+  "slug": "extreme-el-ni-o-threatens-to-revive-us-climate-debate",
+  "headline": "Extreme El Niño Threatens to Revive US Climate Debate",
+  "deck": "One of the strongest El Niño events ever recorded has unleashed extraordinary flooding and pounding waves across California, carrying potential political reverberations nationwide.",
+  "category": "CLIMATE",
+  "body": [
+    "Extraordinary flooding and pounding waves have battered California as the state bears the brunt of a historic meteorological upheaval. This severe weather stems from one of the strongest El Niño events ever recorded, bringing destructive conditions to the coast. Such destructive impacts mark the initial phase of a periodic climate phenomenon known for driving intense storms and drastic temperature changes.",
+    "While the immediate damage has concentrated on the West Coast, the atmospheric disruptions are far from finished with the country. Analysts project that the widespread effects of this meteorological event will spread across the rest of the United States in 2027. These looming disturbances threaten to introduce similar severe weather patterns to communities far beyond the Pacific shore.",
+    "Environmental observers suggest that this escalation in severe weather could alter the domestic political landscape surrounding environmental policy. Political will regarding the climate crisis has historically suffered from stagnation and neglect across the United States. Observers note that the country's dormant political interest in the mounting crisis might finally face a reckoning as physical impacts multiply.",
+    "A series of extraordinary storms and temperature anomalies possess the capacity to sharpen minds among lawmakers and the public alike. When physical disruptions directly affect larger portions of the population, public urgency tends to shift accordingly. These compounding climate pressures could fundamentally alter how communities and leaders address environmental threats in the coming years."
+  ],
+  "publishedAt": "2026-12-27T08:03:50.997Z",
+  "readTime": 1,
+  "sources": [
+    "The Guardian — Environment",
+    "The Guardian"
+  ],
+  "sourceUrls": [
+    "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:00:03.039Z",
+      "detail": "Aggregated environmental journalism and climate reporting from The Guardian."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:29.814Z",
+      "detail": "Compiled facts regarding El Niño intensity, geographic impacts in California, and projected US spread from 2 sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:03:50.997Z",
+      "detail": "Wove meteorological observations with political analysis to examine the potential for renewed climate engagement."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Meteorological events, geographic impacts, and political analysis claims rigorously cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2026-12-27T08:06:41.022Z"
+    }
+  ]
+}

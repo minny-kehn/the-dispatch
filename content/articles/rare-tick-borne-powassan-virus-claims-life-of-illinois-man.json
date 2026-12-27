@@ -1,0 +1,53 @@
+{
+  "slug": "rare-tick-borne-powassan-virus-claims-life-of-illinois-man",
+  "headline": "Rare Tick-Borne Powassan Virus Claims Life of Illinois Man",
+  "deck": "The tragic death of a 23-year-old from a single tick bite brings renewed urgency to the rising threat of the rare Powassan virus.",
+  "category": "HEALTH",
+  "body": [
+    "A 23-year-old man from Illinois has died after contracting the rare Powassan virus. The victim tragically acquired the illness from a single tick bite, exposing the sudden and devastating severity that can accompany outdoor exposure. Public health authorities note that such severe outcomes remain uncommon, yet the sheer potency of the pathogen leaves little room for error.",
+    "This fatal encounter occurs against a broader backdrop of shifting ecological patterns and public health concerns. Reported cases of the Powassan virus are steadily rising across the United States, catching many communities unprepared for a disease they have never heard of. Medical professionals find themselves treating an illness that currently lacks any dedicated vaccine or specific pharmaceutical treatment.",
+    "The absence of preventative immunizations places the entire burden of defense on personal vigilance and early symptom monitoring. Individuals who spend time outdoors must remain exceptionally diligent in checking for ticks following exposure to wooded or grassy environments. Unfortunately, the consequences of missing a bite can alter a life permanently.",
+    "Farther east, the lingering physical toll of such infections is vividly demonstrated by a woman from Ballston Spa. Months after contracting a tick-borne disease, she remains barely able to move, illustrating the prolonged suffering associated with these pathogens. Her ongoing struggle mirrors the quiet devastation that vector-borne illnesses inflict long after the initial encounter has passed.",
+    "Public health agencies emphasize that awareness and prevention represent the primary lines of defense against the ongoing rise in infections. Medical researchers continue to study the transmission vectors and clinical progression of the virus as case numbers climb nationally. Until preventative tools are developed, communities must reckon with the very real risks hiding quietly in the brush."
+  ],
+  "publishedAt": "2026-12-27T08:05:07.316Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "Fox News",
+    "New York Post",
+    "People.com",
+    "Times Union",
+    "WPEC"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkxaaFp1Zk1tRG9tNzFfVDliYmJqSDI3REVfN0p0N0lSRkNMNFBiQzFEZUFEQmxwRDlQLUNqNXJYd3FDelJSdVFhTHptVTZkaF93cFNGeXRYZk4zZFFfei0zZUtGVFZSQlR4cFE4NlVPVlRqOUVJaWJYXzZkaTY4eTlSUmZIRXNSeXRfRGNNX0xfQkF1NEhFcXY4R0otVXlzN2fSAacBQVVfeXFMTl9TdjAwNThRVlBDS19WVndQbFNGOHNTcDF5TXJjSUhvWWsyWDFySnlZZ2ZKRVByNlMxV2dvR3NiS1lrNnVKb2pVdE8xeHczbUhTdXp0cFBOOFlBUmZZOTFVYUFCU1BjTWR2a19Sb0o3TWIwc2FnWnJlZDNxSU1pRnNrVnlONEpUdGRkalVoLUpOQVhhb1FjXzRMbWgwNURwUGxWbWVEVDg?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:00:03.039Z",
+      "detail": "Aggregated health reporting from Fox News, New York Post, People.com, and Times Union regarding tick-borne illnesses"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:29.814Z",
+      "detail": "Compiled demographic details of the Illinois victim, rising US case trends, lack of vaccines, and regional patient outcomes from 5 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:05:07.316Z",
+      "detail": "Wove clinical facts about the Powassan virus with broader public health warnings to examine the rising threat of tick-borne diseases"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Victim demographics, medical claims, and case histories successfully cross-referenced and verified against the established fact sheet.",
+      "timestamp": "2026-12-27T08:07:26.159Z"
+    }
+  ]
+}

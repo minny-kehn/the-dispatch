@@ -1,0 +1,51 @@
+{
+  "slug": "florida-mosquito-spraying-threatens-state-beehives",
+  "headline": "Florida Mosquito Spraying Threatens State Beehives",
+  "deck": "An aggressive response to a historic dengue outbreak places public health initiatives on a direct collision course with local honeybee preservation.",
+  "category": "CLIMATE",
+  "body": [
+    "A low-flying helicopter recently swept across Kayla Mabesoone's acre of land in Hudson, Florida, passing directly above her backyard beehive to apply chemical treatments. Such aerial applications have become increasingly common as the state confronts a severe public health challenge. Florida is currently emerging from one of the worst dengue outbreaks in decades, recording more than 1,300 cases this year alone.",
+    "The urgency to control vector-borne diseases has driven mosquito control agencies to ramp up pesticide applications from both trucks and helicopters. Operating through a network of dozens of independent agencies under the oversight of the Florida Department of Agriculture and Consumer Services, these groups deploy chemical interventions across wide swaths of land. Yet this aggressive vector management creates an immediate hazard for local agricultural ecosystems and vital pollinators.",
+    "Following the recent aerial spraying near Mabesoone's property, the immediate toll on local wildlife became painfully apparent. Thousands of dead bees covered the ground, while other surviving insects exhibited distress by twitching and failing to achieve flight. Registered beekeepers like Mabesoone found themselves utterly powerless as they witnessed the destruction of their colonies unfold in real time.",
+    "“I watched my bees suffer,” said Mabesoone, a registered beekeeper with the state of Florida. “It was sad because at that point, it was too late and there was nothing I could do.”",
+    "These frontline encounters expose a rigid bureaucratic framework that leaves honeybee operators with very few practical safeguards. In regions like Pasco County and Hillsborough County, local beekeepers discover they cannot formally opt out of mosquito spraying altogether, but must settle for signing up for notification alerts instead. Even when apiary owners attempt to intervene directly, their appeals are frequently dismissed by municipal authorities prioritizing human disease mitigation above all else.",
+    "“I’ve got my hives registered with the state, with mosquito control, and they try not to spray them. The problem is I’ve called them up in the past to stop spraying and they have said, ‘tough luck, your bees aren’t as important as people,’” said Sadler, a third-generation commercial beekeeper based in Ruskin.",
+    "Compounding the anxiety among apiarists is a haunting historical precedent from a decade ago in South Carolina. During a major Zika outbreak response in that state, a massive aerial mosquito spraying operation resulted in the deaths of millions of honeybees. Commercial producers recognize that history could easily repeat itself as Florida authorities escalate chemical applications to contain the current dengue transmission cycle.",
+    "“I’m definitely concerned,” said Colby Sadler, the president of the Florida State Beekeepers Association.",
+    "These mounting operational tensions arrive at a precarious moment for Florida's honeybees, which already face severe systemic pressures from varroa mites, unrelenting overdevelopment, and shifting weather patterns. As public health officials weigh the necessity of widespread pesticide deployment against the preservation of essential agricultural pollinators, the margin for error grows vanishingly thin. Unresolved policy conflicts between mosquito control boards and apiary owners leave an already vulnerable population bracing for the next wave from the sky."
+  ],
+  "publishedAt": "2026-12-27T08:03:37.635Z",
+  "readTime": 2,
+  "sources": [
+    "Inside Climate News"
+  ],
+  "sourceUrls": [
+    "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees/"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:00:03.039Z",
+      "detail": "Investigative environmental reporting from Inside Climate News detailing pesticide application impacts on Florida apiaries"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:29.814Z",
+      "detail": "Compiled pesticide spraying accounts, dengue case statistics, beekeeper grievances, and regulatory structures from Inside Climate News"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:03:37.635Z",
+      "detail": "Wove climate data, public health reporting, and firsthand beekeeper accounts to examine the conflict between vector control and pollinator safety"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All factual claims, direct quotes, and statistical data regarding the Florida dengue outbreak and bee mortality events were meticulously verified against the ground truth fact sheet.",
+      "timestamp": "2026-12-27T08:06:30.431Z"
+    }
+  ]
+}

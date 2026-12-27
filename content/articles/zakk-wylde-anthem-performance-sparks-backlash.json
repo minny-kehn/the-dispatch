@@ -1,0 +1,46 @@
+{
+  "slug": "zakk-wylde-anthem-performance-sparks-backlash",
+  "headline": "Zakk Wylde Anthem Performance Sparks Backlash",
+  "deck": "The Seattle Seahawks enlisted the rock and metal legend for a guitar-heavy rendition of the national anthem that quickly divided viewers.",
+  "category": "CULTURE",
+  "body": [
+    "Holiday football traditions took a decidedly heavy metal turn when the Seattle Seahawks called upon Zakk Wylde to handle Christmas Day anthem duties. The prominent rock musician and former Ozzy Osbourne guitarist stepped onto the field for the matchup against the Rams bearing his signature instrument. Rather than delivering a conventional vocal arrangement, the legendary axeman opted for an unmistakable guitar-heavy shred style. That artistic choice transformed a routine pre-game ceremony into the latest flashpoint in ongoing debates over patriotic protocol.",
+    "Reactions to the performance materialized almost immediately across public forums and broadcast commentary. Some observers and viewers directed sharp criticism toward the display, labeling the unorthodox interpretation as disrespectful to the traditional song. Such polarizing responses underscore how intensely protective audiences remain regarding standard presentations of America's patriotic anthems in public arenas. Unconventional musical styling at major sporting spectacles frequently creates a sharp divide between traditionalists and supporters of creative artistic expression.",
+    "The veteran musician has since broken his silence following the widespread online backlash and public commentary surrounding the event. Discussions continue across entertainment circles regarding the appropriate boundaries for artists invited to perform national ceremonies before massive stadium crowds. These ongoing cultural debates reveal much about public expectations when mainstream sports culture intersects with distinct subgenres of rock and metal."
+  ],
+  "publishedAt": "2026-12-27T08:05:33.485Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2JhUjlJXzFPTWRwN3Myc1FRVWZ0TDFtellZU05ucmNub3hKeEVmbVNqZHg5Vk1KcWtPQzd0ZHFKSXNFVWhBTVpFeVNmR19vU09jTm5EOWlOd2ZvOHFwQkFySlpfSnFtR1JFYzVUYVg2WDNFODM5dzdvQnBfVHB3TnY0a2pKdUJxMHlOTlJqQ18zVVJnYXhZRWhNQXhPTmg3ZVpSajJVZlB1XzItbGFCSnln?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:00:03.039Z",
+      "detail": "Aggregated entertainment news feeds, sports broadcasts, and public reaction reports"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:29.814Z",
+      "detail": "Compiled specific event details regarding the Seahawks-Rams Christmas Day game, Zakk Wylde's background, and the resulting public backlash from 2 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:05:33.485Z",
+      "detail": "Wove cultural context with event facts to examine the persistent friction between traditional patriotic expectations and unconventional musical interpretations"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "National anthem performance details, team matchups, and public backlash cross-referenced and verified successfully against the provided fact sheet. (Bias: 2/10, Accuracy: 9/10)",
+      "timestamp": "2026-12-27T08:07:49.597Z"
+    }
+  ]
+}

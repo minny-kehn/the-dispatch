@@ -1,0 +1,52 @@
+{
+  "slug": "targeted-israeli-strike-kills-hezbollah-military-chief-near-beirut",
+  "headline": "Targeted Israeli Strike Kills Hezbollah Military Chief Near Beirut",
+  "deck": "The targeted killing of Hezbollah's chief of staff near Beirut marks a major escalation in the ongoing cross-border conflict.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "A targeted Israeli strike near Beirut has killed Hezbollah's chief of staff, marking the elimination of the group's top military commander. The Israel Defense Forces formally confirmed the death of the senior official following the air strike. This high-profile operation casts a harsh spotlight on the rapidly deteriorating security landscape across the region.",
+    "Political figures Eisenkot and Liberman promptly hailed the killing of the Hezbollah military chief after the military confirmation was released. Such public endorsements reflect the severe domestic political dimensions surrounding the ongoing military campaign. Meanwhile, the successful targeting of such a senior adversary represents a critical tactical milestone for Israeli forces.",
+    "This decisive action carries profound implications that extend far beyond the immediate blast radius near the Lebanese capital. Observers note that the removal of top military leadership pushes an already volatile confrontation closer to a broader regional war. The dynamic between state militaries and deeply entrenched non-state actors continues to shift with alarming velocity.",
+    "Reflecting the widening circle of instability, authorities in Iraq have placed the nation on high alert over threats posed by Iran-backed militias. These warnings capture the immediate anxiety rippling through neighboring governments as they brace for potential retaliatory fallout. The mounting tensions threaten to entangle additional regional players in an expanding cycle of hostilities.",
+    "Diplomatic channels are now strained to their absolute limits as international monitors assess theaftermath of the strike. The risk of miscalculation grows exponentially with every high-profile targeted assassination executed in densely populated areas. Leaders across the globe watch closely to see whether restraint can prevail against the momentum of escalation."
+  ],
+  "publishedAt": "2026-12-27T08:03:09.473Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "Google News",
+    "Al Jazeera",
+    "BBC",
+    "The Times of Israel",
+    "Iran International"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:00:03.039Z",
+      "detail": "Aggregated international news coverage from Al Jazeera, BBC, The Times of Israel, and Iran International."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:02:29.814Z",
+      "detail": "Compiled confirmation details from the IDF, political reactions from Eisenkot and Liberman, and regional security alerts from Iraq."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-27T08:03:09.473Z",
+      "detail": "Wove military developments with regional security concerns to examine the escalation of the Israel-Hezbollah conflict."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Targeted military strike, political endorsements by Eisenkot and Liberman, IDF confirmation, and Iraqi security alert status successfully cross-referenced against ground truth fact sheet.",
+      "timestamp": "2026-12-27T08:06:06.700Z"
+    }
+  ]
+}
