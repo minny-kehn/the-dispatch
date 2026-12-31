@@ -1,0 +1,53 @@
+{
+  "slug": "glp-1-weight-loss-drugs-linked-to-rare-eye-stroke-risk",
+  "headline": "GLP-1 Weight Loss Drugs Linked to Rare Eye Stroke Risk",
+  "deck": "New findings reveal that patients with a specific anatomical eye trait face a drastically increased risk of rare vision loss when using popular medications like Ozempic and Wegovy.",
+  "category": "HEALTH",
+  "body": [
+    "Millions of patients turning to popular medications for diabetes and weight management now face new safety considerations regarding their eyesight. Recent studies and Food and Drug Administration alerts have highlighted a potential connection between GLP-1 receptor agonist drugs and a rare form of vision loss. Often described as an eye stroke, this condition medically known as NAION poses a complex challenge for the medical community. Understanding these severe side effects becomes critical as the global usage of drugs like Ozempic and Wegovy continues to surge.",
+    "Medical research indicates that a rare eye stroke is directly behind the newly recognized GLP-1 warning. Regulatory authorities have flagged this non-arteritic anterior ischemic optic neuropathy risk, noting that obesity drugs pose a higher danger for roughly one in ten patients. These revelations demand a closer examination of how powerful therapeutic compounds interact with pre-existing physiological vulnerabilities in the human body. Clinicians and researchers are working to piece together the exact physiological mechanisms connecting these pharmaceutical treatments to ocular complications.",
+    "Crucially, the answer to this medical puzzle may already be visible during a routine clinical evaluation. A vital clue to this rare form of vision loss can be spotted well before patients ever notice symptoms in their daily lives. Ophthalmologists and optometrists possess the tools to examine these underlying structural characteristics during standard checkups. This diagnostic visibility offers a narrow window for proactive medical intervention and patient counseling.",
+    "Underpinning these clinical observations are staggering figures regarding patient predisposition and anatomical risk factors. Individuals who possess a little-known eye trait find themselves facing a staggering 4,600% increase in the likelihood of developing the condition. This exponential jump transforms a rare pharmaceutical side effect into a highly specific threat for a subset of the population. Identifying these specific pre-existing anatomical traits allows doctors to screen for vulnerabilities beforehand.",
+    "Armed with this emerging data, healthcare providers and their patients can navigate treatment options with much greater precision. The intersection of widespread metabolic therapies and individualized ocular anatomy calls for heightened vigilance in clinical practice. Balancing the profound benefits of modern weight loss and diabetes treatments against these rare risks requires careful, personalized risk assessments. The medical community must now integrate these screening protocols into everyday care to safeguard patient vision while maintaining therapeutic progress."
+  ],
+  "publishedAt": "2026-12-31T08:55:20.712Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "New York Post",
+    "Medical Xpress",
+    "The Washington Post",
+    "LehighValleyLive.com",
+    "DongA Science"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWJZUzFNUDFIWTJYanlFZlR3d0ZrSGZnaFI5QXduSTVSOUFxcENweXh2MjJHam0wTlpfZV9Wb01NUkUyYjg4TzhXMkIxWEZWN2p5anZPdHQzV05iWTlaOEdqeFRqVndKdWtJOF9nT0xtVWxzSTBUbTJNR29KTUlEYnNnWXJFcEhuTHVHZHQzR2lwbnJNZENkQ0NQa21ybHc?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:49:33.172Z",
+      "detail": "Aggregated health reports, medical journals, and regulatory agency alerts regarding GLP-1 medications and ocular health"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:52:29.068Z",
+      "detail": "Compiled specific statistical risk multipliers, FDA warning metrics, and anatomical vulnerability details from multiple health news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:55:20.712Z",
+      "detail": "Wove clinical findings with patient safety context to examine the intersection of popular metabolic drugs and rare eye stroke risks"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Ocular complication metrics and anatomical risk figures verified against clinical fact sheet parameters and regulatory safety disclosures.",
+      "timestamp": "2026-12-31T08:58:41.736Z"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "human-caused-warming-drives-2026-climate-disasters-past-el-nino",
+  "headline": "Human-Caused Warming Drives 2026 Climate Disasters Past El Nino",
+  "deck": "A thorough examination published by Le Monde reveals that anthropogenic warming surpassed cyclical phenomena as the primary catalyst for extreme weather events in 2026.",
+  "category": "CLIMATE",
+  "body": [
+    "The global scientific community spent much of the past year grappling with the cascading emergencies that defined the climate landscape of 2026. These extreme events cast a harsh spotlight on the increasing volatility of our atmospheric systems, prompting urgent investigations into what drove such unprecedented severity. Researchers weighed the complex interplay between cyclical natural phenomena and long-term trends to understand the underlying mechanics of these disasters.",
+    "Central to these scientific discussions was the evaluation of the 'super El Nino' phenomenon alongside the steady march of anthropogenic warming. While cyclical ocean patterns historically dictate much of year-to-year weather variability, analysts increasingly point toward greenhouse gas emissions as the dominant force shaping modern weather extremes. Recent reports published by Le Monde.fr detail how these investigations thoroughly evaluated both factors to determine the root causes behind the year's environmental crises.",
+    "Such evaluations matter profoundly for scientists and policymakers tasked with preparing vulnerable infrastructure for future weather shocks. Distinguishing between the impacts of natural cycles and human-caused warming shifts the strategic focus heavily toward the mitigation of greenhouse gas emissions. Without addressing the primary driver of these events, communities around the globe remain exposed to increasingly frequent and severe disasters.",
+    "Reflecting on the long-term implications of these findings, the debate over disaster causality moves far beyond academic curiosity. Understanding that human-caused warming served as the primary driver in 2026 alters the calculus for global climate policy and emergency preparedness. Nations must now reckon with a reality where anthropogenic factors routinely eclipse traditional natural cycles in generating catastrophic environmental damage."
+  ],
+  "publishedAt": "2026-12-31T08:54:09.789Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Environment",
+    "Google News",
+    "Le Monde.fr"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRmQ2ZTJjcUkwVThhSDdXdG5ST2FiRnpvcG5sM1liUHhrOGpxNlQwRENIQVVocWVjbFpSb2dWTDF0aFVmSUFIOUhmSnZZa0Jva0FfSFZHd1JHZWNUbnFZemh2RDdGb1VDYkNHSWtQbzY1YjJTdF9jdUpRZWVZVUYwaEsxMVQ4a3BRZWhRc0JBMnY1UEJYTTBGRlo3anlqYl9qbTNTcGVPeC1Xcnp6eHhRMmR6VENJcWxGN3dQUENmWWdjeTZGNERsZUliZ1hvQkdLS2R0RU5Na0dEWnV3bDNhbFRMQQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:49:33.172Z",
+      "detail": "Aggregated environmental news feeds, Google News updates, and Le Monde.fr investigative reporting"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:52:29.068Z",
+      "detail": "Compiled attribution findings regarding the super El Nino phenomenon and anthropogenic warming from environmental media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:54:09.789Z",
+      "detail": "Wove meteorological analysis with policy implications to examine the primary drivers of 2026 climate disasters"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Climate claims and Le Monde.fr publication references cross-referenced and verified against the official fact sheet.",
+      "timestamp": "2026-12-31T08:57:50.562Z"
+    }
+  ]
+}

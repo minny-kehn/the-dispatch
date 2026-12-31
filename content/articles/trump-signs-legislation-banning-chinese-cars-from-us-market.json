@@ -1,0 +1,52 @@
+{
+  "slug": "trump-signs-legislation-banning-chinese-cars-from-us-market",
+  "headline": "Trump Signs Legislation Banning Chinese Cars From US Market",
+  "deck": "A newly enacted federal measure establishes a 15-year restriction on Chinese-manufactured vehicles, reshaping international trade dynamics and domestic automotive competition.",
+  "category": "FINANCE",
+  "body": [
+    "Donald Trump has formally signed legislation that completely bans Chinese cars from entering the United States market. This sweeping measure erects a massive trade barrier that will profoundly affect the global automotive industry and bilateral economic relations. By halting these imports, the law permanently alters the competitive landscape for American consumers and manufacturers alike.",
+    "The newly enacted restrictions establish a 15-year ban on Chinese vehicles within the United States. According to legislative details, this blockade extends through at least the year 2042. Such an extended timeline ensures that the domestic market remains entirely shielded from Chinese automotive competition for more than a generation.",
+    "These sweeping developments arrive as lawmakers and international news outlets closely monitor aggressive interventions in global trade and manufacturing sectors. The legislation specifically targets vehicles originating from China, restricting their commercial entry for an exceptionally long duration. Consequently, manufacturers and analysts are left recalculating long-term strategies to adapt to this new protectionist reality.",
+    "Meanwhile, broader discussions regarding domestic automotive distribution continue to unfold alongside these geopolitical trade measures. The Wall Street Journal recently published an opinion piece titled Break Up the Car-Dealer Cartel, drawing additional scrutiny to the existing structures of the American automotive marketplace. While separate from the federal ban, these parallel debates highlight an industry already grappling with intense structural pressures and regulatory friction.",
+    "The long-term impact of this 15-year ban will ripple far beyond traditional manufacturing hubs, forcing a complete recalibration of supply chains. Economic observers note that locking out the world's largest emerging EV and automotive competitor fundamentally redefines how American consumers will access affordable transportation over the next two decades. As the policy takes root, international trade partners are carefully weighing their next diplomatic and economic moves in response."
+  ],
+  "publishedAt": "2026-12-31T08:54:36.069Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Business",
+    "The New York Times",
+    "BBC",
+    "Yahoo",
+    "Reuters",
+    "WSJ"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHhhamJ2TmxmMUoxbnVzY1lQak11ZHpoZGxsYVpWOWhpY1FOQ1VLbmlmNXg5Qlk5eFRzbHFBWi1iZnAtODJqWkgwSDlLWVhYT3pFem5SelhLMDUxV2p3MUZXdFJoTjQ4YUZNUXIzaWR3QjlpSG4xS2w1UjIzYU05SnQzYw?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:49:33.172Z",
+      "detail": "Aggregated trade reports, international news coverage, and financial commentary from major publications including Reuters, The New York Times, and BBC"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:52:29.068Z",
+      "detail": "Compiled legislative duration specifics, ban timelines through 2042, and related editorial commentary from 6 distinct news sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:54:36.069Z",
+      "detail": "Wove trade policy data with broader automotive market context to examine the economic impact of the newly signed U.S. restrictions on Chinese vehicles"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Legislative events, timeline statistics, and external publication references verified against the ground truth fact sheet.",
+      "timestamp": "2026-12-31T08:58:03.813Z"
+    }
+  ]
+}

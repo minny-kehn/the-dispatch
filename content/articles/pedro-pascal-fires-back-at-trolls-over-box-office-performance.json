@@ -1,0 +1,54 @@
+{
+  "slug": "pedro-pascal-fires-back-at-trolls-over-box-office-performance",
+  "headline": "Pedro Pascal Fires Back at Trolls Over Box Office Performance",
+  "deck": "The celebrated actor delivered a sharp and direct response to online critics following the commercial struggles of his latest film.",
+  "category": "CULTURE",
+  "body": [
+    "Fame in the digital age often comes with an unsparing chorus of online critics eager to dissect every professional misstep. Actor Pedro Pascal recently found himself squarely in the crosshairs of this digital vitriol following the disappointing box office performance of his new movie, Behemoth!. Rather than absorbing the public mockery in silence, the beloved star chose to offer a decidedly unfiltered reply to the detractors.",
+    "Major entertainment outlets, including Variety, The Hollywood Reporter, and People.com, quickly picked up on the fiery exchange as it rippled across social media. The incident casts a harsh spotlight on the relentless scrutiny performers face regarding the commercial viability of their projects. In an industry where box office numbers are constantly weaponized by anonymous commentators, Pascal’s refusal to remain passive marks a notable shift in how high-profile talent handles internet culture.",
+    "Addressing the chorus of online schadenfreude, the actor delivered a line that immediately captured the attention of entertainment journalists and fans alike. His dismissal of the trolls was as brief as it was biting, cutting straight through the noise of social media commentary with absolute precision.",
+    "I Haven't Heard Anything About You, and I Don't Think I Ever Will",
+    "This candid retort encapsulates a broader tension playing out daily across digital platforms between mainstream celebrities and opportunistic internet trolls. Observers note that public figures are increasingly willing to push back against the anonymous peanut gallery rather than adhere to traditional Hollywood media training. By publicly brushing off the negativity surrounding Behemoth!, Pascal highlights the growing exhaustion with online cultures built around celebrating failure.",
+    "Reflecting on the wider implications of the episode, the dynamic between prominent actors and their digital audiences continues to evolve in unpredictable ways. While commercial flops have always been part of the Hollywood ecosystem, the amplification provided by social media turns every box office disappointment into a spectator sport. As stars like Pascal continue to answer back, the traditional boundaries separating talent from online commentators are shifting beneath our feet."
+  ],
+  "publishedAt": "2026-12-31T08:55:35.826Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "Variety",
+    "The Hollywood Reporter",
+    "People.com",
+    "The Independent",
+    "E! News",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQekN1eGpjU2l3NURlV3EwTnNZU1BGeTU4RWNhYXVJbWxfSTlDNVBhLV9LUmNJbElzdExjX01qcEx0X0lPXzJuSUNFbmJYaTVIY3NDZ1JZNldDVkNEWGZTWW5MaXNyRlR0SnFqZFNXUEU0eWlrZUl2cWlpRmd3ZjFPa3JIQlFHLTdDcmxJY09XN3puQzZTVmwxNXVhSQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:49:33.172Z",
+      "detail": "Aggregated entertainment journalism reports from Variety, The Hollywood Reporter, People.com, The Independent, E! News, and Google News Entertainment"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:52:29.068Z",
+      "detail": "Compiled actor statements, critical backlash details, and source publication records regarding the box office performance of Behemoth!"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:55:35.826Z",
+      "detail": "Wove entertainment reporting with cultural analysis to examine the evolving dynamic between prominent public figures and online critics"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Actor statements and quotes cross-referenced directly with the fact sheet, and media outlet mentions verified against provided source lists.",
+      "timestamp": "2026-12-31T08:58:53.473Z"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "measles-outbreak-surges-across-indiana-and-nationally",
+  "headline": "Measles Outbreak Surges Across Indiana and Nationally",
+  "deck": "Public health officials grapple with mounting infections and tragic infant deaths as a highly contagious measles outbreak accelerates nationwide.",
+  "category": "HEALTH",
+  "body": [
+    "Public health officials across the United States are confronting an aggressive resurgence of a preventable disease as national infections rapidly climb. Across the country, measles cases have surged past the grim threshold of 10,000 for the year 2026. This alarming upward trajectory reflects a profound vulnerability in community immunity, casting a harsh spotlight on declining vaccination rates. The federal Centers for Disease Control and Prevention has responded by formally documenting 23 measles-related deaths nationwide.",
+    "Nowhere is this domestic health emergency more visible than in Indiana, where state infections have decisively crossed the 600-case mark. Local hospitals and clinics find themselves straining to manage the influx of patients infected by the airborne pathogen. Within this troubling statewide footprint, Allen County currently ranks first in total measles cases, emerging as a primary epicenter for transmission. The rapid spread threatens to overwhelm municipal healthcare resources that are already stretched thin by seasonal demands.",
+    "The human cost of this public health crisis has manifested in devastating losses among the youngest and most fragile populations. Indiana has recorded multiple congenital measles deaths, with the tragic toll climbing to four following the recent death of an infant in Henry County. These fatal outcomes demonstrate the ruthless nature of a virus that poses catastrophic risks to newborns and unvaccinated individuals. Medical professionals emphasize that these tragic fatalities represent the ultimate consequence of widespread transmission within under-immunized pockets.",
+    "Local public health advocates are actively deploying targeted strategies to reach vulnerable populations and stem the tide of new infections. In Allen County, organizations like Super Shot are working diligently on the ground to build essential trust within the Amish community. Effective outreach requires immense patience and culturally sensitive communication to address deep-seated vaccine hesitancy. Such grassroots efforts are vital for encouraging immunization in areas where skepticism has historically hampered public health mandates.",
+    "Federal agencies are simultaneously scaling up their operational footprint to contain outbreaks that threaten to cross state lines and destabilize regional healthcare systems. The CDC has formulated a comprehensive new containment plan specifically designed to halt the highly contagious virus in the Carolinas. Public health epidemiologists are racing to deploy containment protocols, contact tracing, and vaccination clinics before the contagion gains a deeper foothold in southern communities. These coordinated interventions represent a desperate race against time to interrupt transmission chains before further lives are lost."
+  ],
+  "publishedAt": "2026-12-31T08:55:05.251Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "WANE 15",
+    "Fox 59",
+    "CIDRAP",
+    "NewsNation",
+    "WTHR",
+    "The Hill",
+    "AP News",
+    "Charlotte Observer",
+    "Reuters",
+    "People.com"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZDZGQmozM0MyQi1hSDJvMU9CM3B1TGlGNWMwZ0NfdUFsM21xN0NVT2o2Z2xzYXNpSkRjRXktN3dtVldQdHNaemktUV84eWpUVVdGLTJnc0xOMDFoaWxGRFlwR2N1T0M4NEE3WTFIaDJzVmF5Q0M3YVN2MFE5YzlZa3lfbGFxc3Nnc3ozR0xVSV9iZldEUXlqbUhNenBNNDgzd3RJNkVzSnYydkFYVFhfY25tZk7SAboBQVVfeXFMTlRzNzZXSk9lVzBpQ0tNRU9EczlRMUR3VnpLT21UNDE5aTBnQkthLVd0STV4VWlBUzg1b1FFSFpaZDZvdUhzWW1zN21xN3RXUy1CTmp5a1VaRWVvNHI2RVNpblk1S05ZcVZLN3Nsd2Jfd1c2SVFpRmFhemhrd01KWUJ6eGFGWkZaUzZRU25iUWM1Y29jVDZRRzIzZHdFNXVjQzFtTTh1c003SDMzWFNzWldONmQ2VWM1R3NR?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9menJ2c19SdDctTmVjR1hqR2NEaFc5ZlNnQk9IWXc3X1V4SXBBNW1YSFV4eWxfWHBESGgwb3lqY01XV1JjWkk2STNUTUdDd0R6RFlhQXdJUkYxenU0c1UweGdqTnc5M01WWGFDR1I3dUdxUjV4T2tZX0trcTVzQWPSAYQBQVVfeXFMUFNkcFItN2ZLT1RiMlpCclBGV3JPQ0RDaXY2ZW5zX0tfS3U4ZFJsQ3VBYllqTVBtV2dfQjI3OXBEYkVBWlozMzlkQ1ZLMFpLXzhfajhLY2k4QTkxbDBieDNJSUdkZ0t3S3dDTGctajBoRWR1OXhac2U4Q016Tldod2FyZGJm?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:49:33.172Z",
+      "detail": "Aggregated health reports, CDC updates, and local medical journalism from multiple outlets including Google News, CIDRAP, and regional Indiana news providers"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:52:29.068Z",
+      "detail": "Compiled national case counts, Indiana-specific infection totals, infant fatality data in Henry County, and CDC intervention plans from 12 distinct sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:55:05.251Z",
+      "detail": "Wove epidemiological data with localized community health efforts to examine the human and systemic impact of the 2026 measles resurgence"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "National case thresholds, Indiana infection milestones, and regional containment initiatives cross-referenced and verified against official CDC metrics and state health department fact sheets.",
+      "timestamp": "2026-12-31T08:58:31.032Z"
+    }
+  ]
+}

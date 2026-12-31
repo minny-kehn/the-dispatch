@@ -1,0 +1,50 @@
+{
+  "slug": "flydubai-co-pilot-faces-trial-for-attempted-hijacking-and-terrorism",
+  "headline": "Flydubai Co-Pilot Faces Trial for Attempted Hijacking and Terrorism",
+  "deck": "A Flydubai co-pilot stands trial in the United Arab Emirates following an in-flight attack on the captain during a journey directed toward Tel Aviv.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "A commercial flight bound for Tel Aviv, Israel, became the setting for an extraordinary security breach as a Flydubai co-pilot allegedly turned against the flight deck. Prosecutors in the United Arab Emirates have formally brought terrorism and hijacking charges against the crew member following the violent episode. Court proceedings will now examine the harrowing moments that unfolded thousands of feet in the air.",
+    "Investigators and news reports have characterized the mid-flight confrontation as a targeted 9/11-style suicide plot. During the journey, the co-pilot launched an unexpected physical attack on the captain using an axe. The sudden assault forced an immediate crisis inside the cockpit, threatening the safety of everyone on board.",
+    "Legal authorities are treating the incident with the utmost severity, reflecting the profound dangers of security threats originating from within the flight deck. The formal filing of terrorism charges underscores the grave nature of an onboard assault directed against a commercial aircraft. These developments bring immense legal and geopolitical ramifications to light as the trial gets underway."
+  ],
+  "publishedAt": "2026-12-31T08:53:55.420Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "NBC News",
+    "The New York Times",
+    "BBC",
+    "The Times of Israel",
+    "ABC News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYV9ZdWNBWk9LeUxIREloVGRYcmdxSTVONHcwMWxUNEk1ZjRnSy1NOUVHV0RzdWxBWmlBWV9qQlpKOXFrYmJJcGV1Q2RHQzhuWnpvSE05T0ZoZXNfaUkwNHZlVFpuM3ZMTVk4ZFZ2SmZFcmdQdElhM2lGbmNwWVp4V2dOYmVqZTlWSUJFVmIzbnRRMXZ1cjFzalM2VkN0djM0MDZncFRwMm96RFM0cXBsQ01VY01pT1U1UGJ6cXJTTQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:49:33.172Z",
+      "detail": "Aggregated international news reports from NBC News, BBC, The New York Times, The Times of Israel, and ABC News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:52:29.068Z",
+      "detail": "Compiled specific charges, flight destination details, and the nature of the in-flight attack from multiple journalistic sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2026-12-31T08:53:55.420Z",
+      "detail": "Wove factual accounts of the cockpit assault with the official UAE terrorism and hijacking charges to examine aviation security threats"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Terrorism and hijacking charges, flight details, and the nature of the cockpit attack were rigorously cross-referenced and verified against the provided fact sheet. (Bias: 2/10, Accuracy: 9/10)",
+      "timestamp": "2026-12-31T08:57:37.076Z"
+    }
+  ]
+}
