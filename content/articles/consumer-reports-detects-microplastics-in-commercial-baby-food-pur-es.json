@@ -1,0 +1,50 @@
+{
+  "slug": "consumer-reports-detects-microplastics-in-commercial-baby-food-pur-es",
+  "headline": "Consumer Reports Detects Microplastics in Commercial Baby Food Purées",
+  "deck": "Recent testing reveals widespread contamination of commercial baby foods across various packaging types, prompting renewed questions regarding infant health safety.",
+  "category": "HEALTH",
+  "body": [
+    "Parents placing their trust in commercial infant nutrition now face troubling new questions following recent investigative findings. Consumer Reports recently detected the presence of microplastics in every single baby food purée tested during their evaluation. These revelations cast a harsh spotlight on everyday grocery staples that families rely upon for feeding their youngest children.",
+    "Local news organizations, including WRAL's 5 On Your Side and News4JAX, have actively covered these developments to inform the public. Their reporting brings crucial details to light, helping families understand the exact scope of what consumer testing uncovered. Such widespread media attention ensures that parents receive timely guidance regarding the products sitting on kitchen shelves.",
+    "Contamination was identified across a diverse array of baby foods, appearing even in products packaged in glass jars and pouches. This uniform presence across different containers confounds simple assumptions about packaging safety and manufacturing purity. Families who intentionally select glass over plastic for perceived safety find themselves confronting unexpected realities.",
+    "These reports arrive as public health advocates increasingly scrutinize the invisible contaminants permeating modern diets. Because infants are in such a critical stage of development, discovering microplastics in their food introduces profound concerns. These vulnerable populations require safeguarding against potential toxins that researchers are only beginning to fully understand.",
+    "Addressing these findings demands careful scrutiny from both regulatory bodies and food manufacturers alike. Parents navigating supermarket aisles must weigh these new disclosures while relying heavily on commercial baby foods for daily feeding. Understanding the true extent of contamination remains a vital first step in protecting infant health during these formative months."
+  ],
+  "publishedAt": "2027-01-01T09:08:51.224Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "WRAL",
+    "News4JAX"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQkhQZF93YWdZMzNMMVR3SjVjVlZDZWRLZjRQSVphQ1Ryb2JiOG95cEFxOFhXQ1lzRVc4NkVZbzlJbERIRmhPQnF5RjhzdWZQUUVMSmlidVVMRGsxSmhQOW40ZUt3LXcweHdlMDNqMFNROTZRWVliNk1oN2NqVzlMTnVpcnI4UUF2SmpKYldmVlF0Vm9QMnNiYlNZWU5iRDQzUGFtaTZWNnRsNWRWMlBJUlR1YWR4eXdOdjdEdk9MUQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:03:29.555Z",
+      "detail": "Aggregated health investigations from Consumer Reports and local broadcast reports by WRAL and News4JAX"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:06:22.496Z",
+      "detail": "Compiled specific findings on microplastics in baby food purées, glass jars, and pouches from 4 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:08:51.224Z",
+      "detail": "Wove consumer testing findings with contextual background on infant vulnerability and packaging types to examine the health implications"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Consumer Reports findings, media coverage from WRAL and News4JAX, and packaging types cross-referenced and verified directly against the fact sheet.",
+      "timestamp": "2027-01-01T09:11:24.910Z"
+    }
+  ]
+}

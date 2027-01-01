@@ -1,0 +1,54 @@
+{
+  "slug": "us-benchmark-yield-reaches-25-year-peak",
+  "headline": "US Benchmark Yield Reaches 25-Year Peak",
+  "deck": "Financial markets close out the year with the 10-year Treasury yield hitting 5.2 percent amid rising geopolitical tensions and persistent inflation concerns.",
+  "category": "FINANCE",
+  "body": [
+    "Financial markets are closing out the year under the heavy weight of shifting monetary pressures, pushing key indicators to heights not witnessed in a generation. The US benchmark yield is on track to end the year at a 25-year peak, a milestone that effectively rewrites the financial playbook for institutional investors and everyday consumers alike. Not since 1999 has the bond market navigated a landscape quite like this, leaving market participants to reckon with a significantly altered economic terrain.",
+    "This upward trajectory accelerated sharply as the 10-year Treasury yield climbed to 5.2 percent. The surge was fueled in large part by an aggressive oil rally following a report concerning Iran, which immediately triggered fresh anxieties regarding global energy supplies. As commodities spiked, financial institutions quickly adjusted their positions to account for renewed inflationary pressures.",
+    "These escalating Treasury yields do not exist in a vacuum, carrying direct consequences for Main Street alongside Wall Street. The broader economic environment keeps borrowing costs painfully elevated, most notably reflected in stubbornly high mortgage rates hovering around 7 percent. Such financial friction places immense pressure on household budgets and cools down major consumer sectors that rely heavily on accessible credit.",
+    "Market analysts observe that the ongoing climb in Treasury yields is fundamentally driven by the looming threat of potential strikes involving Iran, which continuously stokes broader inflation fears. Investors watching these geopolitical developments are adjusting their risk assessments accordingly, recognizing that energy market volatility quickly translates into domestic price instability. The rapid repricing of debt instruments demonstrates just how swiftly international friction can alter domestic economic realities.",
+    "The broader financial ecosystem is now digesting the implications of these shifts as the calendar prepares to turn. Financial commentary highlights that the bond market is currently flashing a sobering 5 percent warning for both stocks and the economy ahead of 2027. This signal suggests that equity valuations and overall economic growth will face severe headwinds as the high cost of capital persists.",
+    "Addressing these structural pressures will require careful maneuvering from policymakers and market participants as the new year approaches. The combination of multi-decade peak yields and persistent geopolitical risks leaves little margin for error in capital allocation. Financial institutions and consumers alike must adapt to an economic reality defined by expensive debt and heightened volatility."
+  ],
+  "publishedAt": "2027-01-01T09:08:14.232Z",
+  "readTime": 2,
+  "sources": [
+    "Google News — Business",
+    "Google News",
+    "Bloomberg",
+    "CNBC",
+    "Fortune",
+    "WSJ",
+    "MarketWatch"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:03:29.555Z",
+      "detail": "Aggregated financial market reports, economic analyses, and benchmark tracking data from Bloomberg, CNBC, Fortune, WSJ, and MarketWatch."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:06:22.496Z",
+      "detail": "Compiled 10-year Treasury yield figures, mortgage rate contexts, oil rally catalysts, and 25-year historical comparisons from 6 financial news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:08:14.232Z",
+      "detail": "Wove bond market data with geopolitical and inflation analysis to examine the economic implications of peak benchmark yields heading into 2027."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Treasury yield percentages, mortgage rate context, and macroeconomic projections verified directly against the provided fact sheet without any hallucinated statistics.",
+      "timestamp": "2027-01-01T09:10:22.976Z"
+    }
+  ]
+}

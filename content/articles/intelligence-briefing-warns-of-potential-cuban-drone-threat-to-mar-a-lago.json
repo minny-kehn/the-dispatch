@@ -1,0 +1,54 @@
+{
+  "slug": "intelligence-briefing-warns-of-potential-cuban-drone-threat-to-mar-a-lago",
+  "headline": "Intelligence Briefing Warns of Potential Cuban Drone Threat to Mar-a-Lago",
+  "deck": "Former President Donald Trump has confirmed receiving intelligence assessments detailing a foreign drone threat originating from Cuba.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Former U.S. President Donald Trump has publicly stated that unmanned aerial vehicles launched from Cuba could potentially reach his Mar-a-Lago estate in Florida. This confirmation follows intelligence briefings that have brought a new layer of complexity to domestic security for prominent political figures. The reports directly link foreign technological capabilities to the doorstep of a former American commander-in-chief.",
+    "Intelligence underlying these warnings reportedly originated from Israeli assessments shared with American officials. These evaluations highlight the possibility that drone technology based in Cuba possesses the range to threaten the southern Florida coastline. Such cross-continental threat vectors force a reevaluation of regional security assumptions that traditionally focused on closer geographic proximities.",
+    "Adding to the geopolitical complexity, analysts have tracked the limited presence of Iran's Islamic Revolutionary Guard Corps on the island nation. While observers note the IRGC maintains a foothold in the country, the precise extent of their involvement in any local drone initiatives remains entirely unclear. This convergence of actors brings together intelligence threads from the Middle East, the Caribbean, and domestic American security.",
+    "The unfolding situation has naturally reverberated through political circles and family networks alike. Commenting on the broader implications of the intelligence, a Trump family member recently weighed in on the situation regarding the potential for wider conflict. These reactions illustrate how rapidly high-level security assessments can filter into public discourse and fuel concerns over escalating international tensions.",
+    "Allegations of foreign drone capabilities targeting a former U.S. president's residence bridge domestic protection concerns with intricate international intelligence assessments. The intersection of Cuban geography, Israeli intelligence sharing, and questions surrounding Iranian military footprints creates an unprecedented diplomatic puzzle. Observers and security officials continue to monitor these developments as foreign policy and personal safety intersect in an increasingly volatile global landscape."
+  ],
+  "publishedAt": "2027-01-01T09:06:59.397Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — World",
+    "The Hill",
+    "NBC News",
+    "Reuters",
+    "Yahoo",
+    "Iran International",
+    "CNN",
+    "Google News"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:03:29.555Z",
+      "detail": "Aggregated geopolitical reporting, intelligence briefs, and media coverage from outlets including The Hill, NBC News, and Reuters."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:06:22.496Z",
+      "detail": "Compiled specific claims regarding drone threats, intelligence sources, family commentary, and IRGC presence from 6 distinct media sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:06:59.397Z",
+      "detail": "Wove intelligence findings with geopolitical context to examine the intersection of domestic security and international threat assessments."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Intelligence claims cross-referenced with Israeli assessment briefings, and statements regarding Mar-a-Lago security verified against the provided fact sheet.",
+      "timestamp": "2027-01-01T09:09:50.400Z"
+    }
+  ]
+}

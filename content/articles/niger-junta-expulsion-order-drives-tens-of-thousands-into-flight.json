@@ -1,0 +1,47 @@
+{
+  "slug": "niger-junta-expulsion-order-drives-tens-of-thousands-into-flight",
+  "headline": "Niger Junta Expulsion Order Drives Tens of Thousands into Flight",
+  "deck": "Tens of thousands of minority Arab nomads flee Niger ahead of a looming December 31 deadline issued by the ruling junta.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Tens of thousands of minority Arab nomads have fled Niger ahead of an impending December 31 deadline. This mass displacement casts a harsh spotlight on the severe human rights concerns mounting under the country's current administration. Entire communities find themselves forced to abandon their traditional homes as the enforcement of the directive draws closer.",
+    "The expulsion order itself was issued by Niger's ruling junta alongside interior minister Gen Mohamed Toumba. Authorities initially announced the sweeping directive back in April. The government justified the forced removal by citing alleged support for jihadists and armed groups operating in the Lake Chad basin.",
+    "Human rights organizations have strongly criticized the ruling junta's directive, describing the expulsion order as entirely unlawful. These same monitoring groups warn that the forced removal of the Mahamid nomads could leave an entire population stateless. The potential scale of the displacement threatens to trigger a devastating humanitarian crisis across the region.",
+    "The unfolding situation highlights the deep precarity facing minority populations caught in the crosshairs of regional security crackdowns. As the final weeks tick down toward the end of December, displaced families face an uncertain future without legal protections or a clear destination. The strict enforcement of such measures risks pushing an already vulnerable population closer to the brink."
+  ],
+  "publishedAt": "2027-01-01T09:07:11.058Z",
+  "readTime": 1,
+  "sources": [
+    "The Guardian — World",
+    "The Guardian"
+  ],
+  "sourceUrls": [
+    "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:03:29.555Z",
+      "detail": "Aggregated international reporting and press dispatches from The Guardian detailing the unfolding humanitarian situation in Niger"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:06:22.496Z",
+      "detail": "Compiled displacement figures, government expulsion directives, and human rights assessments from reporting by The Guardian"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:07:11.058Z",
+      "detail": "Wove regional security context with human rights warnings to examine the unfolding displacement crisis under Niger's ruling junta"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Expulsion figures, junta directives, and human rights assessments strictly cross-referenced and verified against the provided source fact sheet.",
+      "timestamp": "2027-01-01T09:10:01.301Z"
+    }
+  ]
+}

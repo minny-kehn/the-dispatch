@@ -1,0 +1,49 @@
+{
+  "slug": "trump-administration-pursues-four-competing-science-policies",
+  "headline": "Trump Administration Pursues Four Competing Science Policies",
+  "deck": "A chaotic approach to federal research reveals that the administration operates under four distinct and contradictory policies rather than a single coherent strategy.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "Traditional Republican administrations historically supported research while simply avoiding action on scientific conclusions regarding climate change and pollution. However, the second Trump administration has broken sharply from this mold by actively attempting to roll back previous actions on climate change, forever chemicals, and mercury. Observers note that by late 2026, the reality has become clear that the administration does not possess a unified scientific vision.",
+    "The Trump Administration doesn't have a science policy; it has four",
+    "This fragmentation is matched by a profound paradox at the heart of federal funding proposals. The administration has simultaneously proposed crippling cuts to science funding and attacked universities, while also promising a second scientific revolution and a golden age of science. These contradictory stances cast a harsh light on the future stability of the nation's premier research institutions.",
+    "Meanwhile, a parallel contradiction threatens the American scientific talent pipeline. The administration calls for ensuring private industry receives trained technical talent while simultaneously attacking grants, grant overheads, universities, and immigration. Pushing an already vulnerable academic ecosystem closer to the brink, these moves actively undermine the very workforce the administration claims it wants to cultivate.",
+    "Driving much of this ideological assault is Russel Vought of the Office of Management and Budget. Vought champions the view that scientists and universities are ideological entities that must be dismantled. Under his influence, funding decisions are increasingly steered away from traditional peer review and toward non-expert political appointees.",
+    "This political realignment of research dollars has manifested through targeted financial pressure across the higher education sector. DOGE has made deep cuts to what it believed was diversity, equity, and inclusion funding. At the same time, Trump's anti-antisemitism task force has attempted to exact massive payments from universities by blocking their essential research funding.",
+    "Understanding these four competing vectors helps make sense of the seemingly chaotic federal actions regarding funding cuts and institutional attacks. The tension between promising a golden age of innovation and systematically dismantling the apparatus of discovery leaves the future of American research hanging in a precarious balance."
+  ],
+  "publishedAt": "2027-01-01T09:06:46.961Z",
+  "readTime": 1,
+  "sources": [
+    "Ars Technica"
+  ],
+  "sourceUrls": [
+    "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:03:29.555Z",
+      "detail": "Aggregated policy reports and analytical coverage from Ars Technica examining federal research strategies"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:06:22.496Z",
+      "detail": "Compiled specific policy positions, funding cuts, and administrative figures from the Ars Technica report"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:06:46.961Z",
+      "detail": "Wove institutional data with administrative policy analysis to examine the fragmentation of federal science strategy"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Factual claims cross-referenced against administration policy analysis, direct quotes verified against the provided fact sheet, and source alignment confirmed with Ars Technica.",
+      "timestamp": "2027-01-01T09:09:39.519Z"
+    }
+  ]
+}

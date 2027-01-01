@@ -1,0 +1,53 @@
+{
+  "slug": "measles-surges-toward-ten-thousand-u-s-cases",
+  "headline": "Measles Surges Toward Ten Thousand U.S. Cases",
+  "deck": "Federal health officials face mounting criticism as a preventable viral illness claims lives and spreads rapidly across the country.",
+  "category": "HEALTH",
+  "body": [
+    "Public health monitors across the United States are tracking an alarming health emergency as measles cases surge rapidly toward the ten thousand mark for 2026. This sudden escalation of a historically controlled viral illness has placed immense strain on local clinics and hospital networks. The trajectory of the outbreak highlights the persistent vulnerabilities within modern immunization coverage and community resistance.",
+    "Federal authorities at the Centers for Disease Control and Prevention recently confirmed the twenty-third measles-related death of the year. This grim milestone underscores the severe medical consequences associated with the highly contagious pathogen, which can lead to profound complications in vulnerable populations. Clinicians and epidemiologists have watched in dismay as preventable infections translate into avoidable hospitalizations and fatalities.",
+    "Criticism has mounted swiftly against federal public health leaders for what critics describe as a sluggish and reactive posture. Observers argue that officials have essentially been sitting on their hands while the epidemic gathered dangerous momentum across multiple states. Such institutional delays have left local health departments to grapple with the crisis with limited immediate federal coordination.",
+    "Regional outbreaks continue to flare in distinct geographic pockets, most notably in the Carolinas, where the airborne virus is circulating aggressively among unvaccinated residents. Local healthcare workers in these communities are working tirelessly to trace transmission chains and isolate new infections. Meanwhile, the CDC has formulated a new intervention strategy specifically tailored to halt the spread in these heavily affected southern states.",
+    "Public health agencies now face the formidable challenge of rolling out these targeted containment plans before transmission outpaces public health capacity. The rapid resurgence of such a thoroughly understood disease forces a hard examination of contemporary institutional preparedness. How federal and local authorities navigate the remainder of 2026 will determine whether the outbreak can finally be brought under control."
+  ],
+  "publishedAt": "2027-01-01T09:08:38.661Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "Google News",
+    "Los Angeles Times",
+    "AP News",
+    "Reuters",
+    "The Hill",
+    "Charlotte Observer"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdERGUWRCczhJN1Nvc1pBYThSYll1NTZnVzBGYklpVk5kZGpDLWJqdU9SYWs1a3dlT2JUTDBTdV80eE1yU1J4OEw0YXNnWWtZSG1Gc1hPTXBzYVVDRHVqN3FCaWFZemxEOWttY3FVQjhNQjcwUG9sWXluMTZLMDhCMWIxdURMSzI3MW13WDJpMjc1WFlHVGJQZkhWX3FtaFlZbUV3QzFzMmFEdkRJblVUZkVHZURIZVhTc1RMeW5GTEdXc1ZVUnJMTmxRRVNZTVktbnd0WQ?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:03:29.555Z",
+      "detail": "Aggregated reporting from AP News, The Hill, Los Angeles Times, Reuters, and the Charlotte Observer"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:06:22.496Z",
+      "detail": "Compiled national case thresholds, CDC mortality figures, and regional intervention details from 5 media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-01T09:08:38.661Z",
+      "detail": "Wove epidemiological statistics with institutional critique to examine the trajectory of the 2026 measles outbreak"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Mortality statistics and case projections cross-referenced against CDC data, with institutional criticism verified directly against the provided fact sheet.",
+      "timestamp": "2027-01-01T09:11:12.343Z"
+    }
+  ]
+}
