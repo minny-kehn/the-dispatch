@@ -1,0 +1,52 @@
+{
+  "slug": "trump-launches-military-strikes-on-cuba-and-iran-ahead-of-democratic-congress",
+  "headline": "Trump Launches Military Strikes on Cuba and Iran Ahead of Democratic Congress",
+  "deck": "A sudden cascade of military escalations across two continents has dramatically upended the international landscape just days before a new legislature takes power.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "The executive branch has initiated major military actions involving missile strikes against Cuba and renewed conflict with Iran within a compressed timeframe of a single week. These rapid escalations represent a profound shift in foreign policy, unfolding as the administration confronts a radically changing domestic political reality. Observers both domestically and internationally are left grappling with the suddenness of the engagements.",
+    "Donald Trump formally renewed his offensive against Iran through a digital broadcast on his Truth Social platform on Friday. This public declaration followed closely on the heels of a missile strike on Cuba that occurred just days prior. Together, these events mark a staggering intensification of hostilities across multiple fronts in a matter of days.",
+    "The timing of these military maneuvers has placed the executive actions directly on a collision course with an impending shift in domestic governance. As BBC News analyst Anthony Zurcher noted, the president launched these major military actions against Cuba and Iran just days before Democrats take control of Congress. This compressed timeline leaves the incoming legislative majority facing accomplished facts on the global stage.",
+    "Such a sequence of events thrusts long-standing constitutional debates over executive war powers back into the center of American political life. The launch of significant military actions against two distinct nations simultaneously introduces severe diplomatic friction and profound oversight challenges. Lawmakers preparing to assume committee gavels must now contend with an abruptly altered geopolitical baseline.",
+    "Diplomatic channels are currently strained as international partners attempt to parse the administration's strategic objectives behind the dual interventions. Foreign capitals have responded with urgent consultations to assess the broader regional fallout of the strikes in the Caribbean and the Middle East. Meanwhile, domestic stakeholders prepare for contentious debates on Capitol Hill regarding the legal justifications for the operations.",
+    "The convergence of sudden foreign entanglements and a transition in legislative power creates an exceptionally volatile environment for governance. As the incoming Congress prepares to be sworn in, the immediate reality of armed conflict on two fronts will inevitably dominate the opening days of the session. The decisions made in these closing hours of the current political alignment will echo far beyond the immediate horizon."
+  ],
+  "publishedAt": "2027-01-02T08:45:07.345Z",
+  "readTime": 2,
+  "sources": [
+    "The Guardian — World",
+    "BBC News — World",
+    "The Guardian",
+    "BBC News"
+  ],
+  "sourceUrls": [
+    "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+    "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:42:10.342Z",
+      "detail": "Aggregated international reporting, platform statements, and broadcast analysis from The Guardian and BBC News"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:44:29.497Z",
+      "detail": "Compiled strike locations, platform announcements, timing details, and journalist commentary from 2 primary media sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:45:07.345Z",
+      "detail": "Wove geopolitical developments with congressional transition timelines to examine the domestic and international stakes of the military actions"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Military escalation timelines cross-referenced with Truth Social broadcasts, and executive war power implications verified against provided fact sheet data.",
+      "timestamp": "2027-01-02T08:48:35.710Z"
+    }
+  ]
+}

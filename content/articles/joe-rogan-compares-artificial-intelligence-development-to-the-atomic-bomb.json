@@ -1,0 +1,55 @@
+{
+  "slug": "joe-rogan-compares-artificial-intelligence-development-to-the-atomic-bomb",
+  "headline": "Joe Rogan Compares Artificial Intelligence Development to the Atomic Bomb",
+  "deck": "During a recent episode of his widely distributed podcast, host Joe Rogan turned his attention to the rapid trajectory of artificial intelligence, offering a stark assessment of its potential perils.",
+  "category": "TECHNOLOGY",
+  "body": [
+    "The conversation unfolded during episode number 2603 of the Joe Rogan Experience, where guest Brian Simpson joined the host to dissect various cultural currents. Amid wide-ranging discussions touching on science and supplements, the dialogue shifted sharply toward the existential threats posed by modern technology. Such discourse captures a growing societal anxiety regarding the unchecked power and future trajectory of digital innovation.",
+    "Rogan grounded his critique in historical precedent, looking back at the monumental and terrifying scientific efforts of the mid-twentieth century. Drawing a direct line from the physics laboratory to Silicon Valley, the podcaster argued that contemporary engineers are hurtling down a similarly perilous path.",
+    "‘They’re essentially doing the same thing that Oppenheimer did’: Joe Rogan compares AI to atomic bomb",
+    "This parallel to J. Robert Oppenheimer's work on the Manhattan Project highlights a deep-seated fear among critics that creators are unleashing forces they cannot ultimately control. Expanding on these anxieties, Rogan pointed outward at the peculiar behaviors of prominent industry executives. He questioned why figures at the helm of technological progress appear to be preparing for subterranean isolation.",
+    "‘What I need is for you to tell us why’: Joe Rogan demands to know why Mark Zuckerberg and Sam Altman are building bunkers",
+    "These inquiries target the dissonance between public assurances from tech leaders and their private precautions against potential catastrophe. Pushing the speculative horizon even further, the host painted a dystopian portrait of political abdication where human governance is voluntarily surrendered to algorithms.",
+    "'It'll just be like when the communists took over North Korea': Joe Rogan believes we will elect AI to run the world",
+    "Such provocative comparisons illustrate the deep skepticism surrounding the ultimate destination of automated systems. As one of the most influential voices in modern media, Rogan's commentary reaches millions of listeners, actively shaping public perception around emerging technologies. These debates demonstrate how technological advancement continues to outpace our collective understanding of its societal consequences."
+  ],
+  "publishedAt": "2027-01-02T08:44:42.463Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Technology",
+    "Google News",
+    "Yahoo",
+    "thecomeback.com",
+    "cwibc.co.id",
+    "BigGo Finance"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUHRKRVN3S0hIQ2p4aXZZdE1tZ3lTWE9nZ2dfQXpmZkJoeEtSOGJ5NVE0UzNXSWtMSHRaTHdFd0FkTkp5UER5VFZoOEI3eWJmcXd2RWZINDduV2l6OTNHYUhQSDNuSWhmSEFUeUtGZS1BNlJFbTBXbnQyaVhhU1lPc01QN24zT1JvdUlIWjV2dTMzblNKYlFFMnRnYnR1UG42VURKZUg0SkNUU0hQcTVQSHQ3N1VKUkFDdk1uUm1B?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:42:10.342Z",
+      "detail": "Aggregated media reports from Google News and technology tracking platforms documenting recent podcast commentary."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:44:29.497Z",
+      "detail": "Compiled specific quotes, guest details, and thematic arguments concerning artificial intelligence from episode 2603."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:44:42.463Z",
+      "detail": "Wove podcast transcript highlights with contextual analysis of public anxiety surrounding artificial intelligence development."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "All direct quotes, podcast episode numbers, guest appearances, and specific thematic comparisons were meticulously cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2027-01-02T08:48:06.966Z"
+    }
+  ]
+}

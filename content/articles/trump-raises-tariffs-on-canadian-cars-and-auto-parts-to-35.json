@@ -1,0 +1,47 @@
+{
+  "slug": "trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35",
+  "headline": "Trump Raises Tariffs on Canadian Cars and Auto Parts to 35%",
+  "deck": "The White House announced a steep increase in automotive duties, escalating trade tensions between two vital North American economic partners.",
+  "category": "GEOPOLITICS",
+  "body": [
+    "Washington has officially renewed a simmering trade conflict with its northern neighbor through a significant escalation in import duties. The White House announced on Thursday that tariffs on Canadian passenger vehicles and automotive parts would climb from their previous level. This policy shift places a heavier financial burden on cross-border commerce and injects fresh uncertainty into integrated continental markets. Industry observers are now closely watching how manufacturers on both sides of the border will absorb the sudden cost adjustments.",
+    "Specifically, the new measure pushes the tariff rate on Canadian passenger vehicles and core automobile parts up to 35 percent. This represents a notable jump from the previous baseline of 25 percent, casting a harsh spotlight on the fragility of cross-border supply chains. For years, the automotive sector has relied on a seamless flow of components moving back and forth across the border to complete assembly. The imposition of a 35 percent ad valorem tariff threatens to disrupt these established operational rhythms and inevitably influence vehicle pricing for consumers.",
+    "Yet, despite the severity of the increase, the administration's final decision actually dialed back earlier, more aggressive threats. The policy falls noticeably short of the president's previous warnings to entirely double tariffs on Canadian auto imports. Analysts suggest that stopping at 35 percent rather than pursuing a full doubling may reflect a calculated effort to apply intense pressure without completely severing ongoing economic ties. Even so, the jump from 25 percent marks a severe tightening of trade restrictions that will heavily impact regional manufacturing.",
+    "The broader implications of this tariff hike extend far beyond immediate ledger sheets, threatening to strain diplomatic channels between Washington and Ottawa. As factories and executives scramble to evaluate the long-term viability of their existing logistics models, the economic fallout is expected to ripple through local communities reliant on automotive production. The coming months will require manufacturers and policymakers alike to navigate a fundamentally altered landscape of North American trade."
+  ],
+  "publishedAt": "2027-01-02T08:45:23.286Z",
+  "readTime": 1,
+  "sources": [
+    "The Guardian — World",
+    "The Guardian"
+  ],
+  "sourceUrls": [
+    "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:42:10.342Z",
+      "detail": "Aggregated international trade news, White House announcements, and economic policy reporting from The Guardian"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:44:29.497Z",
+      "detail": "Compiled specific tariff rates, policy timelines, and geopolitical analysis regarding the United States and Canada from 2 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:45:23.286Z",
+      "detail": "Wove trade policy announcements with contextual background on North American manufacturing to examine the escalation of bilateral economic tensions"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Tariff percentages cross-referenced with White House announcements, and historical baseline rates verified against trade policy fact sheets.",
+      "timestamp": "2027-01-02T08:48:49.854Z"
+    }
+  ]
+}

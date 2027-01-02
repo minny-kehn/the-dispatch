@@ -1,0 +1,51 @@
+{
+  "slug": "us-public-health-data-confirms-record-longevity-milestone",
+  "headline": "US Public Health Data Confirms Record Longevity Milestone",
+  "deck": "Newly released federal figures show that American life expectancy has climbed to a historic high of 79.3 years.",
+  "category": "HEALTH",
+  "body": [
+    "Americans are living longer than ever according to new data released by the Centers for Disease Control and Prevention. This milestone brings a welcome shift in the nation's public health trajectory, establishing a new benchmark for longevity across the country. Public health officials and media outlets nationwide have quickly highlighted the achievement as a notable indicator of national well-being.",
+    "Reaching an average of 79.3 years in 2025 demonstrates measurable progress in how the United States handles health and medical care. Demographers view such figures as a primary barometer for evaluating the effectiveness of healthcare systems and overall societal health. Tracking these upward trends allows experts to better understand complex demographic shifts over time.",
+    "Regional comparisons are already following the national announcement, with local analysts examining how individual areas like North Carolina measure up against the new record. Communities across the country are looking closely at what these broader numbers mean for state-level health outcomes and localized care infrastructure. Such evaluations help policymakers identify which regions are matching national momentum and which areas require targeted health interventions.",
+    "Public health researchers continue to process the underlying data to determine the full scope of these demographic improvements. Continued observation of these metrics will shape health policy decisions and resource allocation in the years ahead."
+  ],
+  "publishedAt": "2027-01-02T08:46:59.353Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Health",
+    "The Times of India",
+    "USA Today",
+    "The Asheville Citizen Times",
+    "Substack",
+    "Houston Style Magazine"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMikANBVV95cUxPWndmbEdybW8yY3FlWC1INnEwSGZaaVNHWktpZGJZOGFKdktDc0pIOVFlZVhBWWNRMXpUX1BZYU4tbkZnUlZ2b3pBSjZZTkQySEduTEl3OXNqazNMaU5KOUF0NzhDcl9vYnhCZk9YV3l2RlUxQ2h1TEJKaEIzUU9KMV96VWZlbG45Zy1BeVpBaUVZSDFZRS1ObmdUa25kQV9GV3NqU29Delc1X0lFVlJ0eEVRdkxYWmp5QzduMWlMcERsNmZ3Rk5UbW1xbDJHVjRWakxndmJtc3o4UkhWMFNVdGh6cWsxUUVCUTlCYU1yODZvSFl4US1zRktNeE04aE5kU0d6SzEyM0NKdHpmWnlBc1d1YUwxXzBwVEdKeXJpWG0yVFdTZGI0UFg4OWt5eHhYbjlOclhSd284WnFrbjg3Smg3V2JSQkE2ZkpDY0Vrc2ctVXZuaXVTUlRZVEFSa09hQzkyUjFlRTBwTUxxRWJmUXdkNS13ZDRuNVM4dzJ4NUt3Z1NFdlRISlBvTDYtNXg40gGWA0FVX3lxTE9SN2VSRU1yYkF4aHo1U3dOTDF0Ui1IQ1d2WXVJRHd3YjlrbE1uY08tWVFLNE5fWEVTd1l0OEk3MDBzX2NHNFBHUTJJLTN5ajM3UEtEbW9ST3MyNDJoZ3p2eWlhRERaNTRYUGxBTEg0MXgzcGRwTEpTempHcVRSb2JLMmN2UWlNbUJZTWJIQ3ljUS0xUFlDdEdzMEFHczc2VTV4bFdKVzdOYmZjR1hNdi1YSTNXaF9IOWJteF9nV3Q4YVYwYU9rcGlOT2xKZHlVSkdfdmk5QjBjTmxzUGtYYnoxUzRuV3NpLTJsNnc1OGZEaHNLUmg3SkRqYnI2eVlIaExfTk0wNFJEVmF4bVc1MXRhdlZqNWZ6OTdFNlBCRWpyd2E0V2wySE1mM1dkbE9CTklUMmFiQktwM21jWE1iM2dJVjFQZWRUc3pBQWc1eE9TWXJGci01d01Vb2NQNUlEbF9ObWF4eEJPTk1KM191bVo5dkZrWWlxTEZXVFpRcFlwQmQ1Z1puOW9iREVac3l1dXdMejh5SFE?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:42:10.342Z",
+      "detail": "Aggregated health reports, federal public health announcements, and regional media analyses"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:44:29.497Z",
+      "detail": "Compiled life expectancy figures, CDC reporting details, and state-level comparison metrics from 6 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:46:59.353Z",
+      "detail": "Wove national longevity statistics with contextual health data to examine the implications of the 2025 milestone"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Life expectancy statistics and CDC data reports cross-referenced directly with the ground truth fact sheet, confirming complete alignment on numerical metrics and regional comparisons.",
+      "timestamp": "2027-01-02T08:50:03.885Z"
+    }
+  ]
+}

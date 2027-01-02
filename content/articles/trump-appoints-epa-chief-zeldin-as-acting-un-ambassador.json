@@ -1,0 +1,46 @@
+{
+  "slug": "trump-appoints-epa-chief-zeldin-as-acting-un-ambassador",
+  "headline": "Trump Appoints EPA Chief Zeldin as Acting UN Ambassador",
+  "deck": "The dual appointment concentrates significant diplomatic and environmental responsibilities within the administration's inner circle amid ongoing staffing shuffles.",
+  "category": "CLIMATE",
+  "body": [
+    "President Donald Trump has announced a notable consolidation of responsibilities within his administration by naming Environmental Protection Agency administrator Lee Zeldin as the acting US ambassador to the United Nations. This appointment places a key Republican ally at the center of both domestic environmental policy and international diplomacy on the global stage. The decision follows a broader series of personnel adjustments as the administration recalibrates its core communication and foreign policy teams.",
+    "The diplomatic transition comes as Mike Waltz vacates the UN envoy position to take up a new role as the White House press secretary. With this move, Waltz becomes the third press secretary to serve during Trump's second term, stepping into a high-profile communications position. The simultaneous departure from the UN post and arrival at the press briefing room highlight the rapid pace of internal staffing shifts defining the current administration.",
+    "Dual-hatting cabinet-level officials with major diplomatic assignments fundamentally alters how executive power and departmental oversight are managed in Washington. Observers note that placing the EPA administrator in charge of the UN mission concentrates immense authority within a very tight circle of loyalists. These structural adjustments reflect a distinct operational philosophy as key agencies navigate overlapping domestic mandates and international commitments during Trump's second term."
+  ],
+  "publishedAt": "2027-01-02T08:45:55.842Z",
+  "readTime": 1,
+  "sources": [
+    "The Guardian — Environment",
+    "The Guardian"
+  ],
+  "sourceUrls": [
+    "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:42:10.342Z",
+      "detail": "Aggregated political reporting, administration announcements, and environmental desk coverage from The Guardian and The Guardian Environment"
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:44:29.497Z",
+      "detail": "Compiled appointment details, cabinet roles, and administrative transition facts from 2 sources"
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:45:55.842Z",
+      "detail": "Wove political appointments with administrative context to examine the consolidation of power in Trump's second term"
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Appointments, personnel movements, and administrative titles cross-referenced and verified directly against the provided fact sheet. (Bias: 2/10, Accuracy: 9/10)",
+      "timestamp": "2027-01-02T08:49:14.555Z"
+    }
+  ]
+}

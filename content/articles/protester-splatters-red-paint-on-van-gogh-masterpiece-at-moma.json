@@ -1,0 +1,51 @@
+{
+  "slug": "protester-splatters-red-paint-on-van-gogh-masterpiece-at-moma",
+  "headline": "Protester Splatters Red Paint on Van Gogh Masterpiece at MoMA",
+  "deck": "The recent vandalism of Vincent van Gogh's iconic painting at the Museum of Modern Art exposes the fragile balance between public access and cultural preservation.",
+  "category": "CULTURE",
+  "body": [
+    "Visitors at the Museum of Modern Art in New York City witnessed a shocking disruption when a man targeted one of the world's most recognizable canvases. The individual threw red paint directly onto Vincent van Gogh's legendary painting, 'The Starry Night'. Law enforcement and museum staff quickly intervened to address the sudden security breach inside the renowned Manhattan gallery.",
+    "Police confirmed that a Vincent Van Gogh masterpiece was vandalized during the brazen afternoon incident. Authorities subsequently took a Delaware man into custody at the scene. The suspect is now formally accused of vandalism in connection with the paint-splattering attack on the iconic artwork.",
+    "This alarming episode places a harsh spotlight on the profound security vulnerabilities facing major cultural institutions today. Museums around the globe find themselves grappling with how to keep priceless pieces of human history accessible to the public while guarding against sudden acts of protest. Balancing an open, welcoming gallery space with the rigorous physical protection of irreplaceable cultural heritage has become an increasingly complex dilemma for curators and security directors alike.",
+    "Incidents of this nature force museum administrators to reevaluate the physical barriers standing between priceless canvases and an unpredictable public. Protecting these global treasures requires measures that often run counter to the traditional gallery experience of intimate viewing. As cultural institutions confront these rising security challenges, the fundamental question of how best to preserve our shared artistic legacy remains a pressing concern for the international art community."
+  ],
+  "publishedAt": "2027-01-02T08:47:14.584Z",
+  "readTime": 1,
+  "sources": [
+    "Google News — Entertainment",
+    "ABC7 Chicago",
+    "The New York Times",
+    "PIX11",
+    "6abc Philadelphia",
+    "WDEL"
+  ],
+  "sourceUrls": [
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkc3bk4wQmNqZTJuXzl3VEI3UUR3TUF6V1BKNGdpVzNDSEIzOHJUTnJZU0FiMWsySkxMdUoxRllPT0xDZGJXWTc4cjhNZFpyVW1YdHNTR2dRSlVEblhicjFVd1pCdXJJTld1MV9SWnNzUEYtWHhjVC1PUXVEWmIxcFRKbW5GalhobC1uVFl6T3F1S21BM2tlMFlMYVpXcDY3Vk0wSTlsZDFpS1BrcE1ocmpMRDVfOUowMW50VGtTcmJzRndtY2w5RXlQb9IB0AFBVV95cUxOZ2t0WVQ1OEhzeGZyUGlFVWt3bjR5OGMyYWJhelcySDB0MVFGeGpYS2dLMGk1Uy1RampUTGhNNGd6NzRDWVRaY1NtVUVoaGVhd2VDNlFBUU51NEo5UlBxVGx3YVJieE1GSUpDMkUwa3dSc19EUjRUOW9PVGZhZUxjMnJmZmw5Z2tUODZLbnFVOE1WYk9DakFYcWZyRTZlZlFESDBuelNyTW84SHJoa3ZZLXpwSGpSZDFiUGs2UENZbTlWSmJqSi1BUWlENFEyVmtx?oc=5"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:42:10.342Z",
+      "detail": "Aggregated news reports from ABC7 Chicago, The New York Times, PIX11, 6abc Philadelphia, and WDEL covering the incident at the Museum of Modern Art."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:44:29.497Z",
+      "detail": "Compiled specific arrest details, suspect origin, targeted artwork, and police confirmations from 5 regional and national news sources."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:47:14.584Z",
+      "detail": "Wove initial event reporting with broader institutional security context to examine the ongoing challenges facing major museums worldwide."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Event details and suspect origin cross-referenced successfully against the fact sheet with minor framing elaboration on museum security.",
+      "timestamp": "2027-01-02T08:50:15.652Z"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "oil-spikes-and-bitcoin-slides-as-strikes-hit-iran",
+  "headline": "Oil Spikes and Bitcoin Slides as Strikes Hit Iran",
+  "deck": "Offshore trading platforms recorded immediate financial volatility after military strikes involving the United States and Israel against Iran while traditional exchanges remained closed.",
+  "category": "FINANCE",
+  "body": [
+    "Global financial markets experienced sudden turbulence when the United States and Israel launched new strikes on Iran. These military actions immediately rippled through the financial sector, catching participants during a standard holiday pause. The intersection of geopolitics and market mechanics once again demonstrated how swiftly international conflict can disrupt global commerce.",
+    "Because traditional U.S. exchanges were closed for the New Year's Day holiday, standard trading avenues remained silent. However, market activity did not halt entirely as participants sought venues to adjust their positions. This closure forced trading activity onto alternative channels.",
+    "Trading activity and notable price spikes instead occurred on offshore platforms like Hyperliquid. Crude prices spiked on these offshore platforms, highlighting the persistent demand for risk management during unexpected geopolitical crises. Traders utilized these decentralized spaces to price in the sudden escalation of Middle Eastern hostilities.",
+    "Digital assets reacted sharply to the unfolding security situation alongside energy markets. Bitcoin slid as the U.S. and Israel launched new strikes on Iran, reflecting a broader flight from risk-on assets. Such movements illustrate how cryptocurrencies now trade in tandem with traditional geopolitical anxieties.",
+    "Geopolitical conflict in the Middle East consistently impacts global energy markets and risk assets like cryptocurrencies. The ability of traders to react on offshore platforms while traditional markets are closed highlights how modern financial instruments respond to sudden international crises. Financial networks continue to adapt as continuous global trading bypasses traditional holiday schedules."
+  ],
+  "publishedAt": "2027-01-02T08:46:27.470Z",
+  "readTime": 1,
+  "sources": [
+    "MarketWatch"
+  ],
+  "sourceUrls": [
+    "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+  ],
+  "pipelineSteps": [
+    {
+      "name": "Source Discovery",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:42:10.342Z",
+      "detail": "Gathered financial reporting and market movements from MarketWatch regarding holiday trading activity."
+    },
+    {
+      "name": "Fact Extraction",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:44:29.497Z",
+      "detail": "Compiled specific market reactions including crude price spikes on offshore platforms, Bitcoin declines, and the holiday closure of U.S. markets from 1 source."
+    },
+    {
+      "name": "Editorial Synthesis",
+      "status": "complete",
+      "timestamp": "2027-01-02T08:46:27.470Z",
+      "detail": "Wove financial market data with geopolitical context to examine how offshore platforms handle sudden international crises."
+    },
+    {
+      "name": "Quality Review",
+      "status": "complete",
+      "detail": "Military strike events, holiday market closures, and corresponding asset movements on offshore platforms were meticulously cross-referenced and verified against the provided fact sheet.",
+      "timestamp": "2027-01-02T08:49:42.523Z"
+    }
+  ]
+}
